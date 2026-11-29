@@ -1,0 +1,98 @@
+# AEGIS Team 3: Communications Subsystem Simulation
+
+Project AEGIS is a (fictional) autonomous ground vehicle that delivers supplies. Five teams each
+build one part. **Team 3 builds the communications link** between the operator and the vehicle:
+it carries commands out, brings status back, and reports how healthy the link is.
+
+We don't have radio hardware, so this repository **simulates** the whole link in Python. It runs on
+any laptop, and the other teams can plug their own code into it.
+
+> **Other teams: start with [docs/GUIDE_FOR_OTHER_TEAMS.md](docs/GUIDE_FOR_OTHER_TEAMS.md).**
+> It explains what we send you, what we need from you, and how to run this in 10 minutes.
+
+## What it does, in one picture
+
+```
+ operator console ──commands──▶ GROUND RADIO ──▶ [fake radio link] ──▶ VEHICLE RADIO ──▶ vehicle teams 1, 2, 4, 5
+ (stand-in for Team 5) ◀─ACKs, status, link health── ◀────────────── ◀── status ──── (stand-ins until real code is ready)
+```
+
+- **Ground radio / vehicle radio:** Team 3's real logic. Checks every message, confirms delivery, resends lost commands, and tracks the link state.
+- **Fake radio link:** can be told to drop, delay, scramble or cut messages, so we can test bad conditions without hardware.
+- **Stand-ins:** tiny programs pretending to be the other teams. Each team replaces its stand-in with real code later.
+- **MQTT:** the free messaging system all the pieces talk through (it plays the role of the wires).
+
+## The four link states
+
+| State | Meaning | What happens |
+|---|---|---|
+| NORMAL | 15% or fewer messages lost, under 100 ms delay | Everything flows; status 5 times a second |
+| DEGRADED | Worse than that, but still connected | Urgent messages first; status slows to once a second |
+| LOST | Nothing valid received for 3.0 s | Vehicle told to start its fallback (safe stop); new commands refused |
+| RECOVERING | Messages are back | Wait for 3.0 s of steady signal, send full status, then NORMAL |
+
+## Quick start
+
+Needs **Python 3.10+**. In this folder (Mac: use `python3`):
+
+```
+pip install -r requirements.txt
+```
+```
+python scenario_iron_hawk.py --embedded-broker
+```
+That runs a full mission automatically: normal, degraded, lost, recovered, and bad messages. It
+checks all 8 requirements and saves a pass/fail report in `evidence/`.
+
+**To drive it yourself**, open two terminals:
+
+```
+python run_system.py --embedded-broker
+```
+```
+python operator_console.py
+```
+Type in the second terminal (`start`, `payload 30`, `net degraded`, `net lost`, `net normal`, `badauth`, `stop`, `quit`)
+and watch the first terminal show each message moving through the system.
+
+`--embedded-broker` starts a built-in MQTT server, so you don't need to install anything else.
+
+## What's in this folder
+
+| Path | What it is |
+|---|---|
+| `docs/GUIDE_FOR_OTHER_TEAMS.md` | **Start here** if you're on another team |
+| `docs/TOPICS.md` | Reference list of every message topic and its fields |
+| `run_system.py` | Starts the whole simulated system and prints a live log |
+| `operator_console.py` | Stand-in operator screen you type commands into |
+| `scenario_iron_hawk.py` | Automated end-to-end test that writes evidence |
+| `aegis/ground_radio.py`, `aegis/vehicle_radio.py` | Team 3's two radios |
+| `aegis/protocol.py` | Message format and CRC-16 damage check |
+| `aegis/link_monitor.py` | Decides NORMAL / DEGRADED / LOST / RECOVERING |
+| `aegis/radio_base.py` | Priority queue (urgent messages first) and heartbeat loop |
+| `aegis/channel.py` | The fake radio link |
+| `aegis/stubs.py` | Stand-ins for Teams 1, 2, 4, 5 |
+| `aegis/backend_log.py` | The readable live log shown by `run_system.py` |
+| `aegis/config.py` | Every threshold and timing value, with where it came from |
+| `tests/` | 45 fast unit tests: `python -m pytest -q tests` |
+| `evidence/` | Saved test runs (`report.md` = results, `events.jsonl` = every message) |
+| `nodered/` | Optional visual monitor for [Node-RED](https://nodered.org) |
+
+## Useful options
+
+| Command | Use |
+|---|---|
+| `python run_system.py --embedded-broker --no-stub t2` | Run without Team 2's stand-in (Team 2 connects its real code) |
+| `python run_system.py --host 192.168.1.20` | Use a shared MQTT server on another laptop |
+| `python run_system.py --embedded-broker --quiet` | Hide the live log |
+
+**Node-RED monitor (optional):** install Node.js, run `npm install -g --unsafe-perm node-red`, then `node-red`.
+Open http://localhost:1880, use Menu → Import → `nodered/aegis_monitor_flow.json`, and click Deploy.
+Its buttons degrade or cut the link and send commands.
+
+## Defects found by testing (Sprint 5 records)
+
+| ID | Problem | Fix | Evidence |
+|---|---|---|---|
+| DR-001 | Status was sent 3.5 times a second instead of 5 | Allow half a tick of timing slack (`vehicle_radio.py`) | Failed run `evidence/20261118-105121` |
+| DR-002 | Test measured lost-detection time from the wrong moment | Measure from the last message received | Failed run `evidence/20261118-105007` |

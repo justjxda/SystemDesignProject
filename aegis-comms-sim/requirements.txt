@@ -1,0 +1,3 @@
+paho-mqtt>=2.0
+amqtt>=0.11      # only for --embedded-broker (no Mosquitto install needed)
+pytest>=8

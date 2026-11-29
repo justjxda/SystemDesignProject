@@ -1,0 +1,68 @@
+"""Team 3 configuration. Every number here traces to the ICD (ICD-TEAM3-COMMS-v1.0)
+or is marked ASSUMPTION so it can be raised at the next cross-team meeting."""
+
+BROKER_HOST = "localhost"
+BROKER_PORT = 1883
+
+# --- Link-state thresholds (ICD section 2, "Communication States") ---
+NORMAL_MAX_LOSS = 0.15          # packet loss <= 15% -> NORMAL
+NORMAL_MAX_LATENCY_S = 0.100    # latency <= 100 ms -> NORMAL
+# ICD gap: DEGRADED is defined as 300-1000 ms, so 100-300 ms is undefined.
+# ASSUMPTION: anything above the NORMAL limit counts as DEGRADED.
+LOST_TIMEOUT_S = 3.0            # no valid frame for > 3.0 s -> LOST
+RECOVER_HOLD_S = 3.0            # valid frames continuously for 3.0 s -> clear RECOVERING
+RECOVER_MAX_GAP_S = 0.5         # ASSUMPTION: a gap > 0.5 s restarts the 3.0 s recovery clock
+STATE_DEBOUNCE_S = 1.0          # ASSUMPTION: NORMAL<->DEGRADED must hold 1 s (stops flapping)
+METRIC_WINDOW_S = 2.0           # ASSUMPTION: loss/latency measured over a 2 s sliding window
+
+# --- Rates ---
+HEARTBEAT_HZ = 10               # ASSUMPTION: heartbeat both directions at 10 Hz
+TELEMETRY_HZ_NORMAL = 5         # ICD INT-COM-04: 5-10 Hz (Team 5 to confirm 5 vs 10)
+TELEMETRY_HZ_DEGRADED = 1       # ICD: telemetry throttled to 1 Hz when DEGRADED
+TX_FRAMES_PER_TICK_NORMAL = 50  # ASSUMPTION: simulated radio capacity per 100 ms tick
+TX_FRAMES_PER_TICK_DEGRADED = 3 # ASSUMPTION: capacity shrinks when degraded -> priority matters
+
+# --- Command handshake (System Architecture: "Command Handshakes") ---
+ACK_TIMEOUT_S = 1.2             # ASSUMPTION: > max DEGRADED latency (1.0 s)
+MAX_RETRIES = 4
+MAX_COMMAND_AGE_S = 5.0         # ASSUMPTION: vehicle rejects commands older than this (no stale commands, COM-007)
+
+# --- Authorization (COM-008). Pending Team 1 answer on who owns authorization. ---
+AUTHORIZED_OPERATORS = {"OP-ALPHA": "alpha-demo-token", "OP-BRAVO": "bravo-demo-token"}
+
+# Command catalogue: name -> priority (0 = most urgent). Lower number is sent first.
+COMMANDS = {
+    "EMERGENCY_STOP": 0,
+    "PAUSE": 1,
+    "RESUME": 1,
+    "REROUTE": 2,
+    "START_MISSION": 2,
+    "NEW_MISSION": 2,
+    "SET_PAYLOAD": 2,
+    "ABORT_MISSION": 1,
+}
+PRIO_HEARTBEAT = 1
+PRIO_ACK = 0
+PRIO_TELEMETRY = 3
+
+
+class Topics:
+    """MQTT topic contract. This is the software ICD other teams code against."""
+    # Operator station (Team 5) <-> Team 3 ground radio  (INT-COM-01)
+    OPS_CMD = "aegis/ops/cmd"
+    OPS_ACK = "aegis/ops/ack"
+    OPS_TELEMETRY = "aegis/ops/telemetry"
+    OPS_LINK_STATE = "aegis/ops/link_state"
+    # Simulated RF air gap (INT-COM-02 uplink, INT-COM-03 downlink)
+    RF_UP_TX, RF_UP_RX = "rf/up/tx", "rf/up/rx"
+    RF_DOWN_TX, RF_DOWN_RX = "rf/down/tx", "rf/down/rx"
+    # Simulated vehicle CAN bus
+    CAN_CMD = "vehicle/can/cmd"                 # validated commands to vehicle subsystems
+    CAN_STATUS = "vehicle/can/status/{team}"    # INT-COM-04 telemetry from t1/t2/t4/t5
+    CAN_STATUS_ALL = "vehicle/can/status/+"
+    CAN_LINK_STATE = "vehicle/can/link_state"   # INT-COM-05 lost-link flag for Team 2
+    # Test / simulation control (not part of the real system)
+    SIM_CHANNEL_SET = "sim/channel/set"
+    SIM_CHANNEL_STATE = "sim/channel/state"
+    SIM_FAULT = "sim/fault"
+    COMMS_EVENTS = "aegis/comms/events"         # validation rejects, retries, expiries (test evidence)
