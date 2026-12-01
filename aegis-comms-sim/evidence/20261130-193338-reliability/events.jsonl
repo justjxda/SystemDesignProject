@@ -1,0 +1,996 @@
+{"t": 1796088816.3898919, "topic": "aegis/ops/link_state", "data": {"t": 1796088816.0426617, "state": "RECOVERING", "loss_pct": 15.0, "latency_ms": 35.4, "silence_s": 0.05, "invalid_frames": 0, "last_status_at": 1796088815.562854, "pending_commands": 0}}
+{"t": 1796088816.6443732, "topic": "aegis/ops/link_state", "data": {"t": 1796088816.6423666, "state": "RECOVERING", "loss_pct": 0.0, "latency_ms": 34.1, "silence_s": 0.05, "invalid_frames": 0, "last_status_at": 1796088815.562854, "pending_commands": 0}}
+{"t": 1796088817.2446032, "topic": "aegis/ops/link_state", "data": {"t": 1796088817.2433417, "state": "RECOVERING", "loss_pct": 0.0, "latency_ms": 33.5, "silence_s": 0.04, "invalid_frames": 0, "last_status_at": 1796088816.662698, "pending_commands": 0}}
+{"t": 1796088817.4431114, "topic": "aegis/comms/events", "data": {"t": 1796088817.4431114, "src": "ground", "event": "LINK_STATE", "old": "RECOVERING", "new": "NORMAL", "metrics": {"loss_pct": 0.0, "latency_ms": 33.8, "silence_s": 0.05, "invalid_frames": 0}}}
+{"t": 1796088817.4451444, "topic": "aegis/ops/link_state", "data": {"t": 1796088817.4431114, "state": "NORMAL", "loss_pct": 0.0, "latency_ms": 33.8, "silence_s": 0.05, "invalid_frames": 0, "last_status_at": 1796088816.662698, "pending_commands": 0}}
+{"t": 1796088817.4558458, "topic": "sim/channel/set", "data": {"preset": "degraded"}}
+{"t": 1796088817.4632995, "topic": "aegis/comms/events", "data": {"t": 1796088817.4623885, "src": "vehicle", "event": "LINK_STATE", "old": "RECOVERING", "new": "NORMAL", "metrics": {"loss_pct": 0.0, "latency_ms": 30.7, "silence_s": 0.1, "invalid_frames": 0}}}
+{"t": 1796088818.0432954, "topic": "aegis/ops/link_state", "data": {"t": 1796088818.042764, "state": "NORMAL", "loss_pct": 25.0, "latency_ms": 60.1, "silence_s": 0.13, "invalid_frames": 0, "last_status_at": 1796088817.4638865, "pending_commands": 0}}
+{"t": 1796088818.5432355, "topic": "aegis/ops/link_state", "data": {"t": 1796088818.5432355, "state": "NORMAL", "loss_pct": 35.0, "latency_ms": 160.0, "silence_s": 0.07, "invalid_frames": 0, "last_status_at": 1796088818.0636828, "pending_commands": 0}}
+{"t": 1796088818.8425288, "topic": "aegis/comms/events", "data": {"t": 1796088818.84171, "src": "ground", "event": "LINK_STATE", "old": "NORMAL", "new": "DEGRADED", "metrics": {"loss_pct": 40.0, "latency_ms": 249.2, "silence_s": 0.07, "invalid_frames": 0}}}
+{"t": 1796088818.8425288, "topic": "aegis/ops/link_state", "data": {"t": 1796088818.84171, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 249.2, "silence_s": 0.07, "invalid_frames": 0, "last_status_at": 1796088818.2648547, "pending_commands": 0}}
+{"t": 1796088818.8636503, "topic": "aegis/comms/events", "data": {"t": 1796088818.8627687, "src": "vehicle", "event": "LINK_STATE", "old": "NORMAL", "new": "DEGRADED", "metrics": {"loss_pct": 35.0, "latency_ms": 233.0, "silence_s": 0.2, "invalid_frames": 0}}}
+{"t": 1796088818.8661528, "topic": "aegis/comms/events", "data": {"t": 1796088818.8645313, "src": "ground", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088818.8702655, "topic": "aegis/ops/ack", "data": {"t": 1796088818.8702655, "ref": "REL-000", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "645a1bc43cc5"}}
+{"t": 1796088819.3440704, "topic": "aegis/comms/events", "data": {"t": 1796088819.3416893, "src": "ground", "event": "CMD_RETRY", "msg_id": "645a1bc43cc5", "attempt": 2}}
+{"t": 1796088819.370528, "topic": "aegis/ops/ack", "data": {"t": 1796088819.370528, "ref": "REL-001", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "e52590fafe2e"}}
+{"t": 1796088819.4125774, "topic": "vehicle/can/cmd", "data": {"t": 1796088819.411079, "msg_id": "645a1bc43cc5", "cmd": "SET_PAYLOAD", "params": {"kg": 0.0, "ref": "REL-000"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088819.4125774, "topic": "aegis/comms/events", "data": {"t": 1796088819.411079, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "645a1bc43cc5", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088819.4435236, "topic": "aegis/ops/link_state", "data": {"t": 1796088819.4419706, "state": "DEGRADED", "loss_pct": 55.0, "latency_ms": 462.4, "silence_s": 0.08, "invalid_frames": 1, "last_status_at": 1796088818.6623073, "pending_commands": 2}}
+{"t": 1796088819.7720745, "topic": "aegis/comms/events", "data": {"t": 1796088819.7720745, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "645a1bc43cc5"}}
+{"t": 1796088819.8446624, "topic": "aegis/comms/events", "data": {"t": 1796088819.8423684, "src": "ground", "event": "CMD_RETRY", "msg_id": "645a1bc43cc5", "attempt": 3}}
+{"t": 1796088819.8446624, "topic": "aegis/comms/events", "data": {"t": 1796088819.843529, "src": "ground", "event": "CMD_RETRY", "msg_id": "e52590fafe2e", "attempt": 2}}
+{"t": 1796088819.8713973, "topic": "aegis/ops/ack", "data": {"t": 1796088819.8703918, "ref": "REL-002", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "d5db3a6364b8"}}
+{"t": 1796088819.9429536, "topic": "aegis/ops/link_state", "data": {"t": 1796088819.9429536, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 456.4, "silence_s": 0.12, "invalid_frames": 1, "last_status_at": 1796088818.6623073, "pending_commands": 3}}
+{"t": 1796088819.9822109, "topic": "vehicle/can/cmd", "data": {"t": 1796088819.9805732, "msg_id": "e52590fafe2e", "cmd": "SET_PAYLOAD", "params": {"kg": 1.0, "ref": "REL-001"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088819.9822109, "topic": "aegis/comms/events", "data": {"t": 1796088819.9805732, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "e52590fafe2e", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088820.2986724, "topic": "aegis/comms/events", "data": {"t": 1796088820.298166, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "e52590fafe2e"}}
+{"t": 1796088820.3461263, "topic": "aegis/comms/events", "data": {"t": 1796088820.3426573, "src": "ground", "event": "CMD_RETRY", "msg_id": "645a1bc43cc5", "attempt": 4}}
+{"t": 1796088820.3461263, "topic": "aegis/comms/events", "data": {"t": 1796088820.3426573, "src": "ground", "event": "CMD_RETRY", "msg_id": "e52590fafe2e", "attempt": 3}}
+{"t": 1796088820.3461263, "topic": "aegis/comms/events", "data": {"t": 1796088820.3444092, "src": "ground", "event": "CMD_RETRY", "msg_id": "d5db3a6364b8", "attempt": 2}}
+{"t": 1796088820.3722253, "topic": "aegis/ops/ack", "data": {"t": 1796088820.3706672, "ref": "REL-003", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "b08db0688955"}}
+{"t": 1796088820.4967158, "topic": "aegis/ops/ack", "data": {"t": 1796088820.4960825, "ref": "REL-001", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "e52590fafe2e", "rtt_ms": 1125.6, "tries": 3, "reason": null}}
+{"t": 1796088820.5443947, "topic": "aegis/ops/link_state", "data": {"t": 1796088820.5430229, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 463.9, "silence_s": 0.05, "invalid_frames": 1, "last_status_at": 1796088818.6623073, "pending_commands": 3}}
+{"t": 1796088820.7802167, "topic": "aegis/comms/events", "data": {"t": 1796088820.7802167, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "e52590fafe2e"}}
+{"t": 1796088820.8121371, "topic": "vehicle/can/cmd", "data": {"t": 1796088820.8121371, "msg_id": "d5db3a6364b8", "cmd": "SET_PAYLOAD", "params": {"kg": 2.0, "ref": "REL-002"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088820.8121371, "topic": "aegis/comms/events", "data": {"t": 1796088820.8121371, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "d5db3a6364b8", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088820.842532, "topic": "aegis/comms/events", "data": {"t": 1796088820.842532, "src": "ground", "event": "CMD_RETRY", "msg_id": "645a1bc43cc5", "attempt": 5}}
+{"t": 1796088820.8443713, "topic": "aegis/comms/events", "data": {"t": 1796088820.8443713, "src": "ground", "event": "CMD_RETRY", "msg_id": "d5db3a6364b8", "attempt": 3}}
+{"t": 1796088820.8443713, "topic": "aegis/comms/events", "data": {"t": 1796088820.8443713, "src": "ground", "event": "CMD_RETRY", "msg_id": "b08db0688955", "attempt": 2}}
+{"t": 1796088820.8725948, "topic": "aegis/ops/ack", "data": {"t": 1796088820.8725948, "ref": "REL-004", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "6931c38c63e5"}}
+{"t": 1796088820.987307, "topic": "vehicle/can/cmd", "data": {"t": 1796088820.987307, "msg_id": "b08db0688955", "cmd": "SET_PAYLOAD", "params": {"kg": 3.0, "ref": "REL-003"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088820.987307, "topic": "aegis/comms/events", "data": {"t": 1796088820.987307, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "b08db0688955", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088821.1423666, "topic": "aegis/ops/link_state", "data": {"t": 1796088821.1423666, "state": "DEGRADED", "loss_pct": 10.0, "latency_ms": 473.3, "silence_s": 0.1, "invalid_frames": 1, "last_status_at": 1796088818.6623073, "pending_commands": 4}}
+{"t": 1796088821.2542691, "topic": "aegis/ops/ack", "data": {"t": 1796088821.252067, "ref": "REL-002", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "d5db3a6364b8", "rtt_ms": 1381.7, "tries": 3, "reason": null}}
+{"t": 1796088821.34435, "topic": "aegis/comms/events", "data": {"t": 1796088821.3423417, "src": "ground", "event": "CMD_RETRY", "msg_id": "645a1bc43cc5", "attempt": 6}}
+{"t": 1796088821.3461466, "topic": "aegis/comms/events", "data": {"t": 1796088821.3423417, "src": "ground", "event": "CMD_RETRY", "msg_id": "b08db0688955", "attempt": 3}}
+{"t": 1796088821.3476224, "topic": "aegis/comms/events", "data": {"t": 1796088821.34435, "src": "ground", "event": "CMD_RETRY", "msg_id": "6931c38c63e5", "attempt": 2}}
+{"t": 1796088821.3658705, "topic": "aegis/comms/events", "data": {"t": 1796088821.365365, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "b08db0688955"}}
+{"t": 1796088821.3744476, "topic": "aegis/ops/ack", "data": {"t": 1796088821.3744476, "ref": "REL-005", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "80ca92162224"}}
+{"t": 1796088821.3814409, "topic": "vehicle/can/cmd", "data": {"t": 1796088821.3799589, "msg_id": "6931c38c63e5", "cmd": "SET_PAYLOAD", "params": {"kg": 4.0, "ref": "REL-004"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088821.3819597, "topic": "aegis/comms/events", "data": {"t": 1796088821.380466, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "6931c38c63e5", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088821.5388453, "topic": "aegis/ops/ack", "data": {"t": 1796088821.5380654, "ref": "REL-003", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "b08db0688955", "rtt_ms": 1167.4, "tries": 3, "reason": null}}
+{"t": 1796088821.6431146, "topic": "aegis/ops/link_state", "data": {"t": 1796088821.6431146, "state": "DEGRADED", "loss_pct": 15.0, "latency_ms": 480.1, "silence_s": 0.06, "invalid_frames": 1, "last_status_at": 1796088818.6623073, "pending_commands": 3}}
+{"t": 1796088821.71388, "topic": "aegis/comms/events", "data": {"t": 1796088821.7127461, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "645a1bc43cc5"}}
+{"t": 1796088821.8435879, "topic": "aegis/comms/events", "data": {"t": 1796088821.8422, "src": "ground", "event": "CMD_RETRY", "msg_id": "645a1bc43cc5", "attempt": 7}}
+{"t": 1796088821.8454616, "topic": "aegis/comms/events", "data": {"t": 1796088821.844199, "src": "ground", "event": "CMD_RETRY", "msg_id": "6931c38c63e5", "attempt": 3}}
+{"t": 1796088821.8459737, "topic": "aegis/comms/events", "data": {"t": 1796088821.844199, "src": "ground", "event": "CMD_RETRY", "msg_id": "80ca92162224", "attempt": 2}}
+{"t": 1796088821.8648908, "topic": "aegis/ops/ack", "data": {"t": 1796088821.8643854, "ref": "REL-004", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "6931c38c63e5", "rtt_ms": 991.8, "tries": 3, "reason": null}}
+{"t": 1796088821.8748574, "topic": "aegis/ops/ack", "data": {"t": 1796088821.8748574, "ref": "REL-006", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "d0dc6ccd30d3"}}
+{"t": 1796088821.978985, "topic": "aegis/comms/events", "data": {"t": 1796088821.978985, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "6931c38c63e5"}}
+{"t": 1796088822.243079, "topic": "aegis/ops/link_state", "data": {"t": 1796088822.243079, "state": "DEGRADED", "loss_pct": 15.0, "latency_ms": 480.0, "silence_s": 0.02, "invalid_frames": 1, "last_status_at": 1796088818.6623073, "pending_commands": 3}}
+{"t": 1796088822.2463894, "topic": "aegis/comms/events", "data": {"t": 1796088822.2463894, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "645a1bc43cc5"}}
+{"t": 1796088822.2898943, "topic": "aegis/ops/ack", "data": {"t": 1796088822.2888665, "ref": "REL-000", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "645a1bc43cc5", "rtt_ms": 3419.6, "tries": 7, "reason": null}}
+{"t": 1796088822.2922878, "topic": "aegis/comms/events", "data": {"t": 1796088822.2912726, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "6931c38c63e5"}}
+{"t": 1796088822.3448038, "topic": "aegis/comms/events", "data": {"t": 1796088822.34181, "src": "ground", "event": "CMD_RETRY", "msg_id": "80ca92162224", "attempt": 3}}
+{"t": 1796088822.3448038, "topic": "aegis/comms/events", "data": {"t": 1796088822.34181, "src": "ground", "event": "CMD_RETRY", "msg_id": "d0dc6ccd30d3", "attempt": 2}}
+{"t": 1796088822.3495479, "topic": "vehicle/can/cmd", "data": {"t": 1796088822.347875, "msg_id": "d0dc6ccd30d3", "cmd": "SET_PAYLOAD", "params": {"kg": 6.0, "ref": "REL-006"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088822.3495479, "topic": "aegis/comms/events", "data": {"t": 1796088822.348802, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "d0dc6ccd30d3", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088822.375909, "topic": "aegis/ops/ack", "data": {"t": 1796088822.375909, "ref": "REL-007", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "59d6f1f7eddb"}}
+{"t": 1796088822.7471414, "topic": "aegis/comms/events", "data": {"t": 1796088822.7466345, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "d0dc6ccd30d3"}}
+{"t": 1796088822.8069627, "topic": "aegis/ops/ack", "data": {"t": 1796088822.8069627, "ref": "REL-006", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "d0dc6ccd30d3", "rtt_ms": 932.1, "tries": 2, "reason": null}}
+{"t": 1796088822.8423939, "topic": "aegis/comms/events", "data": {"t": 1796088822.8423939, "src": "ground", "event": "CMD_RETRY", "msg_id": "80ca92162224", "attempt": 4}}
+{"t": 1796088822.8454778, "topic": "aegis/comms/events", "data": {"t": 1796088822.8445477, "src": "ground", "event": "CMD_RETRY", "msg_id": "59d6f1f7eddb", "attempt": 2}}
+{"t": 1796088822.846134, "topic": "aegis/ops/link_state", "data": {"t": 1796088822.8423939, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 471.2, "silence_s": 0.04, "invalid_frames": 1, "last_status_at": 1796088818.6623073, "pending_commands": 2}}
+{"t": 1796088822.8772075, "topic": "aegis/ops/ack", "data": {"t": 1796088822.8764064, "ref": "REL-008", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "7f73bfd180a3"}}
+{"t": 1796088822.889123, "topic": "vehicle/can/cmd", "data": {"t": 1796088822.886972, "msg_id": "80ca92162224", "cmd": "SET_PAYLOAD", "params": {"kg": 5.0, "ref": "REL-005"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088822.889123, "topic": "aegis/comms/events", "data": {"t": 1796088822.886972, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "80ca92162224", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088823.2485237, "topic": "vehicle/can/cmd", "data": {"t": 1796088823.2465181, "msg_id": "59d6f1f7eddb", "cmd": "SET_PAYLOAD", "params": {"kg": 7.0, "ref": "REL-007"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088823.2485237, "topic": "aegis/comms/events", "data": {"t": 1796088823.2465181, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "59d6f1f7eddb", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088823.3483365, "topic": "aegis/comms/events", "data": {"t": 1796088823.346325, "src": "ground", "event": "CMD_RETRY", "msg_id": "80ca92162224", "attempt": 5}}
+{"t": 1796088823.3523598, "topic": "aegis/comms/events", "data": {"t": 1796088823.3483365, "src": "ground", "event": "CMD_RETRY", "msg_id": "59d6f1f7eddb", "attempt": 3}}
+{"t": 1796088823.3523598, "topic": "aegis/comms/events", "data": {"t": 1796088823.3503475, "src": "ground", "event": "CMD_RETRY", "msg_id": "7f73bfd180a3", "attempt": 2}}
+{"t": 1796088823.354371, "topic": "aegis/ops/link_state", "data": {"t": 1796088823.3443077, "state": "DEGRADED", "loss_pct": 15.0, "latency_ms": 460.8, "silence_s": 0.12, "invalid_frames": 1, "last_status_at": 1796088818.6623073, "pending_commands": 3}}
+{"t": 1796088823.3613176, "topic": "aegis/comms/events", "data": {"t": 1796088823.3599088, "src": "ground", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088823.3771913, "topic": "aegis/ops/ack", "data": {"t": 1796088823.3771913, "ref": "REL-009", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "b43679d93f21"}}
+{"t": 1796088823.3891225, "topic": "aegis/comms/events", "data": {"t": 1796088823.3891225, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "80ca92162224"}}
+{"t": 1796088823.4042957, "topic": "aegis/ops/ack", "data": {"t": 1796088823.4042957, "ref": "REL-005", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "80ca92162224", "rtt_ms": 2029.8, "tries": 5, "reason": null}}
+{"t": 1796088823.4449165, "topic": "vehicle/can/cmd", "data": {"t": 1796088823.4449165, "msg_id": "7f73bfd180a3", "cmd": "SET_PAYLOAD", "params": {"kg": 8.0, "ref": "REL-008"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088823.4483087, "topic": "aegis/comms/events", "data": {"t": 1796088823.4449165, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "7f73bfd180a3", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088823.6571724, "topic": "aegis/ops/ack", "data": {"t": 1796088823.6571724, "ref": "REL-007", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "59d6f1f7eddb", "rtt_ms": 1281.9, "tries": 3, "reason": null}}
+{"t": 1796088823.842901, "topic": "aegis/comms/events", "data": {"t": 1796088823.842901, "src": "ground", "event": "CMD_RETRY", "msg_id": "7f73bfd180a3", "attempt": 3}}
+{"t": 1796088823.842901, "topic": "aegis/comms/events", "data": {"t": 1796088823.842901, "src": "ground", "event": "CMD_RETRY", "msg_id": "b43679d93f21", "attempt": 2}}
+{"t": 1796088823.842901, "topic": "aegis/ops/ack", "data": {"t": 1796088823.842901, "ref": "REL-008", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "7f73bfd180a3", "rtt_ms": 967.2, "tries": 3, "reason": null}}
+{"t": 1796088823.8780687, "topic": "aegis/ops/ack", "data": {"t": 1796088823.8780687, "ref": "REL-010", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "b82b816ebebe"}}
+{"t": 1796088823.8808174, "topic": "aegis/comms/events", "data": {"t": 1796088823.8808174, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "7f73bfd180a3"}}
+{"t": 1796088823.9437926, "topic": "aegis/ops/link_state", "data": {"t": 1796088823.9437926, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 448.5, "silence_s": 0.1, "invalid_frames": 2, "last_status_at": 1796088818.6623073, "pending_commands": 2}}
+{"t": 1796088824.2179892, "topic": "aegis/comms/events", "data": {"t": 1796088824.2179892, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "7f73bfd180a3"}}
+{"t": 1796088824.338831, "topic": "vehicle/can/cmd", "data": {"t": 1796088824.338831, "msg_id": "b43679d93f21", "cmd": "SET_PAYLOAD", "params": {"kg": 9.0, "ref": "REL-009"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088824.338831, "topic": "aegis/comms/events", "data": {"t": 1796088824.338831, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "b43679d93f21", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088824.3459694, "topic": "aegis/comms/events", "data": {"t": 1796088824.343911, "src": "ground", "event": "CMD_RETRY", "msg_id": "b43679d93f21", "attempt": 3}}
+{"t": 1796088824.3459694, "topic": "aegis/comms/events", "data": {"t": 1796088824.343911, "src": "ground", "event": "CMD_RETRY", "msg_id": "b82b816ebebe", "attempt": 2}}
+{"t": 1796088824.3800704, "topic": "aegis/ops/ack", "data": {"t": 1796088824.3800704, "ref": "REL-011", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "f973a4c3f862"}}
+{"t": 1796088824.4812193, "topic": "vehicle/can/cmd", "data": {"t": 1796088824.4812193, "msg_id": "b82b816ebebe", "cmd": "SET_PAYLOAD", "params": {"kg": 10.0, "ref": "REL-010"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088824.4832258, "topic": "aegis/comms/events", "data": {"t": 1796088824.4812193, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "b82b816ebebe", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088824.5129495, "topic": "aegis/comms/events", "data": {"t": 1796088824.5120559, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088824.541717, "topic": "aegis/ops/link_state", "data": {"t": 1796088824.541717, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 442.8, "silence_s": 0.05, "invalid_frames": 2, "last_status_at": 1796088818.6623073, "pending_commands": 3}}
+{"t": 1796088824.6545558, "topic": "aegis/comms/events", "data": {"t": 1796088824.6537547, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088824.71743, "topic": "aegis/comms/events", "data": {"t": 1796088824.71743, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "b82b816ebebe"}}
+{"t": 1796088824.815466, "topic": "aegis/comms/events", "data": {"t": 1796088824.815466, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "b43679d93f21"}}
+{"t": 1796088824.8428986, "topic": "aegis/comms/events", "data": {"t": 1796088824.841891, "src": "ground", "event": "CMD_RETRY", "msg_id": "b43679d93f21", "attempt": 4}}
+{"t": 1796088824.8447282, "topic": "aegis/comms/events", "data": {"t": 1796088824.8441396, "src": "ground", "event": "CMD_RETRY", "msg_id": "b82b816ebebe", "attempt": 3}}
+{"t": 1796088824.8456879, "topic": "aegis/comms/events", "data": {"t": 1796088824.8441396, "src": "ground", "event": "CMD_RETRY", "msg_id": "f973a4c3f862", "attempt": 2}}
+{"t": 1796088824.8803797, "topic": "aegis/ops/ack", "data": {"t": 1796088824.8803797, "ref": "REL-012", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "c13f944f6520"}}
+{"t": 1796088824.909766, "topic": "aegis/ops/ack", "data": {"t": 1796088824.9077563, "ref": "REL-009", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "b43679d93f21", "rtt_ms": 1530.6, "tries": 4, "reason": null}}
+{"t": 1796088824.9540977, "topic": "aegis/ops/ack", "data": {"t": 1796088824.9540977, "ref": "REL-010", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "b82b816ebebe", "rtt_ms": 1076.0, "tries": 3, "reason": null}}
+{"t": 1796088825.041947, "topic": "aegis/ops/link_state", "data": {"t": 1796088825.041947, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 439.6, "silence_s": 0.09, "invalid_frames": 3, "last_status_at": 1796088818.6623073, "pending_commands": 2}}
+{"t": 1796088825.3438616, "topic": "aegis/comms/events", "data": {"t": 1796088825.3421018, "src": "ground", "event": "CMD_RETRY", "msg_id": "f973a4c3f862", "attempt": 3}}
+{"t": 1796088825.345867, "topic": "aegis/comms/events", "data": {"t": 1796088825.3421018, "src": "ground", "event": "CMD_RETRY", "msg_id": "c13f944f6520", "attempt": 2}}
+{"t": 1796088825.3830945, "topic": "aegis/ops/ack", "data": {"t": 1796088825.3830945, "ref": "REL-013", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "fb3afc0c4e01"}}
+{"t": 1796088825.3944669, "topic": "vehicle/can/cmd", "data": {"t": 1796088825.3917391, "msg_id": "c13f944f6520", "cmd": "SET_PAYLOAD", "params": {"kg": 12.0, "ref": "REL-012"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088825.3949726, "topic": "aegis/comms/events", "data": {"t": 1796088825.3937476, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "c13f944f6520", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088825.5436316, "topic": "aegis/ops/link_state", "data": {"t": 1796088825.5425782, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 453.2, "silence_s": 0.01, "invalid_frames": 3, "last_status_at": 1796088824.6638443, "pending_commands": 3}}
+{"t": 1796088825.7260587, "topic": "vehicle/can/cmd", "data": {"t": 1796088825.724054, "msg_id": "f973a4c3f862", "cmd": "SET_PAYLOAD", "params": {"kg": 11.0, "ref": "REL-011"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088825.7260587, "topic": "aegis/comms/events", "data": {"t": 1796088825.724054, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "f973a4c3f862", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088825.8040943, "topic": "aegis/comms/events", "data": {"t": 1796088825.8028767, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c13f944f6520"}}
+{"t": 1796088825.84458, "topic": "aegis/comms/events", "data": {"t": 1796088825.8425722, "src": "ground", "event": "CMD_RETRY", "msg_id": "f973a4c3f862", "attempt": 4}}
+{"t": 1796088825.8454642, "topic": "aegis/comms/events", "data": {"t": 1796088825.8425722, "src": "ground", "event": "CMD_RETRY", "msg_id": "c13f944f6520", "attempt": 3}}
+{"t": 1796088825.8463888, "topic": "aegis/comms/events", "data": {"t": 1796088825.8454642, "src": "ground", "event": "CMD_RETRY", "msg_id": "fb3afc0c4e01", "attempt": 2}}
+{"t": 1796088825.8828177, "topic": "aegis/ops/ack", "data": {"t": 1796088825.8828177, "ref": "REL-014", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "e0e709291aaf"}}
+{"t": 1796088825.9132588, "topic": "aegis/ops/ack", "data": {"t": 1796088825.9132588, "ref": "REL-012", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "c13f944f6520", "rtt_ms": 1032.9, "tries": 3, "reason": null}}
+{"t": 1796088826.1183827, "topic": "aegis/comms/events", "data": {"t": 1796088826.1183827, "src": "ground", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088826.1439793, "topic": "aegis/ops/link_state", "data": {"t": 1796088826.1421633, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 455.5, "silence_s": 0.17, "invalid_frames": 4, "last_status_at": 1796088824.6638443, "pending_commands": 3}}
+{"t": 1796088826.2944064, "topic": "aegis/ops/ack", "data": {"t": 1796088826.2932103, "ref": "REL-011", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "f973a4c3f862", "rtt_ms": 1913.1, "tries": 4, "reason": null}}
+{"t": 1796088826.34513, "topic": "aegis/comms/events", "data": {"t": 1796088826.342917, "src": "ground", "event": "CMD_RETRY", "msg_id": "fb3afc0c4e01", "attempt": 3}}
+{"t": 1796088826.3462532, "topic": "aegis/comms/events", "data": {"t": 1796088826.342917, "src": "ground", "event": "CMD_RETRY", "msg_id": "e0e709291aaf", "attempt": 2}}
+{"t": 1796088826.3837512, "topic": "aegis/ops/ack", "data": {"t": 1796088826.3837512, "ref": "REL-015", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "d0506aa20bd5"}}
+{"t": 1796088826.4373345, "topic": "vehicle/can/cmd", "data": {"t": 1796088826.435321, "msg_id": "e0e709291aaf", "cmd": "SET_PAYLOAD", "params": {"kg": 14.0, "ref": "REL-014"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088826.43934, "topic": "aegis/comms/events", "data": {"t": 1796088826.435321, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "e0e709291aaf", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088826.43934, "topic": "vehicle/can/cmd", "data": {"t": 1796088826.4373345, "msg_id": "fb3afc0c4e01", "cmd": "SET_PAYLOAD", "params": {"kg": 13.0, "ref": "REL-013"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088826.4399638, "topic": "aegis/comms/events", "data": {"t": 1796088826.4373345, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "fb3afc0c4e01", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088826.6430435, "topic": "aegis/ops/link_state", "data": {"t": 1796088826.6430435, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 447.4, "silence_s": 0.08, "invalid_frames": 4, "last_status_at": 1796088824.6638443, "pending_commands": 3}}
+{"t": 1796088826.73649, "topic": "aegis/comms/events", "data": {"t": 1796088826.7352347, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "fb3afc0c4e01"}}
+{"t": 1796088826.7833102, "topic": "aegis/comms/events", "data": {"t": 1796088826.7817762, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "e0e709291aaf"}}
+{"t": 1796088826.845704, "topic": "aegis/comms/events", "data": {"t": 1796088826.8438406, "src": "ground", "event": "CMD_RETRY", "msg_id": "fb3afc0c4e01", "attempt": 4}}
+{"t": 1796088826.8482287, "topic": "aegis/comms/events", "data": {"t": 1796088826.8450463, "src": "ground", "event": "CMD_RETRY", "msg_id": "e0e709291aaf", "attempt": 3}}
+{"t": 1796088826.8488, "topic": "aegis/comms/events", "data": {"t": 1796088826.845704, "src": "ground", "event": "CMD_RETRY", "msg_id": "d0506aa20bd5", "attempt": 2}}
+{"t": 1796088826.850438, "topic": "aegis/ops/ack", "data": {"t": 1796088826.8472176, "ref": "REL-014", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "e0e709291aaf", "rtt_ms": 965.1, "tries": 3, "reason": null}}
+{"t": 1796088826.884754, "topic": "aegis/ops/ack", "data": {"t": 1796088826.8835778, "ref": "REL-016", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "f40f6c6ad232"}}
+{"t": 1796088826.9691415, "topic": "vehicle/can/cmd", "data": {"t": 1796088826.9691415, "msg_id": "d0506aa20bd5", "cmd": "SET_PAYLOAD", "params": {"kg": 15.0, "ref": "REL-015"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088826.9691415, "topic": "aegis/comms/events", "data": {"t": 1796088826.9691415, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "d0506aa20bd5", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088826.9897127, "topic": "aegis/comms/events", "data": {"t": 1796088826.987696, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088827.1431086, "topic": "aegis/ops/link_state", "data": {"t": 1796088827.1431086, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 449.5, "silence_s": 0.01, "invalid_frames": 5, "last_status_at": 1796088824.6638443, "pending_commands": 3}}
+{"t": 1796088827.2085624, "topic": "aegis/ops/ack", "data": {"t": 1796088827.2067525, "ref": "REL-013", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "fb3afc0c4e01", "rtt_ms": 1825.8, "tries": 4, "reason": null}}
+{"t": 1796088827.261652, "topic": "aegis/comms/events", "data": {"t": 1796088827.2603712, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "fb3afc0c4e01"}}
+{"t": 1796088827.3412845, "topic": "vehicle/can/cmd", "data": {"t": 1796088827.3392782, "msg_id": "f40f6c6ad232", "cmd": "SET_PAYLOAD", "params": {"kg": 16.0, "ref": "REL-016"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088827.3422897, "topic": "aegis/comms/events", "data": {"t": 1796088827.3392782, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "f40f6c6ad232", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088827.3448024, "topic": "aegis/comms/events", "data": {"t": 1796088827.3427966, "src": "ground", "event": "CMD_RETRY", "msg_id": "d0506aa20bd5", "attempt": 3}}
+{"t": 1796088827.3458261, "topic": "aegis/comms/events", "data": {"t": 1796088827.3427966, "src": "ground", "event": "CMD_RETRY", "msg_id": "f40f6c6ad232", "attempt": 2}}
+{"t": 1796088827.3845706, "topic": "aegis/ops/ack", "data": {"t": 1796088827.3845706, "ref": "REL-017", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "43a7d66fb0f1"}}
+{"t": 1796088827.4517255, "topic": "aegis/ops/ack", "data": {"t": 1796088827.4512186, "ref": "REL-015", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "d0506aa20bd5", "rtt_ms": 1068.0, "tries": 3, "reason": null}}
+{"t": 1796088827.6452174, "topic": "aegis/ops/link_state", "data": {"t": 1796088827.6432002, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 432.0, "silence_s": 0.19, "invalid_frames": 5, "last_status_at": 1796088826.6627982, "pending_commands": 2}}
+{"t": 1796088827.8158417, "topic": "aegis/ops/ack", "data": {"t": 1796088827.8151116, "ref": "REL-016", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "f40f6c6ad232", "rtt_ms": 931.5, "tries": 2, "reason": null}}
+{"t": 1796088827.8319912, "topic": "vehicle/can/cmd", "data": {"t": 1796088827.830704, "msg_id": "43a7d66fb0f1", "cmd": "SET_PAYLOAD", "params": {"kg": 17.0, "ref": "REL-017"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088827.8325472, "topic": "aegis/comms/events", "data": {"t": 1796088827.830704, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "43a7d66fb0f1", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088827.8431618, "topic": "aegis/comms/events", "data": {"t": 1796088827.8417172, "src": "ground", "event": "CMD_RETRY", "msg_id": "43a7d66fb0f1", "attempt": 2}}
+{"t": 1796088827.863546, "topic": "aegis/comms/events", "data": {"t": 1796088827.863546, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "f40f6c6ad232"}}
+{"t": 1796088827.8916018, "topic": "aegis/comms/events", "data": {"t": 1796088827.8895946, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "d0506aa20bd5"}}
+{"t": 1796088827.894615, "topic": "aegis/ops/ack", "data": {"t": 1796088827.894615, "ref": "REL-018", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "02c9c7d99abb"}}
+{"t": 1796088828.2370403, "topic": "aegis/comms/events", "data": {"t": 1796088828.2370403, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "43a7d66fb0f1"}}
+{"t": 1796088828.2370403, "topic": "aegis/ops/ack", "data": {"t": 1796088828.2359796, "ref": "REL-017", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "43a7d66fb0f1", "rtt_ms": 851.4, "tries": 2, "reason": null}}
+{"t": 1796088828.2430172, "topic": "aegis/ops/link_state", "data": {"t": 1796088828.2420235, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 446.4, "silence_s": 0.01, "invalid_frames": 5, "last_status_at": 1796088826.6627982, "pending_commands": 1}}
+{"t": 1796088828.3307087, "topic": "vehicle/can/cmd", "data": {"t": 1796088828.328479, "msg_id": "02c9c7d99abb", "cmd": "SET_PAYLOAD", "params": {"kg": 18.0, "ref": "REL-018"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088828.3307087, "topic": "aegis/comms/events", "data": {"t": 1796088828.328479, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "02c9c7d99abb", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088828.3980534, "topic": "aegis/ops/ack", "data": {"t": 1796088828.3969936, "ref": "REL-019", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "62ffada88122"}}
+{"t": 1796088828.4433794, "topic": "aegis/comms/events", "data": {"t": 1796088828.4425247, "src": "ground", "event": "CMD_RETRY", "msg_id": "02c9c7d99abb", "attempt": 2}}
+{"t": 1796088828.7450418, "topic": "aegis/ops/link_state", "data": {"t": 1796088828.7436397, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 452.3, "silence_s": 0.1, "invalid_frames": 5, "last_status_at": 1796088826.6627982, "pending_commands": 2}}
+{"t": 1796088828.898615, "topic": "aegis/ops/ack", "data": {"t": 1796088828.897746, "ref": "REL-020", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "238b368a5ca1"}}
+{"t": 1796088828.9451764, "topic": "aegis/comms/events", "data": {"t": 1796088828.9430785, "src": "ground", "event": "CMD_RETRY", "msg_id": "02c9c7d99abb", "attempt": 3}}
+{"t": 1796088828.946115, "topic": "aegis/comms/events", "data": {"t": 1796088828.9451764, "src": "ground", "event": "CMD_RETRY", "msg_id": "62ffada88122", "attempt": 2}}
+{"t": 1796088828.9673746, "topic": "vehicle/can/cmd", "data": {"t": 1796088828.9653687, "msg_id": "62ffada88122", "cmd": "SET_PAYLOAD", "params": {"kg": 19.0, "ref": "REL-019"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088828.9673746, "topic": "aegis/comms/events", "data": {"t": 1796088828.9653687, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "62ffada88122", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088829.3436325, "topic": "aegis/ops/link_state", "data": {"t": 1796088829.3424082, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 454.9, "silence_s": 0.08, "invalid_frames": 5, "last_status_at": 1796088826.6627982, "pending_commands": 3}}
+{"t": 1796088829.3662472, "topic": "vehicle/can/cmd", "data": {"t": 1796088829.3662472, "msg_id": "238b368a5ca1", "cmd": "SET_PAYLOAD", "params": {"kg": 20.0, "ref": "REL-020"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088829.3683352, "topic": "aegis/comms/events", "data": {"t": 1796088829.3662472, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "238b368a5ca1", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088829.3985054, "topic": "aegis/ops/ack", "data": {"t": 1796088829.3985054, "ref": "REL-021", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "301b2e74e5b8"}}
+{"t": 1796088829.441484, "topic": "aegis/comms/events", "data": {"t": 1796088829.441484, "src": "ground", "event": "CMD_RETRY", "msg_id": "02c9c7d99abb", "attempt": 4}}
+{"t": 1796088829.4454582, "topic": "aegis/comms/events", "data": {"t": 1796088829.4435275, "src": "ground", "event": "CMD_RETRY", "msg_id": "62ffada88122", "attempt": 3}}
+{"t": 1796088829.4454582, "topic": "aegis/comms/events", "data": {"t": 1796088829.4441717, "src": "ground", "event": "CMD_RETRY", "msg_id": "238b368a5ca1", "attempt": 2}}
+{"t": 1796088829.5165787, "topic": "aegis/ops/ack", "data": {"t": 1796088829.515724, "ref": "REL-019", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "62ffada88122", "rtt_ms": 1120.1, "tries": 3, "reason": null}}
+{"t": 1796088829.8673403, "topic": "vehicle/can/cmd", "data": {"t": 1796088829.8656898, "msg_id": "301b2e74e5b8", "cmd": "SET_PAYLOAD", "params": {"kg": 21.0, "ref": "REL-021"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088829.8679287, "topic": "aegis/comms/events", "data": {"t": 1796088829.8656898, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "301b2e74e5b8", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088829.9019399, "topic": "aegis/ops/ack", "data": {"t": 1796088829.899609, "ref": "REL-022", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "107fa8919e85"}}
+{"t": 1796088829.946239, "topic": "aegis/ops/ack", "data": {"t": 1796088829.94388, "ref": "REL-020", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "238b368a5ca1", "rtt_ms": 1046.7, "tries": 2, "reason": null}}
+{"t": 1796088829.9469748, "topic": "aegis/comms/events", "data": {"t": 1796088829.9453542, "src": "ground", "event": "CMD_RETRY", "msg_id": "02c9c7d99abb", "attempt": 5}}
+{"t": 1796088829.9485235, "topic": "aegis/comms/events", "data": {"t": 1796088829.9469748, "src": "ground", "event": "CMD_RETRY", "msg_id": "301b2e74e5b8", "attempt": 2}}
+{"t": 1796088829.9491863, "topic": "aegis/ops/link_state", "data": {"t": 1796088829.94388, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 452.0, "silence_s": 0.0, "invalid_frames": 5, "last_status_at": 1796088826.6627982, "pending_commands": 3}}
+{"t": 1796088829.9609797, "topic": "aegis/comms/events", "data": {"t": 1796088829.9609797, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "02c9c7d99abb"}}
+{"t": 1796088830.3584392, "topic": "aegis/comms/events", "data": {"t": 1796088830.3564312, "src": "ground", "event": "CMD_RETRY", "msg_id": "107fa8919e85", "attempt": 2}}
+{"t": 1796088830.3649654, "topic": "aegis/comms/events", "data": {"t": 1796088830.3629594, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "02c9c7d99abb"}}
+{"t": 1796088830.3649654, "topic": "vehicle/can/cmd", "data": {"t": 1796088830.3629594, "msg_id": "107fa8919e85", "cmd": "SET_PAYLOAD", "params": {"kg": 22.0, "ref": "REL-022"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088830.3669748, "topic": "aegis/comms/events", "data": {"t": 1796088830.3629594, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "107fa8919e85", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088830.4227097, "topic": "aegis/ops/ack", "data": {"t": 1796088830.4227097, "ref": "REL-023", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "16c397fe0499"}}
+{"t": 1796088830.4438348, "topic": "aegis/comms/events", "data": {"t": 1796088830.4420896, "src": "ground", "event": "CMD_RETRY", "msg_id": "02c9c7d99abb", "attempt": 6}}
+{"t": 1796088830.4438348, "topic": "aegis/comms/events", "data": {"t": 1796088830.4420896, "src": "ground", "event": "CMD_RETRY", "msg_id": "301b2e74e5b8", "attempt": 3}}
+{"t": 1796088830.4717758, "topic": "aegis/ops/ack", "data": {"t": 1796088830.4717758, "ref": "REL-021", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "301b2e74e5b8", "rtt_ms": 1073.3, "tries": 3, "reason": null}}
+{"t": 1796088830.543494, "topic": "aegis/comms/events", "data": {"t": 1796088830.5409298, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "301b2e74e5b8"}}
+{"t": 1796088830.5460122, "topic": "aegis/ops/link_state", "data": {"t": 1796088830.5429494, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 464.9, "silence_s": 0.05, "invalid_frames": 5, "last_status_at": 1796088826.6627982, "pending_commands": 3}}
+{"t": 1796088830.7322526, "topic": "aegis/comms/events", "data": {"t": 1796088830.7310085, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "107fa8919e85"}}
+{"t": 1796088830.8438075, "topic": "aegis/comms/events", "data": {"t": 1796088830.8417995, "src": "ground", "event": "CMD_RETRY", "msg_id": "107fa8919e85", "attempt": 3}}
+{"t": 1796088830.924559, "topic": "aegis/ops/ack", "data": {"t": 1796088830.9216957, "ref": "REL-024", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "5d1b088bd7e5"}}
+{"t": 1796088830.937211, "topic": "vehicle/can/cmd", "data": {"t": 1796088830.9358375, "msg_id": "16c397fe0499", "cmd": "SET_PAYLOAD", "params": {"kg": 23.0, "ref": "REL-023"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088830.937211, "topic": "aegis/comms/events", "data": {"t": 1796088830.9358375, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "16c397fe0499", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088830.943857, "topic": "aegis/comms/events", "data": {"t": 1796088830.941818, "src": "ground", "event": "CMD_RETRY", "msg_id": "02c9c7d99abb", "attempt": 7}}
+{"t": 1796088830.943857, "topic": "aegis/comms/events", "data": {"t": 1796088830.943249, "src": "ground", "event": "CMD_RETRY", "msg_id": "16c397fe0499", "attempt": 2}}
+{"t": 1796088830.9833422, "topic": "aegis/comms/events", "data": {"t": 1796088830.9821954, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "02c9c7d99abb"}}
+{"t": 1796088831.0643985, "topic": "aegis/comms/events", "data": {"t": 1796088831.0643985, "src": "ground", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088831.1416187, "topic": "aegis/ops/link_state", "data": {"t": 1796088831.1416187, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 465.9, "silence_s": 0.09, "invalid_frames": 6, "last_status_at": 1796088826.6627982, "pending_commands": 4}}
+{"t": 1796088831.2462516, "topic": "aegis/ops/ack", "data": {"t": 1796088831.2455318, "ref": "REL-022", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "107fa8919e85", "rtt_ms": 1345.9, "tries": 3, "reason": null}}
+{"t": 1796088831.4202983, "topic": "aegis/comms/events", "data": {"t": 1796088831.4202983, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088831.4233236, "topic": "aegis/ops/ack", "data": {"t": 1796088831.4233236, "ref": "REL-025", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "dbdcb9f923b4"}}
+{"t": 1796088831.4364555, "topic": "vehicle/can/cmd", "data": {"t": 1796088831.434848, "msg_id": "5d1b088bd7e5", "cmd": "SET_PAYLOAD", "params": {"kg": 24.0, "ref": "REL-024"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088831.4364555, "topic": "aegis/ops/ack", "data": {"t": 1796088831.4364555, "ref": "REL-023", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "16c397fe0499", "rtt_ms": 1015.8, "tries": 2, "reason": null}}
+{"t": 1796088831.4364555, "topic": "aegis/comms/events", "data": {"t": 1796088831.434848, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "5d1b088bd7e5", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088831.4421077, "topic": "aegis/comms/events", "data": {"t": 1796088831.4421077, "src": "ground", "event": "CMD_RETRY", "msg_id": "02c9c7d99abb", "attempt": 8}}
+{"t": 1796088831.4421077, "topic": "aegis/comms/events", "data": {"t": 1796088831.4421077, "src": "ground", "event": "CMD_RETRY", "msg_id": "5d1b088bd7e5", "attempt": 2}}
+{"t": 1796088831.5003579, "topic": "aegis/comms/events", "data": {"t": 1796088831.5003579, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "02c9c7d99abb"}}
+{"t": 1796088831.5949807, "topic": "aegis/comms/events", "data": {"t": 1796088831.5929632, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "16c397fe0499"}}
+{"t": 1796088831.6444705, "topic": "aegis/ops/link_state", "data": {"t": 1796088831.6424644, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 486.6, "silence_s": 0.1, "invalid_frames": 7, "last_status_at": 1796088826.6627982, "pending_commands": 3}}
+{"t": 1796088831.829036, "topic": "aegis/comms/events", "data": {"t": 1796088831.829036, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088831.8626714, "topic": "vehicle/can/cmd", "data": {"t": 1796088831.8626714, "msg_id": "dbdcb9f923b4", "cmd": "SET_PAYLOAD", "params": {"kg": 25.0, "ref": "REL-025"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088831.8626714, "topic": "aegis/comms/events", "data": {"t": 1796088831.8626714, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "dbdcb9f923b4", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088831.92875, "topic": "aegis/ops/ack", "data": {"t": 1796088831.9273794, "ref": "REL-026", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "dccc45cb5bf4"}}
+{"t": 1796088831.9448035, "topic": "aegis/comms/events", "data": {"t": 1796088831.9421532, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "02c9c7d99abb"}}
+{"t": 1796088831.9448035, "topic": "aegis/comms/events", "data": {"t": 1796088831.9421532, "src": "ground", "event": "CMD_RETRY", "msg_id": "5d1b088bd7e5", "attempt": 3}}
+{"t": 1796088831.9474263, "topic": "aegis/comms/events", "data": {"t": 1796088831.9448035, "src": "ground", "event": "CMD_RETRY", "msg_id": "dbdcb9f923b4", "attempt": 2}}
+{"t": 1796088832.2425914, "topic": "aegis/ops/link_state", "data": {"t": 1796088832.2425914, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 486.1, "silence_s": 0.03, "invalid_frames": 8, "last_status_at": 1796088831.663407, "pending_commands": 4}}
+{"t": 1796088832.4064245, "topic": "vehicle/can/cmd", "data": {"t": 1796088832.4064245, "msg_id": "dccc45cb5bf4", "cmd": "SET_PAYLOAD", "params": {"kg": 26.0, "ref": "REL-026"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088832.4084337, "topic": "aegis/comms/events", "data": {"t": 1796088832.4064245, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "dccc45cb5bf4", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088832.4275017, "topic": "aegis/ops/ack", "data": {"t": 1796088832.4275017, "ref": "REL-027", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "c9a39a8a74e2"}}
+{"t": 1796088832.4439979, "topic": "aegis/comms/events", "data": {"t": 1796088832.4439979, "src": "ground", "event": "CMD_RETRY", "msg_id": "5d1b088bd7e5", "attempt": 4}}
+{"t": 1796088832.4470475, "topic": "aegis/comms/events", "data": {"t": 1796088832.4439979, "src": "ground", "event": "CMD_RETRY", "msg_id": "dbdcb9f923b4", "attempt": 3}}
+{"t": 1796088832.4482603, "topic": "aegis/comms/events", "data": {"t": 1796088832.4439979, "src": "ground", "event": "CMD_RETRY", "msg_id": "dccc45cb5bf4", "attempt": 2}}
+{"t": 1796088832.4649417, "topic": "aegis/comms/events", "data": {"t": 1796088832.4649417, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088832.4649417, "topic": "aegis/ops/ack", "data": {"t": 1796088832.4649417, "ref": "REL-018", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "02c9c7d99abb", "rtt_ms": 4570.3, "tries": 8, "reason": null}}
+{"t": 1796088832.7448587, "topic": "aegis/ops/link_state", "data": {"t": 1796088832.7428434, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 470.1, "silence_s": 0.02, "invalid_frames": 9, "last_status_at": 1796088831.663407, "pending_commands": 4}}
+{"t": 1796088832.9150052, "topic": "vehicle/can/cmd", "data": {"t": 1796088832.91345, "msg_id": "c9a39a8a74e2", "cmd": "SET_PAYLOAD", "params": {"kg": 27.0, "ref": "REL-027"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088832.9150052, "topic": "aegis/comms/events", "data": {"t": 1796088832.91345, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "c9a39a8a74e2", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088832.9289331, "topic": "aegis/ops/ack", "data": {"t": 1796088832.9267726, "ref": "REL-028", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "552b690e729b"}}
+{"t": 1796088832.9478002, "topic": "aegis/comms/events", "data": {"t": 1796088832.9429266, "src": "ground", "event": "CMD_RETRY", "msg_id": "5d1b088bd7e5", "attempt": 5}}
+{"t": 1796088832.9478002, "topic": "aegis/comms/events", "data": {"t": 1796088832.9429266, "src": "ground", "event": "CMD_RETRY", "msg_id": "dbdcb9f923b4", "attempt": 4}}
+{"t": 1796088832.9493594, "topic": "aegis/comms/events", "data": {"t": 1796088832.9429266, "src": "ground", "event": "CMD_RETRY", "msg_id": "dccc45cb5bf4", "attempt": 3}}
+{"t": 1796088832.9493594, "topic": "aegis/comms/events", "data": {"t": 1796088832.9449327, "src": "ground", "event": "CMD_RETRY", "msg_id": "c9a39a8a74e2", "attempt": 2}}
+{"t": 1796088832.9928694, "topic": "aegis/comms/events", "data": {"t": 1796088832.9916713, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5d1b088bd7e5"}}
+{"t": 1796088833.0212276, "topic": "aegis/ops/ack", "data": {"t": 1796088833.020375, "ref": "REL-026", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "dccc45cb5bf4", "rtt_ms": 1093.7, "tries": 3, "reason": null}}
+{"t": 1796088833.036317, "topic": "aegis/comms/events", "data": {"t": 1796088833.036317, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "dbdcb9f923b4"}}
+{"t": 1796088833.0768187, "topic": "aegis/comms/events", "data": {"t": 1796088833.074809, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "dccc45cb5bf4"}}
+{"t": 1796088833.2474992, "topic": "aegis/ops/link_state", "data": {"t": 1796088833.2443333, "state": "DEGRADED", "loss_pct": 55.0, "latency_ms": 471.3, "silence_s": 0.04, "invalid_frames": 9, "last_status_at": 1796088832.6634867, "pending_commands": 4}}
+{"t": 1796088833.3842328, "topic": "aegis/comms/events", "data": {"t": 1796088833.3842328, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5d1b088bd7e5"}}
+{"t": 1796088833.4302328, "topic": "aegis/ops/ack", "data": {"t": 1796088833.427506, "ref": "REL-029", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "4c3d997dc6cb"}}
+{"t": 1796088833.4469335, "topic": "aegis/comms/events", "data": {"t": 1796088833.442406, "src": "ground", "event": "CMD_RETRY", "msg_id": "5d1b088bd7e5", "attempt": 6}}
+{"t": 1796088833.4479418, "topic": "aegis/comms/events", "data": {"t": 1796088833.444415, "src": "ground", "event": "CMD_RETRY", "msg_id": "dbdcb9f923b4", "attempt": 5}}
+{"t": 1796088833.449949, "topic": "aegis/comms/events", "data": {"t": 1796088833.444415, "src": "ground", "event": "CMD_RETRY", "msg_id": "c9a39a8a74e2", "attempt": 3}}
+{"t": 1796088833.449949, "topic": "aegis/comms/events", "data": {"t": 1796088833.444415, "src": "ground", "event": "CMD_RETRY", "msg_id": "552b690e729b", "attempt": 2}}
+{"t": 1796088833.5155067, "topic": "vehicle/can/cmd", "data": {"t": 1796088833.5146966, "msg_id": "552b690e729b", "cmd": "SET_PAYLOAD", "params": {"kg": 28.0, "ref": "REL-028"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088833.5174131, "topic": "aegis/comms/events", "data": {"t": 1796088833.5155067, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "552b690e729b", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088833.5466146, "topic": "aegis/ops/ack", "data": {"t": 1796088833.5442865, "ref": "REL-025", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "dbdcb9f923b4", "rtt_ms": 2121.0, "tries": 5, "reason": null}}
+{"t": 1796088833.5650585, "topic": "aegis/comms/events", "data": {"t": 1796088833.56304, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "dccc45cb5bf4"}}
+{"t": 1796088833.5737128, "topic": "aegis/comms/events", "data": {"t": 1796088833.5737128, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "dbdcb9f923b4"}}
+{"t": 1796088833.705885, "topic": "aegis/comms/events", "data": {"t": 1796088833.7038608, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c9a39a8a74e2"}}
+{"t": 1796088833.8439293, "topic": "aegis/ops/link_state", "data": {"t": 1796088833.8421738, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 459.6, "silence_s": 0.22, "invalid_frames": 9, "last_status_at": 1796088832.6634867, "pending_commands": 4}}
+{"t": 1796088833.8753738, "topic": "vehicle/can/cmd", "data": {"t": 1796088833.8753738, "msg_id": "4c3d997dc6cb", "cmd": "SET_PAYLOAD", "params": {"kg": 29.0, "ref": "REL-029"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088833.8753738, "topic": "aegis/comms/events", "data": {"t": 1796088833.8753738, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "4c3d997dc6cb", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088833.928336, "topic": "aegis/ops/ack", "data": {"t": 1796088833.928336, "ref": "REL-030", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "7cd2822a1b12"}}
+{"t": 1796088833.9423206, "topic": "aegis/comms/events", "data": {"t": 1796088833.9423206, "src": "ground", "event": "CMD_RETRY", "msg_id": "5d1b088bd7e5", "attempt": 7}}
+{"t": 1796088833.9423206, "topic": "aegis/comms/events", "data": {"t": 1796088833.9423206, "src": "ground", "event": "CMD_RETRY", "msg_id": "c9a39a8a74e2", "attempt": 4}}
+{"t": 1796088833.947528, "topic": "aegis/comms/events", "data": {"t": 1796088833.9423206, "src": "ground", "event": "CMD_RETRY", "msg_id": "552b690e729b", "attempt": 3}}
+{"t": 1796088833.947528, "topic": "aegis/comms/events", "data": {"t": 1796088833.9423206, "src": "ground", "event": "CMD_RETRY", "msg_id": "4c3d997dc6cb", "attempt": 2}}
+{"t": 1796088833.9525275, "topic": "aegis/comms/events", "data": {"t": 1796088833.9497333, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "dbdcb9f923b4"}}
+{"t": 1796088833.9525275, "topic": "aegis/comms/events", "data": {"t": 1796088833.9497333, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088833.9854138, "topic": "aegis/comms/events", "data": {"t": 1796088833.9854138, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5d1b088bd7e5"}}
+{"t": 1796088834.0510135, "topic": "aegis/comms/events", "data": {"t": 1796088834.0510135, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088834.0662746, "topic": "aegis/ops/ack", "data": {"t": 1796088834.0662746, "ref": "REL-028", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "552b690e729b", "rtt_ms": 1139.5, "tries": 3, "reason": null}}
+{"t": 1796088834.1145031, "topic": "aegis/comms/events", "data": {"t": 1796088834.1145031, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "552b690e729b"}}
+{"t": 1796088834.2433515, "topic": "aegis/ops/ack", "data": {"t": 1796088834.2413585, "ref": "REL-027", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "c9a39a8a74e2", "rtt_ms": 1814.4, "tries": 4, "reason": null}}
+{"t": 1796088834.4071076, "topic": "aegis/comms/events", "data": {"t": 1796088834.4071076, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5d1b088bd7e5"}}
+{"t": 1796088834.428669, "topic": "aegis/ops/ack", "data": {"t": 1796088834.428669, "ref": "REL-031", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "50492394e3f6"}}
+{"t": 1796088834.446762, "topic": "aegis/comms/events", "data": {"t": 1796088834.4421039, "src": "ground", "event": "CMD_RETRY", "msg_id": "5d1b088bd7e5", "attempt": 8}}
+{"t": 1796088834.446762, "topic": "aegis/comms/events", "data": {"t": 1796088834.445316, "src": "ground", "event": "CMD_RETRY", "msg_id": "4c3d997dc6cb", "attempt": 3}}
+{"t": 1796088834.446762, "topic": "aegis/comms/events", "data": {"t": 1796088834.445316, "src": "ground", "event": "CMD_RETRY", "msg_id": "7cd2822a1b12", "attempt": 2}}
+{"t": 1796088834.446762, "topic": "aegis/ops/link_state", "data": {"t": 1796088834.4421039, "state": "DEGRADED", "loss_pct": 50.0, "latency_ms": 468.6, "silence_s": 0.08, "invalid_frames": 11, "last_status_at": 1796088833.682352, "pending_commands": 4}}
+{"t": 1796088834.4628556, "topic": "aegis/comms/events", "data": {"t": 1796088834.4628556, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c9a39a8a74e2"}}
+{"t": 1796088834.5222445, "topic": "aegis/comms/events", "data": {"t": 1796088834.521114, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "552b690e729b"}}
+{"t": 1796088834.5490646, "topic": "aegis/ops/ack", "data": {"t": 1796088834.5485578, "ref": "REL-024", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "5d1b088bd7e5", "rtt_ms": 3626.9, "tries": 8, "reason": null}}
+{"t": 1796088834.6467597, "topic": "aegis/comms/events", "data": {"t": 1796088834.6467597, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "4c3d997dc6cb"}}
+{"t": 1796088834.7865734, "topic": "aegis/comms/events", "data": {"t": 1796088834.7865734, "src": "ground", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088834.8513556, "topic": "aegis/comms/events", "data": {"t": 1796088834.8513556, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5d1b088bd7e5"}}
+{"t": 1796088834.9317741, "topic": "aegis/ops/ack", "data": {"t": 1796088834.9317741, "ref": "REL-032", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "014f6fbf8278"}}
+{"t": 1796088834.935001, "topic": "vehicle/can/cmd", "data": {"t": 1796088834.9317741, "msg_id": "7cd2822a1b12", "cmd": "SET_PAYLOAD", "params": {"kg": 30.0, "ref": "REL-030"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088834.935001, "topic": "aegis/comms/events", "data": {"t": 1796088834.9317741, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "7cd2822a1b12", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088834.9460168, "topic": "aegis/comms/events", "data": {"t": 1796088834.9420831, "src": "ground", "event": "CMD_RETRY", "msg_id": "4c3d997dc6cb", "attempt": 4}}
+{"t": 1796088834.9460168, "topic": "aegis/comms/events", "data": {"t": 1796088834.9420831, "src": "ground", "event": "CMD_RETRY", "msg_id": "7cd2822a1b12", "attempt": 3}}
+{"t": 1796088834.9460168, "topic": "aegis/comms/events", "data": {"t": 1796088834.9420831, "src": "ground", "event": "CMD_RETRY", "msg_id": "50492394e3f6", "attempt": 2}}
+{"t": 1796088835.044401, "topic": "aegis/ops/link_state", "data": {"t": 1796088835.044401, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 464.6, "silence_s": 0.08, "invalid_frames": 12, "last_status_at": 1796088833.682352, "pending_commands": 4}}
+{"t": 1796088835.0840006, "topic": "aegis/ops/ack", "data": {"t": 1796088835.0840006, "ref": "REL-029", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "4c3d997dc6cb", "rtt_ms": 1656.5, "tries": 4, "reason": null}}
+{"t": 1796088835.346397, "topic": "vehicle/can/cmd", "data": {"t": 1796088835.3420873, "msg_id": "014f6fbf8278", "cmd": "SET_PAYLOAD", "params": {"kg": 32.0, "ref": "REL-032"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088835.346397, "topic": "aegis/comms/events", "data": {"t": 1796088835.3420873, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "014f6fbf8278", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088835.43243, "topic": "aegis/ops/ack", "data": {"t": 1796088835.43243, "ref": "REL-033", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "2cdd1d3d204e"}}
+{"t": 1796088835.446503, "topic": "aegis/comms/events", "data": {"t": 1796088835.4422596, "src": "ground", "event": "CMD_RETRY", "msg_id": "7cd2822a1b12", "attempt": 4}}
+{"t": 1796088835.4473803, "topic": "aegis/comms/events", "data": {"t": 1796088835.443649, "src": "ground", "event": "CMD_RETRY", "msg_id": "50492394e3f6", "attempt": 3}}
+{"t": 1796088835.4473803, "topic": "aegis/comms/events", "data": {"t": 1796088835.443649, "src": "ground", "event": "CMD_RETRY", "msg_id": "014f6fbf8278", "attempt": 2}}
+{"t": 1796088835.4723897, "topic": "aegis/ops/ack", "data": {"t": 1796088835.4723897, "ref": "REL-030", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "7cd2822a1b12", "rtt_ms": 1544.1, "tries": 4, "reason": null}}
+{"t": 1796088835.658701, "topic": "aegis/ops/link_state", "data": {"t": 1796088835.642656, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 461.5, "silence_s": 0.12, "invalid_frames": 12, "last_status_at": 1796088834.6643567, "pending_commands": 3}}
+{"t": 1796088835.805486, "topic": "aegis/ops/ack", "data": {"t": 1796088835.805486, "ref": "REL-032", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "014f6fbf8278", "rtt_ms": 873.7, "tries": 2, "reason": null}}
+{"t": 1796088835.8535707, "topic": "vehicle/can/cmd", "data": {"t": 1796088835.8423803, "msg_id": "2cdd1d3d204e", "cmd": "SET_PAYLOAD", "params": {"kg": 33.0, "ref": "REL-033"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088835.8535707, "topic": "aegis/comms/events", "data": {"t": 1796088835.8488407, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "2cdd1d3d204e", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088835.8535707, "topic": "aegis/comms/events", "data": {"t": 1796088835.8509436, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "7cd2822a1b12"}}
+{"t": 1796088835.9334118, "topic": "aegis/ops/ack", "data": {"t": 1796088835.9334118, "ref": "REL-034", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "9f929f9b251d"}}
+{"t": 1796088835.9424458, "topic": "aegis/comms/events", "data": {"t": 1796088835.9424458, "src": "ground", "event": "CMD_RETRY", "msg_id": "50492394e3f6", "attempt": 4}}
+{"t": 1796088835.9424458, "topic": "aegis/comms/events", "data": {"t": 1796088835.9424458, "src": "ground", "event": "CMD_RETRY", "msg_id": "2cdd1d3d204e", "attempt": 2}}
+{"t": 1796088836.0412982, "topic": "aegis/comms/events", "data": {"t": 1796088836.0388005, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "014f6fbf8278"}}
+{"t": 1796088836.1069846, "topic": "vehicle/can/cmd", "data": {"t": 1796088836.1069846, "msg_id": "50492394e3f6", "cmd": "SET_PAYLOAD", "params": {"kg": 31.0, "ref": "REL-031"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088836.1069846, "topic": "aegis/comms/events", "data": {"t": 1796088836.1069846, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "50492394e3f6", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088836.143316, "topic": "aegis/ops/link_state", "data": {"t": 1796088836.143316, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 449.6, "silence_s": 0.07, "invalid_frames": 12, "last_status_at": 1796088835.6627493, "pending_commands": 3}}
+{"t": 1796088836.305084, "topic": "aegis/ops/ack", "data": {"t": 1796088836.305084, "ref": "REL-033", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "2cdd1d3d204e", "rtt_ms": 874.7, "tries": 2, "reason": null}}
+{"t": 1796088836.3545952, "topic": "aegis/comms/events", "data": {"t": 1796088836.3536665, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088836.4032085, "topic": "aegis/comms/events", "data": {"t": 1796088836.4011922, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "50492394e3f6"}}
+{"t": 1796088836.4341605, "topic": "aegis/ops/ack", "data": {"t": 1796088836.4341605, "ref": "REL-035", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "abbb9b2c96b3"}}
+{"t": 1796088836.4459715, "topic": "aegis/comms/events", "data": {"t": 1796088836.442297, "src": "ground", "event": "CMD_RETRY", "msg_id": "50492394e3f6", "attempt": 5}}
+{"t": 1796088836.447489, "topic": "aegis/comms/events", "data": {"t": 1796088836.442297, "src": "ground", "event": "CMD_RETRY", "msg_id": "9f929f9b251d", "attempt": 2}}
+{"t": 1796088836.4973142, "topic": "aegis/comms/events", "data": {"t": 1796088836.4973142, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "2cdd1d3d204e"}}
+{"t": 1796088836.7009797, "topic": "aegis/ops/ack", "data": {"t": 1796088836.7009797, "ref": "REL-031", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "50492394e3f6", "rtt_ms": 2272.3, "tries": 5, "reason": null}}
+{"t": 1796088836.742378, "topic": "aegis/ops/link_state", "data": {"t": 1796088836.742378, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 445.7, "silence_s": 0.04, "invalid_frames": 12, "last_status_at": 1796088835.6627493, "pending_commands": 2}}
+{"t": 1796088836.8259306, "topic": "vehicle/can/cmd", "data": {"t": 1796088836.8259306, "msg_id": "abbb9b2c96b3", "cmd": "SET_PAYLOAD", "params": {"kg": 35.0, "ref": "REL-035"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088836.8259306, "topic": "aegis/comms/events", "data": {"t": 1796088836.8259306, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "abbb9b2c96b3", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088836.9214463, "topic": "aegis/comms/events", "data": {"t": 1796088836.9214463, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "50492394e3f6"}}
+{"t": 1796088836.933478, "topic": "aegis/ops/ack", "data": {"t": 1796088836.933478, "ref": "REL-036", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "802a29f26052"}}
+{"t": 1796088836.9444394, "topic": "aegis/comms/events", "data": {"t": 1796088836.9424276, "src": "ground", "event": "CMD_RETRY", "msg_id": "9f929f9b251d", "attempt": 3}}
+{"t": 1796088836.9444394, "topic": "aegis/comms/events", "data": {"t": 1796088836.9424276, "src": "ground", "event": "CMD_RETRY", "msg_id": "abbb9b2c96b3", "attempt": 2}}
+{"t": 1796088837.0033917, "topic": "vehicle/can/cmd", "data": {"t": 1796088837.0013735, "msg_id": "9f929f9b251d", "cmd": "SET_PAYLOAD", "params": {"kg": 34.0, "ref": "REL-034"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088837.0033917, "topic": "aegis/comms/events", "data": {"t": 1796088837.0013735, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "9f929f9b251d", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088837.2450197, "topic": "aegis/ops/link_state", "data": {"t": 1796088837.2429638, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 444.5, "silence_s": 0.08, "invalid_frames": 12, "last_status_at": 1796088836.6634097, "pending_commands": 3}}
+{"t": 1796088837.2490659, "topic": "aegis/ops/ack", "data": {"t": 1796088837.2490659, "ref": "REL-035", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "abbb9b2c96b3", "rtt_ms": 814.9, "tries": 2, "reason": null}}
+{"t": 1796088837.3635554, "topic": "vehicle/can/cmd", "data": {"t": 1796088837.3584883, "msg_id": "802a29f26052", "cmd": "SET_PAYLOAD", "params": {"kg": 36.0, "ref": "REL-036"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088837.3635554, "topic": "aegis/comms/events", "data": {"t": 1796088837.3584883, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "802a29f26052", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088837.4360836, "topic": "aegis/ops/ack", "data": {"t": 1796088837.4340086, "ref": "REL-037", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "34057ef8ce1e"}}
+{"t": 1796088837.444463, "topic": "aegis/comms/events", "data": {"t": 1796088837.4424524, "src": "ground", "event": "CMD_RETRY", "msg_id": "9f929f9b251d", "attempt": 4}}
+{"t": 1796088837.4455569, "topic": "aegis/comms/events", "data": {"t": 1796088837.4424524, "src": "ground", "event": "CMD_RETRY", "msg_id": "802a29f26052", "attempt": 2}}
+{"t": 1796088837.861653, "topic": "aegis/ops/link_state", "data": {"t": 1796088837.857617, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 446.3, "silence_s": 0.18, "invalid_frames": 12, "last_status_at": 1796088836.6634097, "pending_commands": 3}}
+{"t": 1796088837.902972, "topic": "vehicle/can/cmd", "data": {"t": 1796088837.9013019, "msg_id": "34057ef8ce1e", "cmd": "SET_PAYLOAD", "params": {"kg": 37.0, "ref": "REL-037"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088837.902972, "topic": "aegis/comms/events", "data": {"t": 1796088837.9013019, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "34057ef8ce1e", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088837.9164648, "topic": "aegis/comms/events", "data": {"t": 1796088837.9144392, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "9f929f9b251d"}}
+{"t": 1796088837.9377224, "topic": "aegis/ops/ack", "data": {"t": 1796088837.9377224, "ref": "REL-038", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "1f014c86a812"}}
+{"t": 1796088837.9483404, "topic": "aegis/comms/events", "data": {"t": 1796088837.9443028, "src": "ground", "event": "CMD_RETRY", "msg_id": "9f929f9b251d", "attempt": 5}}
+{"t": 1796088837.9503524, "topic": "aegis/comms/events", "data": {"t": 1796088837.9443028, "src": "ground", "event": "CMD_RETRY", "msg_id": "802a29f26052", "attempt": 3}}
+{"t": 1796088837.9503524, "topic": "aegis/comms/events", "data": {"t": 1796088837.9443028, "src": "ground", "event": "CMD_RETRY", "msg_id": "34057ef8ce1e", "attempt": 2}}
+{"t": 1796088837.9534922, "topic": "aegis/comms/events", "data": {"t": 1796088837.9503524, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088838.3465476, "topic": "aegis/ops/ack", "data": {"t": 1796088838.3465476, "ref": "REL-034", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "9f929f9b251d", "rtt_ms": 2413.1, "tries": 5, "reason": null}}
+{"t": 1796088838.438942, "topic": "aegis/ops/ack", "data": {"t": 1796088838.4371102, "ref": "REL-039", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "1ce18fb52a19"}}
+{"t": 1796088838.4444697, "topic": "vehicle/can/cmd", "data": {"t": 1796088838.438942, "msg_id": "1f014c86a812", "cmd": "SET_PAYLOAD", "params": {"kg": 38.0, "ref": "REL-038"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088838.446964, "topic": "aegis/comms/events", "data": {"t": 1796088838.438942, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "1f014c86a812", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088838.446964, "topic": "aegis/comms/events", "data": {"t": 1796088838.4425876, "src": "ground", "event": "CMD_RETRY", "msg_id": "802a29f26052", "attempt": 4}}
+{"t": 1796088838.446964, "topic": "aegis/comms/events", "data": {"t": 1796088838.4425876, "src": "ground", "event": "CMD_RETRY", "msg_id": "34057ef8ce1e", "attempt": 3}}
+{"t": 1796088838.44967, "topic": "aegis/comms/events", "data": {"t": 1796088838.4444697, "src": "ground", "event": "CMD_RETRY", "msg_id": "1f014c86a812", "attempt": 2}}
+{"t": 1796088838.44967, "topic": "aegis/ops/link_state", "data": {"t": 1796088838.4425876, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 455.8, "silence_s": 0.07, "invalid_frames": 12, "last_status_at": 1796088837.6624265, "pending_commands": 4}}
+{"t": 1796088838.4698343, "topic": "aegis/comms/events", "data": {"t": 1796088838.4680781, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "802a29f26052"}}
+{"t": 1796088838.4698343, "topic": "aegis/comms/events", "data": {"t": 1796088838.4680781, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "9f929f9b251d"}}
+{"t": 1796088838.5506687, "topic": "aegis/comms/events", "data": {"t": 1796088838.5506687, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "34057ef8ce1e"}}
+{"t": 1796088838.9291987, "topic": "aegis/ops/ack", "data": {"t": 1796088838.9291987, "ref": "REL-036", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "802a29f26052", "rtt_ms": 1995.7, "tries": 4, "reason": null}}
+{"t": 1796088838.939784, "topic": "aegis/ops/ack", "data": {"t": 1796088838.9371002, "ref": "REL-040", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "f62e68eb03f4"}}
+{"t": 1796088838.9463947, "topic": "aegis/comms/events", "data": {"t": 1796088838.9423854, "src": "ground", "event": "CMD_RETRY", "msg_id": "34057ef8ce1e", "attempt": 4}}
+{"t": 1796088838.9472609, "topic": "aegis/comms/events", "data": {"t": 1796088838.9423854, "src": "ground", "event": "CMD_RETRY", "msg_id": "1f014c86a812", "attempt": 3}}
+{"t": 1796088838.94848, "topic": "aegis/comms/events", "data": {"t": 1796088838.9441152, "src": "ground", "event": "CMD_RETRY", "msg_id": "1ce18fb52a19", "attempt": 2}}
+{"t": 1796088838.951953, "topic": "aegis/comms/events", "data": {"t": 1796088838.94848, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "802a29f26052"}}
+{"t": 1796088838.964063, "topic": "aegis/comms/events", "data": {"t": 1796088838.9609928, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "1f014c86a812"}}
+{"t": 1796088839.0106974, "topic": "aegis/ops/ack", "data": {"t": 1796088839.008985, "ref": "REL-038", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "1f014c86a812", "rtt_ms": 1073.3, "tries": 3, "reason": null}}
+{"t": 1796088839.0455737, "topic": "aegis/ops/link_state", "data": {"t": 1796088839.0421774, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 462.2, "silence_s": 0.03, "invalid_frames": 12, "last_status_at": 1796088837.6624265, "pending_commands": 3}}
+{"t": 1796088839.0731816, "topic": "aegis/ops/ack", "data": {"t": 1796088839.0731816, "ref": "REL-037", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "34057ef8ce1e", "rtt_ms": 1639.2, "tries": 4, "reason": null}}
+{"t": 1796088839.1063943, "topic": "aegis/comms/events", "data": {"t": 1796088839.1063943, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "34057ef8ce1e"}}
+{"t": 1796088839.329404, "topic": "aegis/comms/events", "data": {"t": 1796088839.3286715, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "34057ef8ce1e"}}
+{"t": 1796088839.3625429, "topic": "vehicle/can/cmd", "data": {"t": 1796088839.3605227, "msg_id": "f62e68eb03f4", "cmd": "SET_PAYLOAD", "params": {"kg": 40.0, "ref": "REL-040"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088839.3625429, "topic": "aegis/comms/events", "data": {"t": 1796088839.3605227, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "f62e68eb03f4", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088839.4407127, "topic": "aegis/ops/ack", "data": {"t": 1796088839.4386992, "ref": "REL-041", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "8adea5511962"}}
+{"t": 1796088839.446213, "topic": "aegis/comms/events", "data": {"t": 1796088839.4428227, "src": "ground", "event": "CMD_RETRY", "msg_id": "1ce18fb52a19", "attempt": 3}}
+{"t": 1796088839.446213, "topic": "aegis/comms/events", "data": {"t": 1796088839.4428227, "src": "ground", "event": "CMD_RETRY", "msg_id": "f62e68eb03f4", "attempt": 2}}
+{"t": 1796088839.5038075, "topic": "aegis/comms/events", "data": {"t": 1796088839.5027857, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "1f014c86a812"}}
+{"t": 1796088839.6421702, "topic": "aegis/ops/link_state", "data": {"t": 1796088839.6421702, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 464.3, "silence_s": 0.03, "invalid_frames": 12, "last_status_at": 1796088838.6631904, "pending_commands": 3}}
+{"t": 1796088839.8162663, "topic": "aegis/comms/events", "data": {"t": 1796088839.8162663, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088839.8352876, "topic": "vehicle/can/cmd", "data": {"t": 1796088839.833873, "msg_id": "8adea5511962", "cmd": "SET_PAYLOAD", "params": {"kg": 41.0, "ref": "REL-041"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088839.8352876, "topic": "aegis/comms/events", "data": {"t": 1796088839.8342795, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "8adea5511962", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088839.8708544, "topic": "aegis/ops/ack", "data": {"t": 1796088839.8678422, "ref": "REL-040", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "f62e68eb03f4", "rtt_ms": 930.7, "tries": 2, "reason": null}}
+{"t": 1796088839.8708544, "topic": "vehicle/can/cmd", "data": {"t": 1796088839.8678422, "msg_id": "1ce18fb52a19", "cmd": "SET_PAYLOAD", "params": {"kg": 39.0, "ref": "REL-039"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088839.8708544, "topic": "aegis/comms/events", "data": {"t": 1796088839.8678422, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "1ce18fb52a19", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088839.9408593, "topic": "aegis/ops/ack", "data": {"t": 1796088839.938228, "ref": "REL-042", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "edb8ac12fff9"}}
+{"t": 1796088839.9442976, "topic": "aegis/comms/events", "data": {"t": 1796088839.9418867, "src": "ground", "event": "CMD_RETRY", "msg_id": "1ce18fb52a19", "attempt": 4}}
+{"t": 1796088839.9442976, "topic": "aegis/comms/events", "data": {"t": 1796088839.9418867, "src": "ground", "event": "CMD_RETRY", "msg_id": "8adea5511962", "attempt": 2}}
+{"t": 1796088839.9621642, "topic": "aegis/comms/events", "data": {"t": 1796088839.9621642, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "f62e68eb03f4"}}
+{"t": 1796088840.1457415, "topic": "aegis/ops/link_state", "data": {"t": 1796088840.142821, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 461.7, "silence_s": 0.01, "invalid_frames": 13, "last_status_at": 1796088839.6625865, "pending_commands": 3}}
+{"t": 1796088840.3844445, "topic": "vehicle/can/cmd", "data": {"t": 1796088840.3844445, "msg_id": "edb8ac12fff9", "cmd": "SET_PAYLOAD", "params": {"kg": 42.0, "ref": "REL-042"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088840.3844445, "topic": "aegis/comms/events", "data": {"t": 1796088840.3844445, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "edb8ac12fff9", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088840.401985, "topic": "aegis/ops/ack", "data": {"t": 1796088840.3991547, "ref": "REL-041", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "8adea5511962", "rtt_ms": 960.5, "tries": 2, "reason": null}}
+{"t": 1796088840.440535, "topic": "aegis/ops/ack", "data": {"t": 1796088840.440535, "ref": "REL-043", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "c712bf8dcb78"}}
+{"t": 1796088840.4456491, "topic": "aegis/comms/events", "data": {"t": 1796088840.4430587, "src": "ground", "event": "CMD_RETRY", "msg_id": "1ce18fb52a19", "attempt": 5}}
+{"t": 1796088840.448669, "topic": "aegis/comms/events", "data": {"t": 1796088840.4444091, "src": "ground", "event": "CMD_RETRY", "msg_id": "edb8ac12fff9", "attempt": 2}}
+{"t": 1796088840.4503171, "topic": "aegis/comms/events", "data": {"t": 1796088840.4503171, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "8adea5511962"}}
+{"t": 1796088840.74446, "topic": "aegis/ops/link_state", "data": {"t": 1796088840.7426615, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 459.7, "silence_s": 0.04, "invalid_frames": 13, "last_status_at": 1796088839.6625865, "pending_commands": 3}}
+{"t": 1796088840.8632953, "topic": "aegis/comms/events", "data": {"t": 1796088840.8632953, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "1ce18fb52a19"}}
+{"t": 1796088840.9413514, "topic": "aegis/ops/ack", "data": {"t": 1796088840.9392827, "ref": "REL-044", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "8d775e7f0b01"}}
+{"t": 1796088840.9448962, "topic": "aegis/comms/events", "data": {"t": 1796088840.9423697, "src": "ground", "event": "CMD_RETRY", "msg_id": "1ce18fb52a19", "attempt": 6}}
+{"t": 1796088840.9448962, "topic": "aegis/comms/events", "data": {"t": 1796088840.9423697, "src": "ground", "event": "CMD_RETRY", "msg_id": "edb8ac12fff9", "attempt": 3}}
+{"t": 1796088840.9448962, "topic": "aegis/comms/events", "data": {"t": 1796088840.9443798, "src": "ground", "event": "CMD_RETRY", "msg_id": "c712bf8dcb78", "attempt": 2}}
+{"t": 1796088840.9506474, "topic": "aegis/comms/events", "data": {"t": 1796088840.9489865, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "edb8ac12fff9"}}
+{"t": 1796088841.3207521, "topic": "aegis/ops/ack", "data": {"t": 1796088841.318735, "ref": "REL-042", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "edb8ac12fff9", "rtt_ms": 1380.5, "tries": 3, "reason": null}}
+{"t": 1796088841.343762, "topic": "aegis/ops/link_state", "data": {"t": 1796088841.3417459, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 482.9, "silence_s": 0.02, "invalid_frames": 13, "last_status_at": 1796088840.6627743, "pending_commands": 3}}
+{"t": 1796088841.345782, "topic": "vehicle/can/cmd", "data": {"t": 1796088841.343762, "msg_id": "8d775e7f0b01", "cmd": "SET_PAYLOAD", "params": {"kg": 44.0, "ref": "REL-044"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088841.345782, "topic": "aegis/comms/events", "data": {"t": 1796088841.343762, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "8d775e7f0b01", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088841.4317932, "topic": "aegis/ops/ack", "data": {"t": 1796088841.4317932, "ref": "REL-039", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "1ce18fb52a19", "rtt_ms": 2994.7, "tries": 6, "reason": null}}
+{"t": 1796088841.4417968, "topic": "aegis/ops/ack", "data": {"t": 1796088841.4397101, "ref": "REL-045", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "08d85e46f9e1"}}
+{"t": 1796088841.4438155, "topic": "aegis/comms/events", "data": {"t": 1796088841.4417968, "src": "ground", "event": "CMD_RETRY", "msg_id": "c712bf8dcb78", "attempt": 3}}
+{"t": 1796088841.4438155, "topic": "aegis/comms/events", "data": {"t": 1796088841.4417968, "src": "ground", "event": "CMD_RETRY", "msg_id": "8d775e7f0b01", "attempt": 2}}
+{"t": 1796088841.4673028, "topic": "vehicle/can/cmd", "data": {"t": 1796088841.464659, "msg_id": "c712bf8dcb78", "cmd": "SET_PAYLOAD", "params": {"kg": 43.0, "ref": "REL-043"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088841.4673028, "topic": "aegis/comms/events", "data": {"t": 1796088841.4667847, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "c712bf8dcb78", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088841.4693308, "topic": "aegis/comms/events", "data": {"t": 1796088841.4673028, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "1ce18fb52a19"}}
+{"t": 1796088841.4801369, "topic": "aegis/comms/events", "data": {"t": 1796088841.4789777, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "edb8ac12fff9"}}
+{"t": 1796088841.844098, "topic": "aegis/ops/link_state", "data": {"t": 1796088841.8420875, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 479.5, "silence_s": 0.06, "invalid_frames": 13, "last_status_at": 1796088840.6627743, "pending_commands": 3}}
+{"t": 1796088841.8656561, "topic": "vehicle/can/cmd", "data": {"t": 1796088841.8656561, "msg_id": "08d85e46f9e1", "cmd": "SET_PAYLOAD", "params": {"kg": 45.0, "ref": "REL-045"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088841.867676, "topic": "aegis/comms/events", "data": {"t": 1796088841.8656561, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "08d85e46f9e1", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088841.94241, "topic": "aegis/ops/ack", "data": {"t": 1796088841.9403489, "ref": "REL-046", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "138ee545640c"}}
+{"t": 1796088841.9453967, "topic": "aegis/comms/events", "data": {"t": 1796088841.94241, "src": "ground", "event": "CMD_RETRY", "msg_id": "c712bf8dcb78", "attempt": 4}}
+{"t": 1796088841.9453967, "topic": "aegis/comms/events", "data": {"t": 1796088841.94241, "src": "ground", "event": "CMD_RETRY", "msg_id": "8d775e7f0b01", "attempt": 3}}
+{"t": 1796088841.9453967, "topic": "aegis/comms/events", "data": {"t": 1796088841.94241, "src": "ground", "event": "CMD_RETRY", "msg_id": "08d85e46f9e1", "attempt": 2}}
+{"t": 1796088842.049189, "topic": "aegis/comms/events", "data": {"t": 1796088842.0484402, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "8d775e7f0b01"}}
+{"t": 1796088842.342463, "topic": "aegis/ops/link_state", "data": {"t": 1796088842.342463, "state": "DEGRADED", "loss_pct": 15.0, "latency_ms": 472.0, "silence_s": 0.02, "invalid_frames": 13, "last_status_at": 1796088841.6627986, "pending_commands": 4}}
+{"t": 1796088842.4235387, "topic": "vehicle/can/cmd", "data": {"t": 1796088842.4194884, "msg_id": "138ee545640c", "cmd": "SET_PAYLOAD", "params": {"kg": 46.0, "ref": "REL-046"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088842.4235387, "topic": "aegis/comms/events", "data": {"t": 1796088842.4215167, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "138ee545640c", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088842.4431376, "topic": "aegis/ops/ack", "data": {"t": 1796088842.4410493, "ref": "REL-047", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "72a8f3ef1939"}}
+{"t": 1796088842.445158, "topic": "aegis/comms/events", "data": {"t": 1796088842.4431376, "src": "ground", "event": "CMD_RETRY", "msg_id": "c712bf8dcb78", "attempt": 5}}
+{"t": 1796088842.4491456, "topic": "aegis/comms/events", "data": {"t": 1796088842.4431376, "src": "ground", "event": "CMD_RETRY", "msg_id": "8d775e7f0b01", "attempt": 4}}
+{"t": 1796088842.4491456, "topic": "aegis/comms/events", "data": {"t": 1796088842.445158, "src": "ground", "event": "CMD_RETRY", "msg_id": "08d85e46f9e1", "attempt": 3}}
+{"t": 1796088842.4491456, "topic": "aegis/comms/events", "data": {"t": 1796088842.445158, "src": "ground", "event": "CMD_RETRY", "msg_id": "138ee545640c", "attempt": 2}}
+{"t": 1796088842.4848635, "topic": "aegis/comms/events", "data": {"t": 1796088842.4848635, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "8d775e7f0b01"}}
+{"t": 1796088842.5325449, "topic": "aegis/comms/events", "data": {"t": 1796088842.5305247, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "08d85e46f9e1"}}
+{"t": 1796088842.9411507, "topic": "aegis/comms/events", "data": {"t": 1796088842.9396374, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c712bf8dcb78"}}
+{"t": 1796088842.9411507, "topic": "aegis/comms/events", "data": {"t": 1796088842.9404218, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "8d775e7f0b01"}}
+{"t": 1796088842.942725, "topic": "aegis/ops/ack", "data": {"t": 1796088842.942725, "ref": "REL-048", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "98696d6dd2b4"}}
+{"t": 1796088842.944731, "topic": "aegis/comms/events", "data": {"t": 1796088842.942725, "src": "ground", "event": "CMD_RETRY", "msg_id": "c712bf8dcb78", "attempt": 6}}
+{"t": 1796088842.9475374, "topic": "aegis/comms/events", "data": {"t": 1796088842.944731, "src": "ground", "event": "CMD_RETRY", "msg_id": "8d775e7f0b01", "attempt": 5}}
+{"t": 1796088842.948438, "topic": "aegis/comms/events", "data": {"t": 1796088842.945338, "src": "ground", "event": "CMD_RETRY", "msg_id": "08d85e46f9e1", "attempt": 4}}
+{"t": 1796088842.948438, "topic": "aegis/comms/events", "data": {"t": 1796088842.945338, "src": "ground", "event": "CMD_RETRY", "msg_id": "138ee545640c", "attempt": 3}}
+{"t": 1796088842.9490476, "topic": "aegis/comms/events", "data": {"t": 1796088842.9462345, "src": "ground", "event": "CMD_RETRY", "msg_id": "72a8f3ef1939", "attempt": 2}}
+{"t": 1796088842.9497485, "topic": "aegis/ops/link_state", "data": {"t": 1796088842.942725, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 460.5, "silence_s": 0.13, "invalid_frames": 13, "last_status_at": 1796088841.6627986, "pending_commands": 6}}
+{"t": 1796088843.445317, "topic": "aegis/comms/events", "data": {"t": 1796088843.4417791, "src": "ground", "event": "CMD_RETRY", "msg_id": "c712bf8dcb78", "attempt": 7}}
+{"t": 1796088843.4468749, "topic": "aegis/comms/events", "data": {"t": 1796088843.4417791, "src": "ground", "event": "CMD_RETRY", "msg_id": "8d775e7f0b01", "attempt": 6}}
+{"t": 1796088843.4468749, "topic": "aegis/comms/events", "data": {"t": 1796088843.4432967, "src": "ground", "event": "CMD_RETRY", "msg_id": "08d85e46f9e1", "attempt": 5}}
+{"t": 1796088843.4468749, "topic": "aegis/comms/events", "data": {"t": 1796088843.4443147, "src": "ground", "event": "CMD_RETRY", "msg_id": "138ee545640c", "attempt": 4}}
+{"t": 1796088843.4468749, "topic": "aegis/comms/events", "data": {"t": 1796088843.4458246, "src": "ground", "event": "CMD_RETRY", "msg_id": "72a8f3ef1939", "attempt": 3}}
+{"t": 1796088843.4468749, "topic": "aegis/comms/events", "data": {"t": 1796088843.4458246, "src": "ground", "event": "CMD_RETRY", "msg_id": "98696d6dd2b4", "attempt": 2}}
+{"t": 1796088843.4468749, "topic": "aegis/ops/ack", "data": {"t": 1796088843.4468749, "ref": "REL-049", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "0c3f02a06286"}}
+{"t": 1796088843.4647708, "topic": "aegis/comms/events", "data": {"t": 1796088843.4647708, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "08d85e46f9e1"}}
+{"t": 1796088843.4734204, "topic": "aegis/comms/events", "data": {"t": 1796088843.4734204, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "8d775e7f0b01"}}
+{"t": 1796088843.487537, "topic": "aegis/comms/events", "data": {"t": 1796088843.487537, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c712bf8dcb78"}}
+{"t": 1796088843.5436108, "topic": "aegis/ops/link_state", "data": {"t": 1796088843.5422971, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 462.2, "silence_s": 0.13, "invalid_frames": 13, "last_status_at": 1796088842.663009, "pending_commands": 7}}
+{"t": 1796088843.8554955, "topic": "aegis/comms/events", "data": {"t": 1796088843.8554955, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c712bf8dcb78"}}
+{"t": 1796088843.9477515, "topic": "aegis/comms/events", "data": {"t": 1796088843.9423, "src": "ground", "event": "CMD_RETRY", "msg_id": "c712bf8dcb78", "attempt": 8}}
+{"t": 1796088843.9497626, "topic": "aegis/comms/events", "data": {"t": 1796088843.9423, "src": "ground", "event": "CMD_RETRY", "msg_id": "8d775e7f0b01", "attempt": 7}}
+{"t": 1796088843.9497626, "topic": "aegis/comms/events", "data": {"t": 1796088843.9423, "src": "ground", "event": "CMD_RETRY", "msg_id": "08d85e46f9e1", "attempt": 6}}
+{"t": 1796088843.9497626, "topic": "aegis/comms/events", "data": {"t": 1796088843.944343, "src": "ground", "event": "CMD_RETRY", "msg_id": "138ee545640c", "attempt": 5}}
+{"t": 1796088843.9497626, "topic": "aegis/comms/events", "data": {"t": 1796088843.945851, "src": "ground", "event": "CMD_RETRY", "msg_id": "72a8f3ef1939", "attempt": 4}}
+{"t": 1796088843.9497626, "topic": "aegis/comms/events", "data": {"t": 1796088843.9477515, "src": "ground", "event": "CMD_RETRY", "msg_id": "98696d6dd2b4", "attempt": 3}}
+{"t": 1796088843.9497626, "topic": "aegis/comms/events", "data": {"t": 1796088843.9497626, "src": "ground", "event": "CMD_RETRY", "msg_id": "0c3f02a06286", "attempt": 2}}
+{"t": 1796088843.9561367, "topic": "aegis/ops/ack", "data": {"t": 1796088843.9497626, "ref": "REL-050", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "9525c10a9035"}}
+{"t": 1796088843.9787374, "topic": "aegis/comms/events", "data": {"t": 1796088843.9787374, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "08d85e46f9e1"}}
+{"t": 1796088843.995098, "topic": "aegis/ops/ack", "data": {"t": 1796088843.995098, "ref": "REL-045", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "08d85e46f9e1", "rtt_ms": 2555.4, "tries": 6, "reason": null}}
+{"t": 1796088844.0131514, "topic": "aegis/comms/events", "data": {"t": 1796088844.010845, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "138ee545640c"}}
+{"t": 1796088844.013517, "topic": "aegis/ops/ack", "data": {"t": 1796088844.013517, "ref": "REL-044", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "8d775e7f0b01", "rtt_ms": 3074.2, "tries": 7, "reason": null}}
+{"t": 1796088844.02582, "topic": "aegis/ops/ack", "data": {"t": 1796088844.02582, "ref": "REL-043", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "c712bf8dcb78", "rtt_ms": 3587.1, "tries": 8, "reason": null}}
+{"t": 1796088844.0431077, "topic": "aegis/ops/link_state", "data": {"t": 1796088844.0431077, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 467.1, "silence_s": 0.02, "invalid_frames": 13, "last_status_at": 1796088843.6642182, "pending_commands": 5}}
+{"t": 1796088844.1556618, "topic": "vehicle/can/cmd", "data": {"t": 1796088844.1536334, "msg_id": "72a8f3ef1939", "cmd": "SET_PAYLOAD", "params": {"kg": 47.0, "ref": "REL-047"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088844.1556618, "topic": "aegis/comms/events", "data": {"t": 1796088844.1536334, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "72a8f3ef1939", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088844.246148, "topic": "vehicle/can/cmd", "data": {"t": 1796088844.246148, "msg_id": "0c3f02a06286", "cmd": "SET_PAYLOAD", "params": {"kg": 49.0, "ref": "REL-049"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088844.2481542, "topic": "aegis/comms/events", "data": {"t": 1796088844.246148, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "0c3f02a06286", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088844.4253514, "topic": "aegis/comms/events", "data": {"t": 1796088844.4253514, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c712bf8dcb78"}}
+{"t": 1796088844.4446738, "topic": "aegis/comms/events", "data": {"t": 1796088844.4424064, "src": "ground", "event": "CMD_RETRY", "msg_id": "138ee545640c", "attempt": 6}}
+{"t": 1796088844.446975, "topic": "aegis/comms/events", "data": {"t": 1796088844.4424064, "src": "ground", "event": "CMD_RETRY", "msg_id": "72a8f3ef1939", "attempt": 5}}
+{"t": 1796088844.446975, "topic": "aegis/comms/events", "data": {"t": 1796088844.4446738, "src": "ground", "event": "CMD_RETRY", "msg_id": "98696d6dd2b4", "attempt": 4}}
+{"t": 1796088844.446975, "topic": "aegis/comms/events", "data": {"t": 1796088844.4457295, "src": "ground", "event": "CMD_RETRY", "msg_id": "0c3f02a06286", "attempt": 3}}
+{"t": 1796088844.4494886, "topic": "aegis/comms/events", "data": {"t": 1796088844.446975, "src": "ground", "event": "CMD_RETRY", "msg_id": "9525c10a9035", "attempt": 2}}
+{"t": 1796088844.4538395, "topic": "aegis/comms/events", "data": {"t": 1796088844.4518342, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "8d775e7f0b01"}}
+{"t": 1796088844.4538395, "topic": "aegis/ops/ack", "data": {"t": 1796088844.4518342, "ref": "REL-051", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "71fd5fa4bc6d"}}
+{"t": 1796088844.5218534, "topic": "aegis/comms/events", "data": {"t": 1796088844.5205793, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "08d85e46f9e1"}}
+{"t": 1796088844.536484, "topic": "aegis/ops/ack", "data": {"t": 1796088844.536484, "ref": "REL-046", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "138ee545640c", "rtt_ms": 2596.1, "tries": 6, "reason": null}}
+{"t": 1796088844.6370866, "topic": "aegis/ops/ack", "data": {"t": 1796088844.6355848, "ref": "REL-047", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "72a8f3ef1939", "rtt_ms": 2194.5, "tries": 5, "reason": null}}
+{"t": 1796088844.6429932, "topic": "aegis/ops/link_state", "data": {"t": 1796088844.6417964, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 472.7, "silence_s": 0.01, "invalid_frames": 13, "last_status_at": 1796088843.6642182, "pending_commands": 4}}
+{"t": 1796088844.6627703, "topic": "aegis/ops/ack", "data": {"t": 1796088844.6617622, "ref": "REL-049", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "0c3f02a06286", "rtt_ms": 1214.9, "tries": 3, "reason": null}}
+{"t": 1796088844.6656985, "topic": "vehicle/can/cmd", "data": {"t": 1796088844.6627703, "msg_id": "9525c10a9035", "cmd": "SET_PAYLOAD", "params": {"kg": 50.0, "ref": "REL-050"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088844.666336, "topic": "aegis/comms/events", "data": {"t": 1796088844.6627703, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "9525c10a9035", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088844.6714208, "topic": "aegis/comms/events", "data": {"t": 1796088844.6691155, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "72a8f3ef1939"}}
+{"t": 1796088844.6714208, "topic": "aegis/comms/events", "data": {"t": 1796088844.6702843, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "0c3f02a06286"}}
+{"t": 1796088844.916279, "topic": "aegis/comms/events", "data": {"t": 1796088844.9152749, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088844.9441109, "topic": "aegis/comms/events", "data": {"t": 1796088844.941877, "src": "ground", "event": "CMD_RETRY", "msg_id": "98696d6dd2b4", "attempt": 5}}
+{"t": 1796088844.945642, "topic": "aegis/comms/events", "data": {"t": 1796088844.941877, "src": "ground", "event": "CMD_RETRY", "msg_id": "9525c10a9035", "attempt": 3}}
+{"t": 1796088844.9465518, "topic": "aegis/comms/events", "data": {"t": 1796088844.9441109, "src": "ground", "event": "CMD_RETRY", "msg_id": "71fd5fa4bc6d", "attempt": 2}}
+{"t": 1796088844.9524515, "topic": "aegis/ops/ack", "data": {"t": 1796088844.9524515, "ref": "REL-052", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "44005067dfc9"}}
+{"t": 1796088845.066755, "topic": "aegis/ops/ack", "data": {"t": 1796088845.0658865, "ref": "REL-050", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "9525c10a9035", "rtt_ms": 1116.1, "tries": 3, "reason": null}}
+{"t": 1796088845.0941184, "topic": "aegis/comms/events", "data": {"t": 1796088845.0936131, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "9525c10a9035"}}
+{"t": 1796088845.1447592, "topic": "aegis/ops/link_state", "data": {"t": 1796088845.1435258, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 465.8, "silence_s": 0.04, "invalid_frames": 13, "last_status_at": 1796088843.6642182, "pending_commands": 3}}
+{"t": 1796088845.4444375, "topic": "aegis/comms/events", "data": {"t": 1796088845.4420807, "src": "ground", "event": "CMD_RETRY", "msg_id": "98696d6dd2b4", "attempt": 6}}
+{"t": 1796088845.4444375, "topic": "aegis/comms/events", "data": {"t": 1796088845.4420807, "src": "ground", "event": "CMD_RETRY", "msg_id": "71fd5fa4bc6d", "attempt": 3}}
+{"t": 1796088845.4444375, "topic": "aegis/comms/events", "data": {"t": 1796088845.4420807, "src": "ground", "event": "CMD_RETRY", "msg_id": "44005067dfc9", "attempt": 2}}
+{"t": 1796088845.450199, "topic": "vehicle/can/cmd", "data": {"t": 1796088845.4481914, "msg_id": "44005067dfc9", "cmd": "SET_PAYLOAD", "params": {"kg": 52.0, "ref": "REL-052"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088845.4517071, "topic": "aegis/comms/events", "data": {"t": 1796088845.4481914, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "44005067dfc9", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088845.4517071, "topic": "aegis/ops/ack", "data": {"t": 1796088845.4517071, "ref": "REL-053", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "4ae68a35877c"}}
+{"t": 1796088845.49472, "topic": "vehicle/can/cmd", "data": {"t": 1796088845.4930673, "msg_id": "98696d6dd2b4", "cmd": "SET_PAYLOAD", "params": {"kg": 48.0, "ref": "REL-048"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088845.49472, "topic": "aegis/comms/events", "data": {"t": 1796088845.4938617, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "98696d6dd2b4", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088845.5898154, "topic": "vehicle/can/cmd", "data": {"t": 1796088845.5877864, "msg_id": "71fd5fa4bc6d", "cmd": "SET_PAYLOAD", "params": {"kg": 51.0, "ref": "REL-051"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088845.5898154, "topic": "aegis/comms/events", "data": {"t": 1796088845.5887644, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "71fd5fa4bc6d", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088845.6448174, "topic": "aegis/ops/link_state", "data": {"t": 1796088845.6435392, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 459.5, "silence_s": 0.04, "invalid_frames": 13, "last_status_at": 1796088843.6642182, "pending_commands": 4}}
+{"t": 1796088845.8096411, "topic": "aegis/comms/events", "data": {"t": 1796088845.8085904, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "98696d6dd2b4"}}
+{"t": 1796088845.944997, "topic": "aegis/comms/events", "data": {"t": 1796088845.9429324, "src": "ground", "event": "CMD_RETRY", "msg_id": "98696d6dd2b4", "attempt": 7}}
+{"t": 1796088845.9475007, "topic": "aegis/comms/events", "data": {"t": 1796088845.944997, "src": "ground", "event": "CMD_RETRY", "msg_id": "71fd5fa4bc6d", "attempt": 4}}
+{"t": 1796088845.9475007, "topic": "aegis/comms/events", "data": {"t": 1796088845.9457674, "src": "ground", "event": "CMD_RETRY", "msg_id": "44005067dfc9", "attempt": 3}}
+{"t": 1796088845.9475007, "topic": "aegis/comms/events", "data": {"t": 1796088845.9457674, "src": "ground", "event": "CMD_RETRY", "msg_id": "4ae68a35877c", "attempt": 2}}
+{"t": 1796088845.9510586, "topic": "aegis/comms/events", "data": {"t": 1796088845.9503982, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "71fd5fa4bc6d"}}
+{"t": 1796088845.9525828, "topic": "aegis/ops/ack", "data": {"t": 1796088845.9525828, "ref": "REL-054", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "dc89099db67a"}}
+{"t": 1796088846.0153086, "topic": "aegis/ops/ack", "data": {"t": 1796088846.0143, "ref": "REL-048", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "98696d6dd2b4", "rtt_ms": 3071.6, "tries": 7, "reason": null}}
+{"t": 1796088846.0648146, "topic": "vehicle/can/cmd", "data": {"t": 1796088846.0605912, "msg_id": "4ae68a35877c", "cmd": "SET_PAYLOAD", "params": {"kg": 53.0, "ref": "REL-053"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088846.0648146, "topic": "aegis/comms/events", "data": {"t": 1796088846.0626187, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "4ae68a35877c", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088846.0947077, "topic": "aegis/ops/ack", "data": {"t": 1796088846.0947077, "ref": "REL-051", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "71fd5fa4bc6d", "rtt_ms": 1642.9, "tries": 4, "reason": null}}
+{"t": 1796088846.2421768, "topic": "aegis/ops/link_state", "data": {"t": 1796088846.2421768, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 472.1, "silence_s": 0.01, "invalid_frames": 13, "last_status_at": 1796088845.6626842, "pending_commands": 3}}
+{"t": 1796088846.4453704, "topic": "aegis/comms/events", "data": {"t": 1796088846.4445117, "src": "ground", "event": "CMD_RETRY", "msg_id": "44005067dfc9", "attempt": 4}}
+{"t": 1796088846.4473784, "topic": "aegis/comms/events", "data": {"t": 1796088846.4445117, "src": "ground", "event": "CMD_RETRY", "msg_id": "4ae68a35877c", "attempt": 3}}
+{"t": 1796088846.4473784, "topic": "aegis/comms/events", "data": {"t": 1796088846.4453704, "src": "ground", "event": "CMD_RETRY", "msg_id": "dc89099db67a", "attempt": 2}}
+{"t": 1796088846.4539807, "topic": "aegis/ops/ack", "data": {"t": 1796088846.4539807, "ref": "REL-055", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "ebea3d4dd88c"}}
+{"t": 1796088846.50619, "topic": "aegis/comms/events", "data": {"t": 1796088846.50619, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "4ae68a35877c"}}
+{"t": 1796088846.5544653, "topic": "aegis/comms/events", "data": {"t": 1796088846.5544653, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "44005067dfc9"}}
+{"t": 1796088846.5856879, "topic": "vehicle/can/cmd", "data": {"t": 1796088846.5856879, "msg_id": "dc89099db67a", "cmd": "SET_PAYLOAD", "params": {"kg": 54.0, "ref": "REL-054"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088846.5856879, "topic": "aegis/comms/events", "data": {"t": 1796088846.5856879, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "dc89099db67a", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088846.618422, "topic": "aegis/ops/ack", "data": {"t": 1796088846.61772, "ref": "REL-053", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "4ae68a35877c", "rtt_ms": 1166.0, "tries": 3, "reason": null}}
+{"t": 1796088846.8424122, "topic": "aegis/ops/link_state", "data": {"t": 1796088846.8414795, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 465.3, "silence_s": 0.17, "invalid_frames": 13, "last_status_at": 1796088845.6626842, "pending_commands": 3}}
+{"t": 1796088846.8867369, "topic": "aegis/comms/events", "data": {"t": 1796088846.8867369, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "4ae68a35877c"}}
+{"t": 1796088846.9418514, "topic": "aegis/comms/events", "data": {"t": 1796088846.9418514, "src": "ground", "event": "CMD_RETRY", "msg_id": "44005067dfc9", "attempt": 5}}
+{"t": 1796088846.944583, "topic": "aegis/comms/events", "data": {"t": 1796088846.9438844, "src": "ground", "event": "CMD_RETRY", "msg_id": "dc89099db67a", "attempt": 3}}
+{"t": 1796088846.9452147, "topic": "aegis/comms/events", "data": {"t": 1796088846.9438844, "src": "ground", "event": "CMD_RETRY", "msg_id": "ebea3d4dd88c", "attempt": 2}}
+{"t": 1796088846.9485102, "topic": "aegis/comms/events", "data": {"t": 1796088846.9485102, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "44005067dfc9"}}
+{"t": 1796088846.9566686, "topic": "aegis/ops/ack", "data": {"t": 1796088846.955503, "ref": "REL-056", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "cf54b174460e"}}
+{"t": 1796088846.9681199, "topic": "aegis/comms/events", "data": {"t": 1796088846.9669638, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "dc89099db67a"}}
+{"t": 1796088846.9991193, "topic": "vehicle/can/cmd", "data": {"t": 1796088846.9979563, "msg_id": "ebea3d4dd88c", "cmd": "SET_PAYLOAD", "params": {"kg": 55.0, "ref": "REL-055"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088846.9991193, "topic": "aegis/comms/events", "data": {"t": 1796088846.9979563, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "ebea3d4dd88c", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088847.028878, "topic": "aegis/ops/ack", "data": {"t": 1796088847.028878, "ref": "REL-054", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "dc89099db67a", "rtt_ms": 1076.3, "tries": 3, "reason": null}}
+{"t": 1796088847.062353, "topic": "aegis/ops/ack", "data": {"t": 1796088847.0615172, "ref": "REL-052", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "44005067dfc9", "rtt_ms": 2109.6, "tries": 5, "reason": null}}
+{"t": 1796088847.3414998, "topic": "aegis/ops/link_state", "data": {"t": 1796088847.3414998, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 465.5, "silence_s": 0.11, "invalid_frames": 13, "last_status_at": 1796088845.6626842, "pending_commands": 2}}
+{"t": 1796088847.4431365, "topic": "aegis/comms/events", "data": {"t": 1796088847.4431365, "src": "ground", "event": "CMD_RETRY", "msg_id": "ebea3d4dd88c", "attempt": 3}}
+{"t": 1796088847.4471917, "topic": "aegis/comms/events", "data": {"t": 1796088847.4431365, "src": "ground", "event": "CMD_RETRY", "msg_id": "cf54b174460e", "attempt": 2}}
+{"t": 1796088847.456582, "topic": "aegis/ops/ack", "data": {"t": 1796088847.456582, "ref": "REL-057", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "325e3ef2806b"}}
+{"t": 1796088847.4802327, "topic": "vehicle/can/cmd", "data": {"t": 1796088847.4802327, "msg_id": "cf54b174460e", "cmd": "SET_PAYLOAD", "params": {"kg": 56.0, "ref": "REL-056"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088847.4802327, "topic": "aegis/comms/events", "data": {"t": 1796088847.4802327, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "cf54b174460e", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088847.5576293, "topic": "aegis/ops/ack", "data": {"t": 1796088847.5576293, "ref": "REL-055", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "ebea3d4dd88c", "rtt_ms": 1103.6, "tries": 3, "reason": null}}
+{"t": 1796088847.8448393, "topic": "aegis/ops/link_state", "data": {"t": 1796088847.8428721, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 454.1, "silence_s": 0.06, "invalid_frames": 13, "last_status_at": 1796088845.6626842, "pending_commands": 2}}
+{"t": 1796088847.9134488, "topic": "aegis/comms/events", "data": {"t": 1796088847.9126894, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "cf54b174460e"}}
+{"t": 1796088847.945174, "topic": "aegis/comms/events", "data": {"t": 1796088847.9417021, "src": "ground", "event": "CMD_RETRY", "msg_id": "cf54b174460e", "attempt": 3}}
+{"t": 1796088847.9463844, "topic": "aegis/comms/events", "data": {"t": 1796088847.9439003, "src": "ground", "event": "CMD_RETRY", "msg_id": "325e3ef2806b", "attempt": 2}}
+{"t": 1796088847.9579964, "topic": "aegis/ops/ack", "data": {"t": 1796088847.9579964, "ref": "REL-058", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "5df7190cbb44"}}
+{"t": 1796088848.0630467, "topic": "aegis/ops/ack", "data": {"t": 1796088848.0620842, "ref": "REL-056", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "cf54b174460e", "rtt_ms": 1107.3, "tries": 3, "reason": null}}
+{"t": 1796088848.3603637, "topic": "aegis/ops/link_state", "data": {"t": 1796088848.3563402, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 432.2, "silence_s": 0.12, "invalid_frames": 13, "last_status_at": 1796088847.6628048, "pending_commands": 2}}
+{"t": 1796088848.4420424, "topic": "aegis/comms/events", "data": {"t": 1796088848.4420424, "src": "ground", "event": "CMD_RETRY", "msg_id": "325e3ef2806b", "attempt": 3}}
+{"t": 1796088848.4420424, "topic": "aegis/comms/events", "data": {"t": 1796088848.4420424, "src": "ground", "event": "CMD_RETRY", "msg_id": "5df7190cbb44", "attempt": 2}}
+{"t": 1796088848.4420424, "topic": "aegis/comms/events", "data": {"t": 1796088848.4420424, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "cf54b174460e"}}
+{"t": 1796088848.4582157, "topic": "aegis/ops/ack", "data": {"t": 1796088848.4582157, "ref": "REL-059", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "ed50f35f0c41"}}
+{"t": 1796088848.5693347, "topic": "aegis/comms/events", "data": {"t": 1796088848.568328, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088848.8706868, "topic": "aegis/ops/link_state", "data": {"t": 1796088848.8687692, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 440.3, "silence_s": 0.11, "invalid_frames": 13, "last_status_at": 1796088847.6628048, "pending_commands": 3}}
+{"t": 1796088848.8858225, "topic": "vehicle/can/cmd", "data": {"t": 1796088848.8842742, "msg_id": "325e3ef2806b", "cmd": "SET_PAYLOAD", "params": {"kg": 57.0, "ref": "REL-057"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088848.8858225, "topic": "aegis/comms/events", "data": {"t": 1796088848.8848138, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "325e3ef2806b", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088848.936737, "topic": "vehicle/can/cmd", "data": {"t": 1796088848.9336293, "msg_id": "5df7190cbb44", "cmd": "SET_PAYLOAD", "params": {"kg": 58.0, "ref": "REL-058"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088848.936737, "topic": "aegis/comms/events", "data": {"t": 1796088848.9336293, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "5df7190cbb44", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088848.9423234, "topic": "aegis/comms/events", "data": {"t": 1796088848.9423234, "src": "ground", "event": "CMD_RETRY", "msg_id": "325e3ef2806b", "attempt": 4}}
+{"t": 1796088848.9423234, "topic": "aegis/comms/events", "data": {"t": 1796088848.9423234, "src": "ground", "event": "CMD_RETRY", "msg_id": "5df7190cbb44", "attempt": 3}}
+{"t": 1796088848.9423234, "topic": "aegis/comms/events", "data": {"t": 1796088848.9423234, "src": "ground", "event": "CMD_RETRY", "msg_id": "ed50f35f0c41", "attempt": 2}}
+{"t": 1796088848.9584944, "topic": "aegis/ops/ack", "data": {"t": 1796088848.9584944, "ref": "REL-060", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "30fc46dde904"}}
+{"t": 1796088849.3860185, "topic": "aegis/ops/ack", "data": {"t": 1796088849.3860185, "ref": "REL-058", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "5df7190cbb44", "rtt_ms": 1428.0, "tries": 3, "reason": null}}
+{"t": 1796088849.4214292, "topic": "vehicle/can/cmd", "data": {"t": 1796088849.4194107, "msg_id": "30fc46dde904", "cmd": "SET_PAYLOAD", "params": {"kg": 60.0, "ref": "REL-060"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088849.4214292, "topic": "aegis/comms/events", "data": {"t": 1796088849.4194107, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "30fc46dde904", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088849.4214292, "topic": "vehicle/can/cmd", "data": {"t": 1796088849.4194107, "msg_id": "ed50f35f0c41", "cmd": "SET_PAYLOAD", "params": {"kg": 59.0, "ref": "REL-059"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088849.4214292, "topic": "aegis/comms/events", "data": {"t": 1796088849.4194107, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "ed50f35f0c41", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088849.4459882, "topic": "aegis/comms/events", "data": {"t": 1796088849.4421911, "src": "ground", "event": "CMD_RETRY", "msg_id": "325e3ef2806b", "attempt": 5}}
+{"t": 1796088849.4459882, "topic": "aegis/comms/events", "data": {"t": 1796088849.4421911, "src": "ground", "event": "CMD_RETRY", "msg_id": "ed50f35f0c41", "attempt": 3}}
+{"t": 1796088849.4465032, "topic": "aegis/comms/events", "data": {"t": 1796088849.4421911, "src": "ground", "event": "CMD_RETRY", "msg_id": "30fc46dde904", "attempt": 2}}
+{"t": 1796088849.4465032, "topic": "aegis/ops/link_state", "data": {"t": 1796088849.4421911, "state": "DEGRADED", "loss_pct": 50.0, "latency_ms": 453.8, "silence_s": 0.06, "invalid_frames": 13, "last_status_at": 1796088848.6633534, "pending_commands": 3}}
+{"t": 1796088849.450198, "topic": "aegis/comms/events", "data": {"t": 1796088849.4496915, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5df7190cbb44"}}
+{"t": 1796088849.4609008, "topic": "aegis/ops/ack", "data": {"t": 1796088849.4588304, "ref": "REL-061", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "fbde5cd5aed3"}}
+{"t": 1796088849.922443, "topic": "aegis/comms/events", "data": {"t": 1796088849.922443, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "ed50f35f0c41"}}
+{"t": 1796088849.922443, "topic": "aegis/comms/events", "data": {"t": 1796088849.922443, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "325e3ef2806b"}}
+{"t": 1796088849.938288, "topic": "aegis/comms/events", "data": {"t": 1796088849.938288, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088849.943452, "topic": "aegis/comms/events", "data": {"t": 1796088849.943452, "src": "ground", "event": "CMD_RETRY", "msg_id": "325e3ef2806b", "attempt": 6}}
+{"t": 1796088849.943452, "topic": "aegis/comms/events", "data": {"t": 1796088849.943452, "src": "ground", "event": "CMD_RETRY", "msg_id": "ed50f35f0c41", "attempt": 4}}
+{"t": 1796088849.943452, "topic": "aegis/comms/events", "data": {"t": 1796088849.943452, "src": "ground", "event": "CMD_RETRY", "msg_id": "30fc46dde904", "attempt": 3}}
+{"t": 1796088849.943452, "topic": "aegis/comms/events", "data": {"t": 1796088849.943452, "src": "ground", "event": "CMD_RETRY", "msg_id": "fbde5cd5aed3", "attempt": 2}}
+{"t": 1796088849.943452, "topic": "aegis/ops/link_state", "data": {"t": 1796088849.943452, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 449.7, "silence_s": 0.13, "invalid_frames": 14, "last_status_at": 1796088848.6633534, "pending_commands": 4}}
+{"t": 1796088849.9598763, "topic": "aegis/ops/ack", "data": {"t": 1796088849.9598763, "ref": "REL-062", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "d0a71f94d20a"}}
+{"t": 1796088850.442427, "topic": "aegis/comms/events", "data": {"t": 1796088850.442427, "src": "ground", "event": "CMD_RETRY", "msg_id": "325e3ef2806b", "attempt": 7}}
+{"t": 1796088850.442427, "topic": "aegis/comms/events", "data": {"t": 1796088850.442427, "src": "ground", "event": "CMD_RETRY", "msg_id": "ed50f35f0c41", "attempt": 5}}
+{"t": 1796088850.442427, "topic": "aegis/comms/events", "data": {"t": 1796088850.442427, "src": "ground", "event": "CMD_RETRY", "msg_id": "30fc46dde904", "attempt": 4}}
+{"t": 1796088850.442427, "topic": "aegis/comms/events", "data": {"t": 1796088850.442427, "src": "ground", "event": "CMD_RETRY", "msg_id": "fbde5cd5aed3", "attempt": 3}}
+{"t": 1796088850.442427, "topic": "aegis/comms/events", "data": {"t": 1796088850.442427, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "ed50f35f0c41"}}
+{"t": 1796088850.442427, "topic": "aegis/comms/events", "data": {"t": 1796088850.442427, "src": "ground", "event": "CMD_RETRY", "msg_id": "d0a71f94d20a", "attempt": 2}}
+{"t": 1796088850.4619007, "topic": "aegis/ops/ack", "data": {"t": 1796088850.4619007, "ref": "REL-063", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "855542ec9c5d"}}
+{"t": 1796088850.5248353, "topic": "vehicle/can/cmd", "data": {"t": 1796088850.521816, "msg_id": "d0a71f94d20a", "cmd": "SET_PAYLOAD", "params": {"kg": 62.0, "ref": "REL-062"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088850.5256739, "topic": "aegis/comms/events", "data": {"t": 1796088850.5238261, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "d0a71f94d20a", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088850.5480695, "topic": "aegis/ops/link_state", "data": {"t": 1796088850.5459228, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 448.1, "silence_s": 0.08, "invalid_frames": 14, "last_status_at": 1796088848.6633534, "pending_commands": 6}}
+{"t": 1796088850.5514822, "topic": "vehicle/can/cmd", "data": {"t": 1796088850.550021, "msg_id": "fbde5cd5aed3", "cmd": "SET_PAYLOAD", "params": {"kg": 61.0, "ref": "REL-061"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088850.5514822, "topic": "aegis/comms/events", "data": {"t": 1796088850.550021, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "fbde5cd5aed3", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088850.7606003, "topic": "aegis/comms/events", "data": {"t": 1796088850.7590806, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088850.8388042, "topic": "aegis/comms/events", "data": {"t": 1796088850.8388042, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "325e3ef2806b"}}
+{"t": 1796088850.9323802, "topic": "aegis/comms/events", "data": {"t": 1796088850.9323802, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "fbde5cd5aed3"}}
+{"t": 1796088850.9451811, "topic": "aegis/comms/events", "data": {"t": 1796088850.9416208, "src": "ground", "event": "CMD_RETRY", "msg_id": "325e3ef2806b", "attempt": 8}}
+{"t": 1796088850.9451811, "topic": "aegis/comms/events", "data": {"t": 1796088850.9416208, "src": "ground", "event": "CMD_RETRY", "msg_id": "ed50f35f0c41", "attempt": 6}}
+{"t": 1796088850.9451811, "topic": "aegis/comms/events", "data": {"t": 1796088850.943184, "src": "ground", "event": "CMD_RETRY", "msg_id": "30fc46dde904", "attempt": 5}}
+{"t": 1796088850.9485722, "topic": "aegis/comms/events", "data": {"t": 1796088850.943184, "src": "ground", "event": "CMD_RETRY", "msg_id": "fbde5cd5aed3", "attempt": 4}}
+{"t": 1796088850.9485722, "topic": "aegis/comms/events", "data": {"t": 1796088850.944634, "src": "ground", "event": "CMD_RETRY", "msg_id": "d0a71f94d20a", "attempt": 3}}
+{"t": 1796088850.9491723, "topic": "aegis/comms/events", "data": {"t": 1796088850.9451811, "src": "ground", "event": "CMD_RETRY", "msg_id": "855542ec9c5d", "attempt": 2}}
+{"t": 1796088850.9686885, "topic": "aegis/ops/ack", "data": {"t": 1796088850.9635143, "ref": "REL-064", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "3194e9f5fa4e"}}
+{"t": 1796088850.9686885, "topic": "aegis/comms/events", "data": {"t": 1796088850.9635143, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "30fc46dde904"}}
+{"t": 1796088850.9686885, "topic": "aegis/comms/events", "data": {"t": 1796088850.9635143, "src": "ground", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088850.9963434, "topic": "aegis/comms/events", "data": {"t": 1796088850.9963434, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "ed50f35f0c41"}}
+{"t": 1796088851.0852735, "topic": "aegis/ops/ack", "data": {"t": 1796088851.0852735, "ref": "REL-062", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "d0a71f94d20a", "rtt_ms": 1125.4, "tries": 3, "reason": null}}
+{"t": 1796088851.143876, "topic": "aegis/ops/link_state", "data": {"t": 1796088851.142599, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 432.1, "silence_s": 0.06, "invalid_frames": 16, "last_status_at": 1796088850.6628196, "pending_commands": 6}}
+{"t": 1796088851.1649458, "topic": "vehicle/can/cmd", "data": {"t": 1796088851.1649458, "msg_id": "855542ec9c5d", "cmd": "SET_PAYLOAD", "params": {"kg": 63.0, "ref": "REL-063"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088851.1649458, "topic": "aegis/comms/events", "data": {"t": 1796088851.1649458, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "855542ec9c5d", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088851.1810913, "topic": "aegis/comms/events", "data": {"t": 1796088851.1810913, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "d0a71f94d20a"}}
+{"t": 1796088851.3634522, "topic": "aegis/comms/events", "data": {"t": 1796088851.3634522, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "ed50f35f0c41"}}
+{"t": 1796088851.3788383, "topic": "aegis/comms/events", "data": {"t": 1796088851.3779125, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088851.3940394, "topic": "aegis/ops/ack", "data": {"t": 1796088851.3940394, "ref": "REL-057", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "325e3ef2806b", "rtt_ms": 3938.6, "tries": 8, "reason": null}}
+{"t": 1796088851.4456651, "topic": "aegis/comms/events", "data": {"t": 1796088851.442825, "src": "ground", "event": "CMD_RETRY", "msg_id": "ed50f35f0c41", "attempt": 7}}
+{"t": 1796088851.4464374, "topic": "aegis/comms/events", "data": {"t": 1796088851.442825, "src": "ground", "event": "CMD_RETRY", "msg_id": "30fc46dde904", "attempt": 6}}
+{"t": 1796088851.4464374, "topic": "aegis/comms/events", "data": {"t": 1796088851.4437678, "src": "ground", "event": "CMD_RETRY", "msg_id": "fbde5cd5aed3", "attempt": 5}}
+{"t": 1796088851.447327, "topic": "aegis/comms/events", "data": {"t": 1796088851.4456651, "src": "ground", "event": "CMD_RETRY", "msg_id": "855542ec9c5d", "attempt": 3}}
+{"t": 1796088851.447968, "topic": "aegis/comms/events", "data": {"t": 1796088851.4464374, "src": "ground", "event": "CMD_RETRY", "msg_id": "3194e9f5fa4e", "attempt": 2}}
+{"t": 1796088851.4671817, "topic": "aegis/comms/events", "data": {"t": 1796088851.465177, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "fbde5cd5aed3"}}
+{"t": 1796088851.4678013, "topic": "aegis/comms/events", "data": {"t": 1796088851.465177, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "325e3ef2806b"}}
+{"t": 1796088851.4678013, "topic": "aegis/ops/ack", "data": {"t": 1796088851.4671817, "ref": "REL-065", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "9cdfb0aad06f"}}
+{"t": 1796088851.5680683, "topic": "aegis/ops/ack", "data": {"t": 1796088851.5674539, "ref": "REL-059", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "ed50f35f0c41", "rtt_ms": 3109.2, "tries": 7, "reason": null}}
+{"t": 1796088851.585714, "topic": "aegis/comms/events", "data": {"t": 1796088851.585714, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "855542ec9c5d"}}
+{"t": 1796088851.6163194, "topic": "aegis/comms/events", "data": {"t": 1796088851.6163194, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "d0a71f94d20a"}}
+{"t": 1796088851.7470531, "topic": "aegis/ops/link_state", "data": {"t": 1796088851.743583, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 461.9, "silence_s": 0.16, "invalid_frames": 17, "last_status_at": 1796088850.6628196, "pending_commands": 5}}
+{"t": 1796088851.747946, "topic": "aegis/ops/ack", "data": {"t": 1796088851.743583, "ref": "REL-063", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "855542ec9c5d", "rtt_ms": 1281.7, "tries": 3, "reason": null}}
+{"t": 1796088851.8075535, "topic": "aegis/comms/events", "data": {"t": 1796088851.8075535, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "30fc46dde904"}}
+{"t": 1796088851.8409228, "topic": "aegis/comms/events", "data": {"t": 1796088851.8389168, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "ed50f35f0c41"}}
+{"t": 1796088851.935213, "topic": "aegis/comms/events", "data": {"t": 1796088851.9339316, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "fbde5cd5aed3"}}
+{"t": 1796088851.945652, "topic": "aegis/comms/events", "data": {"t": 1796088851.9427612, "src": "ground", "event": "CMD_RETRY", "msg_id": "30fc46dde904", "attempt": 7}}
+{"t": 1796088851.945652, "topic": "aegis/comms/events", "data": {"t": 1796088851.9427612, "src": "ground", "event": "CMD_RETRY", "msg_id": "fbde5cd5aed3", "attempt": 6}}
+{"t": 1796088851.9468617, "topic": "aegis/comms/events", "data": {"t": 1796088851.9447684, "src": "ground", "event": "CMD_RETRY", "msg_id": "3194e9f5fa4e", "attempt": 3}}
+{"t": 1796088851.948263, "topic": "aegis/comms/events", "data": {"t": 1796088851.9447684, "src": "ground", "event": "CMD_RETRY", "msg_id": "9cdfb0aad06f", "attempt": 2}}
+{"t": 1796088851.9674988, "topic": "aegis/ops/ack", "data": {"t": 1796088851.9674988, "ref": "REL-066", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "f7a91d4605f2"}}
+{"t": 1796088852.0164824, "topic": "vehicle/can/cmd", "data": {"t": 1796088852.0150769, "msg_id": "3194e9f5fa4e", "cmd": "SET_PAYLOAD", "params": {"kg": 64.0, "ref": "REL-064"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088852.0173948, "topic": "aegis/comms/events", "data": {"t": 1796088852.015734, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "3194e9f5fa4e", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088852.1229968, "topic": "aegis/ops/ack", "data": {"t": 1796088852.1229968, "ref": "REL-061", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "fbde5cd5aed3", "rtt_ms": 2664.2, "tries": 6, "reason": null}}
+{"t": 1796088852.1419945, "topic": "vehicle/can/cmd", "data": {"t": 1796088852.1389537, "msg_id": "9cdfb0aad06f", "cmd": "SET_PAYLOAD", "params": {"kg": 65.0, "ref": "REL-065"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088852.1419945, "topic": "aegis/comms/events", "data": {"t": 1796088852.1389537, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "9cdfb0aad06f", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088852.2370245, "topic": "aegis/comms/events", "data": {"t": 1796088852.2348726, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088852.3419397, "topic": "aegis/ops/link_state", "data": {"t": 1796088852.3419397, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 467.2, "silence_s": 0.08, "invalid_frames": 17, "last_status_at": 1796088850.6628196, "pending_commands": 4}}
+{"t": 1796088852.3797514, "topic": "aegis/ops/ack", "data": {"t": 1796088852.3797514, "ref": "REL-060", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "30fc46dde904", "rtt_ms": 3421.3, "tries": 7, "reason": null}}
+{"t": 1796088852.4277923, "topic": "aegis/comms/events", "data": {"t": 1796088852.4277923, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "30fc46dde904"}}
+{"t": 1796088852.4472709, "topic": "aegis/ops/ack", "data": {"t": 1796088852.442171, "ref": "REL-064", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "3194e9f5fa4e", "rtt_ms": 1478.7, "tries": 3, "reason": null}}
+{"t": 1796088852.4472709, "topic": "aegis/comms/events", "data": {"t": 1796088852.442171, "src": "ground", "event": "CMD_RETRY", "msg_id": "9cdfb0aad06f", "attempt": 3}}
+{"t": 1796088852.4472709, "topic": "aegis/comms/events", "data": {"t": 1796088852.444694, "src": "ground", "event": "CMD_RETRY", "msg_id": "f7a91d4605f2", "attempt": 2}}
+{"t": 1796088852.4694307, "topic": "aegis/ops/ack", "data": {"t": 1796088852.4673052, "ref": "REL-067", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "7080d25cd5ec"}}
+{"t": 1796088852.4884458, "topic": "aegis/comms/events", "data": {"t": 1796088852.4884458, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "3194e9f5fa4e"}}
+{"t": 1796088852.5191047, "topic": "vehicle/can/cmd", "data": {"t": 1796088852.5191047, "msg_id": "f7a91d4605f2", "cmd": "SET_PAYLOAD", "params": {"kg": 66.0, "ref": "REL-066"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088852.5191047, "topic": "aegis/comms/events", "data": {"t": 1796088852.5191047, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "f7a91d4605f2", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088852.5365813, "topic": "aegis/ops/ack", "data": {"t": 1796088852.5359976, "ref": "REL-065", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "9cdfb0aad06f", "rtt_ms": 1070.8, "tries": 3, "reason": null}}
+{"t": 1796088852.8815944, "topic": "aegis/comms/events", "data": {"t": 1796088852.8815944, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "f7a91d4605f2"}}
+{"t": 1796088852.944712, "topic": "aegis/comms/events", "data": {"t": 1796088852.9421556, "src": "ground", "event": "CMD_RETRY", "msg_id": "f7a91d4605f2", "attempt": 3}}
+{"t": 1796088852.946381, "topic": "aegis/comms/events", "data": {"t": 1796088852.944712, "src": "ground", "event": "CMD_RETRY", "msg_id": "7080d25cd5ec", "attempt": 2}}
+{"t": 1796088852.946381, "topic": "aegis/ops/link_state", "data": {"t": 1796088852.9421556, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 476.7, "silence_s": 0.15, "invalid_frames": 17, "last_status_at": 1796088850.6628196, "pending_commands": 2}}
+{"t": 1796088852.9693084, "topic": "aegis/ops/ack", "data": {"t": 1796088852.9679325, "ref": "REL-068", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "476b73bac626"}}
+{"t": 1796088853.028186, "topic": "vehicle/can/cmd", "data": {"t": 1796088853.0250847, "msg_id": "7080d25cd5ec", "cmd": "SET_PAYLOAD", "params": {"kg": 67.0, "ref": "REL-067"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088853.028186, "topic": "aegis/comms/events", "data": {"t": 1796088853.0261126, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "7080d25cd5ec", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088853.1168935, "topic": "aegis/ops/ack", "data": {"t": 1796088853.1155155, "ref": "REL-066", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "f7a91d4605f2", "rtt_ms": 1149.1, "tries": 3, "reason": null}}
+{"t": 1796088853.3450816, "topic": "aegis/comms/events", "data": {"t": 1796088853.3450816, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "f7a91d4605f2"}}
+{"t": 1796088853.4331534, "topic": "aegis/comms/events", "data": {"t": 1796088853.4331534, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "7080d25cd5ec"}}
+{"t": 1796088853.4427192, "topic": "aegis/comms/events", "data": {"t": 1796088853.4427192, "src": "ground", "event": "CMD_RETRY", "msg_id": "7080d25cd5ec", "attempt": 3}}
+{"t": 1796088853.4427192, "topic": "aegis/comms/events", "data": {"t": 1796088853.4427192, "src": "ground", "event": "CMD_RETRY", "msg_id": "476b73bac626", "attempt": 2}}
+{"t": 1796088853.4427192, "topic": "aegis/ops/link_state", "data": {"t": 1796088853.4427192, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 461.0, "silence_s": 0.04, "invalid_frames": 17, "last_status_at": 1796088852.6633728, "pending_commands": 2}}
+{"t": 1796088853.4713893, "topic": "aegis/ops/ack", "data": {"t": 1796088853.4713893, "ref": "REL-069", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "f85408d2bec9"}}
+{"t": 1796088853.49851, "topic": "vehicle/can/cmd", "data": {"t": 1796088853.49851, "msg_id": "476b73bac626", "cmd": "SET_PAYLOAD", "params": {"kg": 68.0, "ref": "REL-068"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088853.49851, "topic": "aegis/comms/events", "data": {"t": 1796088853.49851, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "476b73bac626", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088853.6075246, "topic": "aegis/ops/ack", "data": {"t": 1796088853.6075246, "ref": "REL-067", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "7080d25cd5ec", "rtt_ms": 1140.2, "tries": 3, "reason": null}}
+{"t": 1796088853.9423976, "topic": "aegis/comms/events", "data": {"t": 1796088853.9423976, "src": "ground", "event": "CMD_RETRY", "msg_id": "476b73bac626", "attempt": 3}}
+{"t": 1796088853.9423976, "topic": "aegis/comms/events", "data": {"t": 1796088853.9423976, "src": "ground", "event": "CMD_RETRY", "msg_id": "f85408d2bec9", "attempt": 2}}
+{"t": 1796088853.9423976, "topic": "aegis/comms/events", "data": {"t": 1796088853.9423976, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "476b73bac626"}}
+{"t": 1796088853.9708638, "topic": "aegis/ops/ack", "data": {"t": 1796088853.9708638, "ref": "REL-070", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "2d9052c1f5b5"}}
+{"t": 1796088854.047332, "topic": "aegis/ops/link_state", "data": {"t": 1796088854.047332, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 453.3, "silence_s": 0.2, "invalid_frames": 17, "last_status_at": 1796088852.6633728, "pending_commands": 3}}
+{"t": 1796088854.0789423, "topic": "aegis/ops/ack", "data": {"t": 1796088854.0789423, "ref": "REL-068", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "476b73bac626", "rtt_ms": 1111.0, "tries": 3, "reason": null}}
+{"t": 1796088854.411171, "topic": "vehicle/can/cmd", "data": {"t": 1796088854.407869, "msg_id": "2d9052c1f5b5", "cmd": "SET_PAYLOAD", "params": {"kg": 70.0, "ref": "REL-070"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088854.411171, "topic": "aegis/comms/events", "data": {"t": 1796088854.409808, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "2d9052c1f5b5", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088854.425824, "topic": "aegis/comms/events", "data": {"t": 1796088854.425824, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "476b73bac626"}}
+{"t": 1796088854.4419794, "topic": "vehicle/can/cmd", "data": {"t": 1796088854.439859, "msg_id": "f85408d2bec9", "cmd": "SET_PAYLOAD", "params": {"kg": 69.0, "ref": "REL-069"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088854.4419794, "topic": "aegis/comms/events", "data": {"t": 1796088854.439859, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "f85408d2bec9", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088854.4455247, "topic": "aegis/comms/events", "data": {"t": 1796088854.4429963, "src": "ground", "event": "CMD_RETRY", "msg_id": "f85408d2bec9", "attempt": 3}}
+{"t": 1796088854.446065, "topic": "aegis/comms/events", "data": {"t": 1796088854.4429963, "src": "ground", "event": "CMD_RETRY", "msg_id": "2d9052c1f5b5", "attempt": 2}}
+{"t": 1796088854.4737415, "topic": "aegis/ops/ack", "data": {"t": 1796088854.4737415, "ref": "REL-071", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "205af428ed9a"}}
+{"t": 1796088854.6421301, "topic": "aegis/ops/link_state", "data": {"t": 1796088854.6421301, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 445.3, "silence_s": 0.01, "invalid_frames": 17, "last_status_at": 1796088853.664129, "pending_commands": 3}}
+{"t": 1796088854.9009593, "topic": "aegis/comms/events", "data": {"t": 1796088854.9009593, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "2d9052c1f5b5"}}
+{"t": 1796088854.942506, "topic": "aegis/comms/events", "data": {"t": 1796088854.942506, "src": "ground", "event": "CMD_RETRY", "msg_id": "f85408d2bec9", "attempt": 4}}
+{"t": 1796088854.942506, "topic": "aegis/comms/events", "data": {"t": 1796088854.942506, "src": "ground", "event": "CMD_RETRY", "msg_id": "2d9052c1f5b5", "attempt": 3}}
+{"t": 1796088854.942506, "topic": "aegis/comms/events", "data": {"t": 1796088854.942506, "src": "ground", "event": "CMD_RETRY", "msg_id": "205af428ed9a", "attempt": 2}}
+{"t": 1796088854.9729934, "topic": "aegis/ops/ack", "data": {"t": 1796088854.9729934, "ref": "REL-072", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "b6dace0ed714"}}
+{"t": 1796088854.9966094, "topic": "aegis/ops/ack", "data": {"t": 1796088854.9966094, "ref": "REL-069", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "f85408d2bec9", "rtt_ms": 1526.7, "tries": 4, "reason": null}}
+{"t": 1796088855.0423365, "topic": "vehicle/can/cmd", "data": {"t": 1796088855.0423365, "msg_id": "205af428ed9a", "cmd": "SET_PAYLOAD", "params": {"kg": 71.0, "ref": "REL-071"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088855.0423365, "topic": "aegis/comms/events", "data": {"t": 1796088855.0423365, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "205af428ed9a", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088855.143221, "topic": "aegis/ops/link_state", "data": {"t": 1796088855.143221, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 435.9, "silence_s": 0.1, "invalid_frames": 17, "last_status_at": 1796088853.664129, "pending_commands": 3}}
+{"t": 1796088855.4452155, "topic": "aegis/comms/events", "data": {"t": 1796088855.4420922, "src": "ground", "event": "CMD_RETRY", "msg_id": "2d9052c1f5b5", "attempt": 4}}
+{"t": 1796088855.4452155, "topic": "aegis/comms/events", "data": {"t": 1796088855.4420922, "src": "ground", "event": "CMD_RETRY", "msg_id": "205af428ed9a", "attempt": 3}}
+{"t": 1796088855.4452155, "topic": "aegis/comms/events", "data": {"t": 1796088855.4420922, "src": "ground", "event": "CMD_RETRY", "msg_id": "b6dace0ed714", "attempt": 2}}
+{"t": 1796088855.4646127, "topic": "aegis/comms/events", "data": {"t": 1796088855.4646127, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "205af428ed9a"}}
+{"t": 1796088855.4646127, "topic": "aegis/comms/events", "data": {"t": 1796088855.4646127, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "f85408d2bec9"}}
+{"t": 1796088855.4737585, "topic": "aegis/ops/ack", "data": {"t": 1796088855.4737585, "ref": "REL-073", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "59e9bd6fab30"}}
+{"t": 1796088855.5451658, "topic": "vehicle/can/cmd", "data": {"t": 1796088855.5451658, "msg_id": "b6dace0ed714", "cmd": "SET_PAYLOAD", "params": {"kg": 72.0, "ref": "REL-072"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088855.5451658, "topic": "aegis/comms/events", "data": {"t": 1796088855.5451658, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "b6dace0ed714", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088855.5629435, "topic": "aegis/comms/events", "data": {"t": 1796088855.5629435, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088855.6459985, "topic": "aegis/ops/link_state", "data": {"t": 1796088855.6459985, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 451.0, "silence_s": 0.32, "invalid_frames": 18, "last_status_at": 1796088854.6633725, "pending_commands": 4}}
+{"t": 1796088855.8139894, "topic": "aegis/comms/events", "data": {"t": 1796088855.8139894, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088855.8139894, "topic": "aegis/comms/events", "data": {"t": 1796088855.8139894, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "2d9052c1f5b5"}}
+{"t": 1796088855.9424853, "topic": "aegis/comms/events", "data": {"t": 1796088855.9424853, "src": "ground", "event": "CMD_RETRY", "msg_id": "2d9052c1f5b5", "attempt": 5}}
+{"t": 1796088855.9424853, "topic": "aegis/comms/events", "data": {"t": 1796088855.9424853, "src": "ground", "event": "CMD_RETRY", "msg_id": "205af428ed9a", "attempt": 4}}
+{"t": 1796088855.9424853, "topic": "aegis/comms/events", "data": {"t": 1796088855.9424853, "src": "ground", "event": "CMD_RETRY", "msg_id": "b6dace0ed714", "attempt": 3}}
+{"t": 1796088855.9424853, "topic": "aegis/comms/events", "data": {"t": 1796088855.9424853, "src": "ground", "event": "CMD_RETRY", "msg_id": "59e9bd6fab30", "attempt": 2}}
+{"t": 1796088855.9568646, "topic": "aegis/ops/ack", "data": {"t": 1796088855.9568646, "ref": "REL-071", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "205af428ed9a", "rtt_ms": 1483.9, "tries": 4, "reason": null}}
+{"t": 1796088855.9743118, "topic": "aegis/ops/ack", "data": {"t": 1796088855.9743118, "ref": "REL-074", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "d2f4bf724eda"}}
+{"t": 1796088855.9884534, "topic": "aegis/ops/ack", "data": {"t": 1796088855.9884534, "ref": "REL-072", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "b6dace0ed714", "rtt_ms": 1015.5, "tries": 3, "reason": null}}
+{"t": 1796088856.0939207, "topic": "aegis/comms/events", "data": {"t": 1796088856.0939207, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "b6dace0ed714"}}
+{"t": 1796088856.2438486, "topic": "aegis/ops/link_state", "data": {"t": 1796088856.24184, "state": "DEGRADED", "loss_pct": 45.0, "latency_ms": 459.0, "silence_s": 0.08, "invalid_frames": 18, "last_status_at": 1796088855.6638267, "pending_commands": 3}}
+{"t": 1796088856.4332473, "topic": "aegis/comms/events", "data": {"t": 1796088856.4323087, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "205af428ed9a"}}
+{"t": 1796088856.4417791, "topic": "aegis/comms/events", "data": {"t": 1796088856.4417791, "src": "ground", "event": "CMD_RETRY", "msg_id": "2d9052c1f5b5", "attempt": 6}}
+{"t": 1796088856.4452112, "topic": "aegis/comms/events", "data": {"t": 1796088856.4417791, "src": "ground", "event": "CMD_RETRY", "msg_id": "59e9bd6fab30", "attempt": 3}}
+{"t": 1796088856.4452112, "topic": "aegis/comms/events", "data": {"t": 1796088856.4440212, "src": "ground", "event": "CMD_RETRY", "msg_id": "d2f4bf724eda", "attempt": 2}}
+{"t": 1796088856.4636014, "topic": "aegis/comms/events", "data": {"t": 1796088856.4625723, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "2d9052c1f5b5"}}
+{"t": 1796088856.4783254, "topic": "aegis/ops/ack", "data": {"t": 1796088856.4783254, "ref": "REL-075", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "837e68b03949"}}
+{"t": 1796088856.5441742, "topic": "vehicle/can/cmd", "data": {"t": 1796088856.5418394, "msg_id": "59e9bd6fab30", "cmd": "SET_PAYLOAD", "params": {"kg": 73.0, "ref": "REL-073"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088856.5448215, "topic": "aegis/comms/events", "data": {"t": 1796088856.5424068, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "59e9bd6fab30", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088856.559097, "topic": "vehicle/can/cmd", "data": {"t": 1796088856.5578268, "msg_id": "d2f4bf724eda", "cmd": "SET_PAYLOAD", "params": {"kg": 74.0, "ref": "REL-074"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088856.5596209, "topic": "aegis/comms/events", "data": {"t": 1796088856.5578268, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "d2f4bf724eda", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088856.7428513, "topic": "aegis/ops/link_state", "data": {"t": 1796088856.7428513, "state": "DEGRADED", "loss_pct": 50.0, "latency_ms": 487.7, "silence_s": 0.08, "invalid_frames": 18, "last_status_at": 1796088855.6638267, "pending_commands": 4}}
+{"t": 1796088856.8760407, "topic": "aegis/ops/ack", "data": {"t": 1796088856.8760407, "ref": "REL-070", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "2d9052c1f5b5", "rtt_ms": 2905.2, "tries": 6, "reason": null}}
+{"t": 1796088856.944409, "topic": "aegis/comms/events", "data": {"t": 1796088856.9424005, "src": "ground", "event": "CMD_RETRY", "msg_id": "59e9bd6fab30", "attempt": 4}}
+{"t": 1796088856.945951, "topic": "aegis/comms/events", "data": {"t": 1796088856.9424005, "src": "ground", "event": "CMD_RETRY", "msg_id": "d2f4bf724eda", "attempt": 3}}
+{"t": 1796088856.9466398, "topic": "aegis/comms/events", "data": {"t": 1796088856.94529, "src": "ground", "event": "CMD_RETRY", "msg_id": "837e68b03949", "attempt": 2}}
+{"t": 1796088856.9797993, "topic": "aegis/ops/ack", "data": {"t": 1796088856.9797993, "ref": "REL-076", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "b9badd7f9583"}}
+{"t": 1796088857.0205712, "topic": "aegis/comms/events", "data": {"t": 1796088857.0205712, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088857.0205712, "topic": "aegis/comms/events", "data": {"t": 1796088857.0205712, "src": "ground", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088857.3446858, "topic": "aegis/ops/link_state", "data": {"t": 1796088857.3428998, "state": "DEGRADED", "loss_pct": 50.0, "latency_ms": 500.6, "silence_s": 0.04, "invalid_frames": 20, "last_status_at": 1796088856.6643581, "pending_commands": 4}}
+{"t": 1796088857.4451706, "topic": "aegis/comms/events", "data": {"t": 1796088857.4426415, "src": "ground", "event": "CMD_RETRY", "msg_id": "59e9bd6fab30", "attempt": 5}}
+{"t": 1796088857.4451706, "topic": "aegis/comms/events", "data": {"t": 1796088857.4451706, "src": "ground", "event": "CMD_RETRY", "msg_id": "d2f4bf724eda", "attempt": 4}}
+{"t": 1796088857.4451706, "topic": "aegis/comms/events", "data": {"t": 1796088857.4451706, "src": "ground", "event": "CMD_RETRY", "msg_id": "837e68b03949", "attempt": 3}}
+{"t": 1796088857.4451706, "topic": "aegis/comms/events", "data": {"t": 1796088857.4451706, "src": "ground", "event": "CMD_RETRY", "msg_id": "b9badd7f9583", "attempt": 2}}
+{"t": 1796088857.4451706, "topic": "vehicle/can/cmd", "data": {"t": 1796088857.4451706, "msg_id": "837e68b03949", "cmd": "SET_PAYLOAD", "params": {"kg": 75.0, "ref": "REL-075"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088857.4451706, "topic": "aegis/comms/events", "data": {"t": 1796088857.4451706, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "837e68b03949", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088857.4451706, "topic": "aegis/comms/events", "data": {"t": 1796088857.4451706, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "59e9bd6fab30"}}
+{"t": 1796088857.4791355, "topic": "aegis/ops/ack", "data": {"t": 1796088857.4791355, "ref": "REL-077", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "791354ce7714"}}
+{"t": 1796088857.509195, "topic": "aegis/comms/events", "data": {"t": 1796088857.508005, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "d2f4bf724eda"}}
+{"t": 1796088857.8388438, "topic": "aegis/ops/ack", "data": {"t": 1796088857.8388438, "ref": "REL-073", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "59e9bd6fab30", "rtt_ms": 2365.1, "tries": 5, "reason": null}}
+{"t": 1796088857.9447596, "topic": "aegis/comms/events", "data": {"t": 1796088857.9422436, "src": "ground", "event": "CMD_RETRY", "msg_id": "d2f4bf724eda", "attempt": 5}}
+{"t": 1796088857.946318, "topic": "aegis/comms/events", "data": {"t": 1796088857.9422436, "src": "ground", "event": "CMD_RETRY", "msg_id": "837e68b03949", "attempt": 4}}
+{"t": 1796088857.9478304, "topic": "aegis/comms/events", "data": {"t": 1796088857.9447596, "src": "ground", "event": "CMD_RETRY", "msg_id": "b9badd7f9583", "attempt": 3}}
+{"t": 1796088857.9478304, "topic": "aegis/comms/events", "data": {"t": 1796088857.946318, "src": "ground", "event": "CMD_RETRY", "msg_id": "791354ce7714", "attempt": 2}}
+{"t": 1796088857.9478304, "topic": "aegis/ops/link_state", "data": {"t": 1796088857.9422436, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 477.6, "silence_s": 0.04, "invalid_frames": 20, "last_status_at": 1796088856.6643581, "pending_commands": 4}}
+{"t": 1796088857.9663703, "topic": "aegis/comms/events", "data": {"t": 1796088857.96371, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "837e68b03949"}}
+{"t": 1796088857.982382, "topic": "aegis/comms/events", "data": {"t": 1796088857.9803762, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "59e9bd6fab30"}}
+{"t": 1796088857.983618, "topic": "aegis/ops/ack", "data": {"t": 1796088857.982382, "ref": "REL-078", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "5abb14763a9f"}}
+{"t": 1796088858.0274534, "topic": "aegis/ops/ack", "data": {"t": 1796088858.0274534, "ref": "REL-074", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "d2f4bf724eda", "rtt_ms": 2053.1, "tries": 5, "reason": null}}
+{"t": 1796088858.0365074, "topic": "vehicle/can/cmd", "data": {"t": 1796088858.034694, "msg_id": "b9badd7f9583", "cmd": "SET_PAYLOAD", "params": {"kg": 76.0, "ref": "REL-076"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088858.0365074, "topic": "aegis/comms/events", "data": {"t": 1796088858.034694, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "b9badd7f9583", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088858.1458282, "topic": "vehicle/can/cmd", "data": {"t": 1796088858.1430242, "msg_id": "791354ce7714", "cmd": "SET_PAYLOAD", "params": {"kg": 77.0, "ref": "REL-077"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088858.1458282, "topic": "aegis/comms/events", "data": {"t": 1796088858.1430242, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "791354ce7714", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088858.383418, "topic": "aegis/comms/events", "data": {"t": 1796088858.383418, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "837e68b03949"}}
+{"t": 1796088858.446148, "topic": "aegis/comms/events", "data": {"t": 1796088858.4423504, "src": "ground", "event": "CMD_RETRY", "msg_id": "837e68b03949", "attempt": 5}}
+{"t": 1796088858.448109, "topic": "aegis/comms/events", "data": {"t": 1796088858.4423504, "src": "ground", "event": "CMD_RETRY", "msg_id": "b9badd7f9583", "attempt": 4}}
+{"t": 1796088858.4529665, "topic": "aegis/comms/events", "data": {"t": 1796088858.4423504, "src": "ground", "event": "CMD_RETRY", "msg_id": "791354ce7714", "attempt": 3}}
+{"t": 1796088858.4529665, "topic": "aegis/comms/events", "data": {"t": 1796088858.4423504, "src": "ground", "event": "CMD_RETRY", "msg_id": "5abb14763a9f", "attempt": 2}}
+{"t": 1796088858.453637, "topic": "aegis/ops/link_state", "data": {"t": 1796088858.4423504, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 484.2, "silence_s": 0.1, "invalid_frames": 20, "last_status_at": 1796088856.6643581, "pending_commands": 4}}
+{"t": 1796088858.4787946, "topic": "aegis/ops/ack", "data": {"t": 1796088858.4787946, "ref": "REL-076", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "b9badd7f9583", "rtt_ms": 1499.5, "tries": 4, "reason": null}}
+{"t": 1796088858.4829721, "topic": "aegis/ops/ack", "data": {"t": 1796088858.4829721, "ref": "REL-079", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "5a2ea7fca3c8"}}
+{"t": 1796088858.5285125, "topic": "aegis/ops/ack", "data": {"t": 1796088858.5272868, "ref": "REL-075", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "837e68b03949", "rtt_ms": 2049.0, "tries": 5, "reason": null}}
+{"t": 1796088858.5669167, "topic": "aegis/comms/events", "data": {"t": 1796088858.5655434, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "791354ce7714"}}
+{"t": 1796088858.6040103, "topic": "aegis/comms/events", "data": {"t": 1796088858.6040103, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "b9badd7f9583"}}
+{"t": 1796088858.6660805, "topic": "aegis/ops/ack", "data": {"t": 1796088858.6660805, "ref": "REL-077", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "791354ce7714", "rtt_ms": 1186.9, "tries": 3, "reason": null}}
+{"t": 1796088858.698858, "topic": "vehicle/can/cmd", "data": {"t": 1796088858.696719, "msg_id": "5abb14763a9f", "cmd": "SET_PAYLOAD", "params": {"kg": 78.0, "ref": "REL-078"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088858.6995173, "topic": "aegis/comms/events", "data": {"t": 1796088858.696719, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "5abb14763a9f", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088858.8767395, "topic": "aegis/comms/events", "data": {"t": 1796088858.8757138, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "837e68b03949"}}
+{"t": 1796088858.9355688, "topic": "aegis/comms/events", "data": {"t": 1796088858.9355688, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "791354ce7714"}}
+{"t": 1796088858.9422545, "topic": "aegis/comms/events", "data": {"t": 1796088858.9422545, "src": "ground", "event": "CMD_RETRY", "msg_id": "5abb14763a9f", "attempt": 3}}
+{"t": 1796088858.9422545, "topic": "aegis/comms/events", "data": {"t": 1796088858.9422545, "src": "ground", "event": "CMD_RETRY", "msg_id": "5a2ea7fca3c8", "attempt": 2}}
+{"t": 1796088858.9824483, "topic": "aegis/ops/ack", "data": {"t": 1796088858.9824483, "ref": "REL-080", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "255bd57ad392"}}
+{"t": 1796088858.9998422, "topic": "aegis/comms/events", "data": {"t": 1796088858.9985065, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "b9badd7f9583"}}
+{"t": 1796088859.0018594, "topic": "vehicle/can/cmd", "data": {"t": 1796088858.9998422, "msg_id": "5a2ea7fca3c8", "cmd": "SET_PAYLOAD", "params": {"kg": 79.0, "ref": "REL-079"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088859.0018594, "topic": "aegis/comms/events", "data": {"t": 1796088858.9998422, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "5a2ea7fca3c8", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088859.0443964, "topic": "aegis/ops/link_state", "data": {"t": 1796088859.042764, "state": "DEGRADED", "loss_pct": 10.0, "latency_ms": 468.0, "silence_s": 0.07, "invalid_frames": 20, "last_status_at": 1796088856.6643581, "pending_commands": 3}}
+{"t": 1796088859.0467122, "topic": "aegis/comms/events", "data": {"t": 1796088859.0467122, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5abb14763a9f"}}
+{"t": 1796088859.2805312, "topic": "aegis/ops/ack", "data": {"t": 1796088859.2805312, "ref": "REL-078", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "5abb14763a9f", "rtt_ms": 1298.1, "tries": 3, "reason": null}}
+{"t": 1796088859.4391668, "topic": "aegis/comms/events", "data": {"t": 1796088859.43744, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5abb14763a9f"}}
+{"t": 1796088859.4449058, "topic": "aegis/comms/events", "data": {"t": 1796088859.4428658, "src": "ground", "event": "CMD_RETRY", "msg_id": "5a2ea7fca3c8", "attempt": 3}}
+{"t": 1796088859.4457114, "topic": "aegis/comms/events", "data": {"t": 1796088859.4428658, "src": "ground", "event": "CMD_RETRY", "msg_id": "255bd57ad392", "attempt": 2}}
+{"t": 1796088859.4493983, "topic": "aegis/ops/ack", "data": {"t": 1796088859.448212, "ref": "REL-079", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "5a2ea7fca3c8", "rtt_ms": 966.5, "tries": 3, "reason": null}}
+{"t": 1796088859.4890969, "topic": "aegis/ops/ack", "data": {"t": 1796088859.4860265, "ref": "REL-081", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "c5673e9b798a"}}
+{"t": 1796088859.5428143, "topic": "aegis/ops/link_state", "data": {"t": 1796088859.5428143, "state": "DEGRADED", "loss_pct": 10.0, "latency_ms": 462.0, "silence_s": 0.09, "invalid_frames": 20, "last_status_at": 1796088858.6621015, "pending_commands": 2}}
+{"t": 1796088859.5989118, "topic": "vehicle/can/cmd", "data": {"t": 1796088859.5969036, "msg_id": "255bd57ad392", "cmd": "SET_PAYLOAD", "params": {"kg": 80.0, "ref": "REL-080"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088859.5989118, "topic": "aegis/comms/events", "data": {"t": 1796088859.5969036, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "255bd57ad392", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088859.8460205, "topic": "aegis/comms/events", "data": {"t": 1796088859.8440132, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5a2ea7fca3c8"}}
+{"t": 1796088859.9454775, "topic": "aegis/comms/events", "data": {"t": 1796088859.943287, "src": "ground", "event": "CMD_RETRY", "msg_id": "255bd57ad392", "attempt": 3}}
+{"t": 1796088859.9460306, "topic": "aegis/comms/events", "data": {"t": 1796088859.943287, "src": "ground", "event": "CMD_RETRY", "msg_id": "c5673e9b798a", "attempt": 2}}
+{"t": 1796088859.983685, "topic": "aegis/ops/ack", "data": {"t": 1796088859.983685, "ref": "REL-082", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "7cf141ad5980"}}
+{"t": 1796088860.1419623, "topic": "aegis/ops/link_state", "data": {"t": 1796088860.1419623, "state": "DEGRADED", "loss_pct": 15.0, "latency_ms": 452.8, "silence_s": 0.15, "invalid_frames": 20, "last_status_at": 1796088858.6621015, "pending_commands": 3}}
+{"t": 1796088860.3438616, "topic": "aegis/comms/events", "data": {"t": 1796088860.3428452, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "255bd57ad392"}}
+{"t": 1796088860.3590794, "topic": "vehicle/can/cmd", "data": {"t": 1796088860.35707, "msg_id": "c5673e9b798a", "cmd": "SET_PAYLOAD", "params": {"kg": 81.0, "ref": "REL-081"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088860.3590794, "topic": "aegis/comms/events", "data": {"t": 1796088860.35707, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "c5673e9b798a", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088860.4456866, "topic": "aegis/comms/events", "data": {"t": 1796088860.441944, "src": "ground", "event": "CMD_RETRY", "msg_id": "255bd57ad392", "attempt": 4}}
+{"t": 1796088860.4462872, "topic": "aegis/comms/events", "data": {"t": 1796088860.4435112, "src": "ground", "event": "CMD_RETRY", "msg_id": "c5673e9b798a", "attempt": 3}}
+{"t": 1796088860.44685, "topic": "aegis/comms/events", "data": {"t": 1796088860.4435112, "src": "ground", "event": "CMD_RETRY", "msg_id": "7cf141ad5980", "attempt": 2}}
+{"t": 1796088860.4858375, "topic": "aegis/ops/ack", "data": {"t": 1796088860.485013, "ref": "REL-083", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "5c06875c5c17"}}
+{"t": 1796088860.5173748, "topic": "vehicle/can/cmd", "data": {"t": 1796088860.5160444, "msg_id": "7cf141ad5980", "cmd": "SET_PAYLOAD", "params": {"kg": 82.0, "ref": "REL-082"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088860.5181966, "topic": "aegis/comms/events", "data": {"t": 1796088860.5165591, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "7cf141ad5980", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088860.744294, "topic": "aegis/ops/link_state", "data": {"t": 1796088860.7422276, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 439.0, "silence_s": 0.15, "invalid_frames": 20, "last_status_at": 1796088858.6621015, "pending_commands": 4}}
+{"t": 1796088860.9463506, "topic": "aegis/comms/events", "data": {"t": 1796088860.9427745, "src": "ground", "event": "CMD_RETRY", "msg_id": "255bd57ad392", "attempt": 5}}
+{"t": 1796088860.9463506, "topic": "aegis/comms/events", "data": {"t": 1796088860.9427745, "src": "ground", "event": "CMD_RETRY", "msg_id": "c5673e9b798a", "attempt": 4}}
+{"t": 1796088860.9483578, "topic": "aegis/comms/events", "data": {"t": 1796088860.9453378, "src": "ground", "event": "CMD_RETRY", "msg_id": "7cf141ad5980", "attempt": 3}}
+{"t": 1796088860.9483578, "topic": "aegis/comms/events", "data": {"t": 1796088860.9463506, "src": "ground", "event": "CMD_RETRY", "msg_id": "5c06875c5c17", "attempt": 2}}
+{"t": 1796088860.9867947, "topic": "aegis/ops/ack", "data": {"t": 1796088860.985038, "ref": "REL-084", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "68b035f88c46"}}
+{"t": 1796088861.0038233, "topic": "aegis/ops/ack", "data": {"t": 1796088861.0038233, "ref": "REL-082", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "7cf141ad5980", "rtt_ms": 1020.1, "tries": 3, "reason": null}}
+{"t": 1796088861.099985, "topic": "aegis/comms/events", "data": {"t": 1796088861.0994713, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "7cf141ad5980"}}
+{"t": 1796088861.2446947, "topic": "aegis/ops/link_state", "data": {"t": 1796088861.242748, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 451.7, "silence_s": 0.16, "invalid_frames": 20, "last_status_at": 1796088858.6621015, "pending_commands": 4}}
+{"t": 1796088861.4100077, "topic": "aegis/comms/events", "data": {"t": 1796088861.4100077, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "7cf141ad5980"}}
+{"t": 1796088861.4468403, "topic": "aegis/comms/events", "data": {"t": 1796088861.4424682, "src": "ground", "event": "CMD_RETRY", "msg_id": "255bd57ad392", "attempt": 6}}
+{"t": 1796088861.4468403, "topic": "aegis/comms/events", "data": {"t": 1796088861.442981, "src": "ground", "event": "CMD_RETRY", "msg_id": "c5673e9b798a", "attempt": 5}}
+{"t": 1796088861.4475982, "topic": "aegis/comms/events", "data": {"t": 1796088861.4440842, "src": "ground", "event": "CMD_RETRY", "msg_id": "5c06875c5c17", "attempt": 3}}
+{"t": 1796088861.4475982, "topic": "aegis/comms/events", "data": {"t": 1796088861.445325, "src": "ground", "event": "CMD_RETRY", "msg_id": "68b035f88c46", "attempt": 2}}
+{"t": 1796088861.4876382, "topic": "aegis/ops/ack", "data": {"t": 1796088861.486771, "ref": "REL-085", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "5aaf2c274088"}}
+{"t": 1796088861.5850973, "topic": "vehicle/can/cmd", "data": {"t": 1796088861.583702, "msg_id": "68b035f88c46", "cmd": "SET_PAYLOAD", "params": {"kg": 84.0, "ref": "REL-084"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088861.5856361, "topic": "aegis/comms/events", "data": {"t": 1796088861.583702, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "68b035f88c46", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088861.7454724, "topic": "aegis/ops/link_state", "data": {"t": 1796088861.744466, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 465.2, "silence_s": 0.21, "invalid_frames": 20, "last_status_at": 1796088858.6621015, "pending_commands": 5}}
+{"t": 1796088861.885993, "topic": "aegis/comms/events", "data": {"t": 1796088861.8850489, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "255bd57ad392"}}
+{"t": 1796088861.9329252, "topic": "aegis/comms/events", "data": {"t": 1796088861.9329252, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "68b035f88c46"}}
+{"t": 1796088861.944114, "topic": "aegis/comms/events", "data": {"t": 1796088861.9426205, "src": "ground", "event": "CMD_RETRY", "msg_id": "255bd57ad392", "attempt": 7}}
+{"t": 1796088861.9453952, "topic": "aegis/comms/events", "data": {"t": 1796088861.944114, "src": "ground", "event": "CMD_RETRY", "msg_id": "c5673e9b798a", "attempt": 6}}
+{"t": 1796088861.9463997, "topic": "aegis/comms/events", "data": {"t": 1796088861.9453952, "src": "ground", "event": "CMD_RETRY", "msg_id": "5c06875c5c17", "attempt": 4}}
+{"t": 1796088861.949534, "topic": "aegis/comms/events", "data": {"t": 1796088861.9463997, "src": "ground", "event": "CMD_RETRY", "msg_id": "68b035f88c46", "attempt": 3}}
+{"t": 1796088861.9500616, "topic": "aegis/comms/events", "data": {"t": 1796088861.9463997, "src": "ground", "event": "CMD_RETRY", "msg_id": "5aaf2c274088", "attempt": 2}}
+{"t": 1796088861.9516938, "topic": "vehicle/can/cmd", "data": {"t": 1796088861.9516938, "msg_id": "5c06875c5c17", "cmd": "SET_PAYLOAD", "params": {"kg": 83.0, "ref": "REL-083"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088861.9537785, "topic": "aegis/comms/events", "data": {"t": 1796088861.9516938, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "5c06875c5c17", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088861.988784, "topic": "aegis/ops/ack", "data": {"t": 1796088861.9879076, "ref": "REL-086", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "2b19f1808f0a"}}
+{"t": 1796088862.114666, "topic": "vehicle/can/cmd", "data": {"t": 1796088862.1133926, "msg_id": "5aaf2c274088", "cmd": "SET_PAYLOAD", "params": {"kg": 85.0, "ref": "REL-085"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088862.1152132, "topic": "aegis/comms/events", "data": {"t": 1796088862.1133926, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "5aaf2c274088", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088862.343628, "topic": "aegis/ops/link_state", "data": {"t": 1796088862.3420665, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 468.0, "silence_s": 0.06, "invalid_frames": 20, "last_status_at": 1796088858.6621015, "pending_commands": 6}}
+{"t": 1796088862.3658433, "topic": "aegis/ops/ack", "data": {"t": 1796088862.3645911, "ref": "REL-080", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "255bd57ad392", "rtt_ms": 3382.1, "tries": 7, "reason": null}}
+{"t": 1796088862.4094505, "topic": "aegis/comms/events", "data": {"t": 1796088862.407444, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "255bd57ad392"}}
+{"t": 1796088862.4099696, "topic": "aegis/ops/ack", "data": {"t": 1796088862.407444, "ref": "REL-084", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "68b035f88c46", "rtt_ms": 1422.4, "tries": 3, "reason": null}}
+{"t": 1796088862.4442694, "topic": "aegis/comms/events", "data": {"t": 1796088862.442003, "src": "ground", "event": "CMD_RETRY", "msg_id": "c5673e9b798a", "attempt": 7}}
+{"t": 1796088862.4448822, "topic": "aegis/comms/events", "data": {"t": 1796088862.4434912, "src": "ground", "event": "CMD_RETRY", "msg_id": "5c06875c5c17", "attempt": 5}}
+{"t": 1796088862.445867, "topic": "aegis/comms/events", "data": {"t": 1796088862.4448822, "src": "ground", "event": "CMD_RETRY", "msg_id": "5aaf2c274088", "attempt": 3}}
+{"t": 1796088862.4475648, "topic": "aegis/comms/events", "data": {"t": 1796088862.445867, "src": "ground", "event": "CMD_RETRY", "msg_id": "2b19f1808f0a", "attempt": 2}}
+{"t": 1796088862.4510252, "topic": "aegis/comms/events", "data": {"t": 1796088862.4499674, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "68b035f88c46"}}
+{"t": 1796088862.4881194, "topic": "aegis/ops/ack", "data": {"t": 1796088862.4881194, "ref": "REL-087", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "9c6c5dbb0d0f"}}
+{"t": 1796088862.5847435, "topic": "vehicle/can/cmd", "data": {"t": 1796088862.5807416, "msg_id": "2b19f1808f0a", "cmd": "SET_PAYLOAD", "params": {"kg": 86.0, "ref": "REL-086"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088862.5847435, "topic": "aegis/comms/events", "data": {"t": 1796088862.5807416, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "2b19f1808f0a", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088862.596958, "topic": "aegis/comms/events", "data": {"t": 1796088862.596958, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5aaf2c274088"}}
+{"t": 1796088862.6297994, "topic": "aegis/ops/ack", "data": {"t": 1796088862.6291115, "ref": "REL-085", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "5aaf2c274088", "rtt_ms": 1141.2, "tries": 3, "reason": null}}
+{"t": 1796088862.8435323, "topic": "aegis/ops/link_state", "data": {"t": 1796088862.842293, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 465.6, "silence_s": 0.12, "invalid_frames": 20, "last_status_at": 1796088858.6621015, "pending_commands": 4}}
+{"t": 1796088862.8447685, "topic": "aegis/comms/events", "data": {"t": 1796088862.8447685, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c5673e9b798a"}}
+{"t": 1796088862.9109285, "topic": "aegis/comms/events", "data": {"t": 1796088862.9109285, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5c06875c5c17"}}
+{"t": 1796088862.94748, "topic": "aegis/comms/events", "data": {"t": 1796088862.941678, "src": "ground", "event": "CMD_RETRY", "msg_id": "c5673e9b798a", "attempt": 8}}
+{"t": 1796088862.94748, "topic": "aegis/comms/events", "data": {"t": 1796088862.942725, "src": "ground", "event": "CMD_RETRY", "msg_id": "5c06875c5c17", "attempt": 6}}
+{"t": 1796088862.94748, "topic": "aegis/comms/events", "data": {"t": 1796088862.942725, "src": "ground", "event": "CMD_RETRY", "msg_id": "2b19f1808f0a", "attempt": 3}}
+{"t": 1796088862.94748, "topic": "aegis/comms/events", "data": {"t": 1796088862.942725, "src": "ground", "event": "CMD_RETRY", "msg_id": "9c6c5dbb0d0f", "attempt": 2}}
+{"t": 1796088862.9907355, "topic": "aegis/ops/ack", "data": {"t": 1796088862.9898412, "ref": "REL-088", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "f1f3937990b2"}}
+{"t": 1796088863.0662668, "topic": "aegis/ops/ack", "data": {"t": 1796088863.0649266, "ref": "REL-086", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "2b19f1808f0a", "rtt_ms": 1077.6, "tries": 3, "reason": null}}
+{"t": 1796088863.3262355, "topic": "aegis/comms/events", "data": {"t": 1796088863.324214, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088863.4220946, "topic": "aegis/comms/events", "data": {"t": 1796088863.4200592, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5c06875c5c17"}}
+{"t": 1796088863.4456134, "topic": "aegis/comms/events", "data": {"t": 1796088863.44298, "src": "ground", "event": "CMD_RETRY", "msg_id": "5c06875c5c17", "attempt": 7}}
+{"t": 1796088863.448433, "topic": "aegis/comms/events", "data": {"t": 1796088863.44298, "src": "ground", "event": "CMD_RETRY", "msg_id": "9c6c5dbb0d0f", "attempt": 3}}
+{"t": 1796088863.448433, "topic": "aegis/comms/events", "data": {"t": 1796088863.4456134, "src": "ground", "event": "CMD_RETRY", "msg_id": "f1f3937990b2", "attempt": 2}}
+{"t": 1796088863.448433, "topic": "aegis/ops/link_state", "data": {"t": 1796088863.44298, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 459.7, "silence_s": 0.04, "invalid_frames": 20, "last_status_at": 1796088862.6627579, "pending_commands": 4}}
+{"t": 1796088863.4516804, "topic": "aegis/comms/events", "data": {"t": 1796088863.4516804, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "c5673e9b798a"}}
+{"t": 1796088863.4679797, "topic": "aegis/ops/ack", "data": {"t": 1796088863.4672577, "ref": "REL-083", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "5c06875c5c17", "rtt_ms": 2982.2, "tries": 7, "reason": null}}
+{"t": 1796088863.485269, "topic": "aegis/comms/events", "data": {"t": 1796088863.485269, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "2b19f1808f0a"}}
+{"t": 1796088863.4908423, "topic": "aegis/ops/ack", "data": {"t": 1796088863.4888098, "ref": "REL-089", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "3b90ea30c4f3"}}
+{"t": 1796088863.5821686, "topic": "vehicle/can/cmd", "data": {"t": 1796088863.578034, "msg_id": "9c6c5dbb0d0f", "cmd": "SET_PAYLOAD", "params": {"kg": 87.0, "ref": "REL-087"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088863.5821686, "topic": "aegis/comms/events", "data": {"t": 1796088863.578034, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "9c6c5dbb0d0f", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088863.6125565, "topic": "vehicle/can/cmd", "data": {"t": 1796088863.6125565, "msg_id": "f1f3937990b2", "cmd": "SET_PAYLOAD", "params": {"kg": 88.0, "ref": "REL-088"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088863.6125565, "topic": "aegis/comms/events", "data": {"t": 1796088863.6125565, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "f1f3937990b2", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088863.945206, "topic": "aegis/comms/events", "data": {"t": 1796088863.9419096, "src": "ground", "event": "CMD_RETRY", "msg_id": "9c6c5dbb0d0f", "attempt": 4}}
+{"t": 1796088863.945206, "topic": "aegis/comms/events", "data": {"t": 1796088863.9419096, "src": "ground", "event": "CMD_RETRY", "msg_id": "f1f3937990b2", "attempt": 3}}
+{"t": 1796088863.945206, "topic": "aegis/comms/events", "data": {"t": 1796088863.9440114, "src": "ground", "event": "CMD_RETRY", "msg_id": "3b90ea30c4f3", "attempt": 2}}
+{"t": 1796088863.9618795, "topic": "aegis/comms/events", "data": {"t": 1796088863.9602125, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "5c06875c5c17"}}
+{"t": 1796088863.9921637, "topic": "aegis/ops/ack", "data": {"t": 1796088863.9911199, "ref": "REL-090", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "f9e6e597d932"}}
+{"t": 1796088864.0082781, "topic": "aegis/comms/events", "data": {"t": 1796088864.0073538, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "f1f3937990b2"}}
+{"t": 1796088864.0434792, "topic": "aegis/ops/link_state", "data": {"t": 1796088864.0414138, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 445.1, "silence_s": 0.08, "invalid_frames": 20, "last_status_at": 1796088862.6627579, "pending_commands": 5}}
+{"t": 1796088864.063442, "topic": "aegis/ops/ack", "data": {"t": 1796088864.063442, "ref": "REL-088", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "f1f3937990b2", "rtt_ms": 1075.4, "tries": 3, "reason": null}}
+{"t": 1796088864.4348767, "topic": "aegis/comms/events", "data": {"t": 1796088864.4348767, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "9c6c5dbb0d0f"}}
+{"t": 1796088864.447032, "topic": "aegis/comms/events", "data": {"t": 1796088864.4436178, "src": "ground", "event": "CMD_RETRY", "msg_id": "9c6c5dbb0d0f", "attempt": 5}}
+{"t": 1796088864.4482956, "topic": "aegis/comms/events", "data": {"t": 1796088864.4436178, "src": "ground", "event": "CMD_RETRY", "msg_id": "3b90ea30c4f3", "attempt": 3}}
+{"t": 1796088864.4482956, "topic": "aegis/comms/events", "data": {"t": 1796088864.4436178, "src": "ground", "event": "CMD_RETRY", "msg_id": "f9e6e597d932", "attempt": 2}}
+{"t": 1796088864.492629, "topic": "aegis/ops/ack", "data": {"t": 1796088864.492629, "ref": "REL-091", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "e6ad733ca4ca"}}
+{"t": 1796088864.4977508, "topic": "vehicle/can/cmd", "data": {"t": 1796088864.4977508, "msg_id": "3b90ea30c4f3", "cmd": "SET_PAYLOAD", "params": {"kg": 89.0, "ref": "REL-089"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088864.4997733, "topic": "aegis/comms/events", "data": {"t": 1796088864.4977508, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "3b90ea30c4f3", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088864.545393, "topic": "vehicle/can/cmd", "data": {"t": 1796088864.543366, "msg_id": "f9e6e597d932", "cmd": "SET_PAYLOAD", "params": {"kg": 90.0, "ref": "REL-090"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088864.545393, "topic": "aegis/comms/events", "data": {"t": 1796088864.545393, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "f9e6e597d932", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088864.5996804, "topic": "aegis/comms/events", "data": {"t": 1796088864.5976722, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088864.6431463, "topic": "aegis/ops/link_state", "data": {"t": 1796088864.6431463, "state": "DEGRADED", "loss_pct": 40.0, "latency_ms": 458.9, "silence_s": 0.13, "invalid_frames": 20, "last_status_at": 1796088863.6629856, "pending_commands": 5}}
+{"t": 1796088864.8275738, "topic": "aegis/comms/events", "data": {"t": 1796088864.8275738, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "9c6c5dbb0d0f"}}
+{"t": 1796088864.866235, "topic": "aegis/comms/events", "data": {"t": 1796088864.866235, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088864.9390886, "topic": "aegis/ops/ack", "data": {"t": 1796088864.9390886, "ref": "REL-087", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "9c6c5dbb0d0f", "rtt_ms": 2451.0, "tries": 5, "reason": null}}
+{"t": 1796088864.9440875, "topic": "aegis/comms/events", "data": {"t": 1796088864.942019, "src": "ground", "event": "CMD_RETRY", "msg_id": "3b90ea30c4f3", "attempt": 4}}
+{"t": 1796088864.9440875, "topic": "aegis/comms/events", "data": {"t": 1796088864.942019, "src": "ground", "event": "CMD_RETRY", "msg_id": "f9e6e597d932", "attempt": 3}}
+{"t": 1796088864.9440875, "topic": "aegis/comms/events", "data": {"t": 1796088864.942019, "src": "ground", "event": "CMD_RETRY", "msg_id": "e6ad733ca4ca", "attempt": 2}}
+{"t": 1796088864.9478803, "topic": "aegis/comms/events", "data": {"t": 1796088864.9478803, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "3b90ea30c4f3"}}
+{"t": 1796088864.9553392, "topic": "aegis/comms/events", "data": {"t": 1796088864.9553392, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "f9e6e597d932"}}
+{"t": 1796088864.9953246, "topic": "aegis/ops/ack", "data": {"t": 1796088864.9933164, "ref": "REL-092", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "27b7e6d8d3b0"}}
+{"t": 1796088865.0427966, "topic": "aegis/ops/ack", "data": {"t": 1796088865.0415344, "ref": "REL-081", "cmd": "SET_PAYLOAD", "status": "TIMEOUT", "msg_id": "c5673e9b798a", "tries": 8}}
+{"t": 1796088865.0427966, "topic": "aegis/comms/events", "data": {"t": 1796088865.0415344, "src": "ground", "event": "CMD_TIMEOUT", "msg_id": "c5673e9b798a"}}
+{"t": 1796088865.0427966, "topic": "aegis/ops/ack", "data": {"t": 1796088865.0427966, "ref": "REL-089", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "3b90ea30c4f3", "rtt_ms": 1554.0, "tries": 4, "reason": null}}
+{"t": 1796088865.116415, "topic": "aegis/ops/ack", "data": {"t": 1796088865.116415, "ref": "REL-090", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "f9e6e597d932", "rtt_ms": 1125.3, "tries": 3, "reason": null}}
+{"t": 1796088865.243791, "topic": "aegis/ops/link_state", "data": {"t": 1796088865.242297, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 473.3, "silence_s": 0.01, "invalid_frames": 20, "last_status_at": 1796088864.662694, "pending_commands": 2}}
+{"t": 1796088865.444183, "topic": "aegis/comms/events", "data": {"t": 1796088865.444183, "src": "ground", "event": "CMD_RETRY", "msg_id": "e6ad733ca4ca", "attempt": 3}}
+{"t": 1796088865.4509706, "topic": "aegis/comms/events", "data": {"t": 1796088865.4469, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "f9e6e597d932"}}
+{"t": 1796088865.4509706, "topic": "vehicle/can/cmd", "data": {"t": 1796088865.4469, "msg_id": "27b7e6d8d3b0", "cmd": "SET_PAYLOAD", "params": {"kg": 92.0, "ref": "REL-092"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088865.4509706, "topic": "aegis/comms/events", "data": {"t": 1796088865.4469, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "27b7e6d8d3b0", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088865.4588573, "topic": "vehicle/can/cmd", "data": {"t": 1796088865.457814, "msg_id": "e6ad733ca4ca", "cmd": "SET_PAYLOAD", "params": {"kg": 91.0, "ref": "REL-091"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088865.4599369, "topic": "aegis/comms/events", "data": {"t": 1796088865.457814, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "e6ad733ca4ca", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088865.494083, "topic": "aegis/ops/ack", "data": {"t": 1796088865.494083, "ref": "REL-093", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "a43715ee9bcd"}}
+{"t": 1796088865.545262, "topic": "aegis/comms/events", "data": {"t": 1796088865.542203, "src": "ground", "event": "CMD_RETRY", "msg_id": "27b7e6d8d3b0", "attempt": 2}}
+{"t": 1796088865.7451239, "topic": "aegis/ops/link_state", "data": {"t": 1796088865.7424004, "state": "DEGRADED", "loss_pct": 35.0, "latency_ms": 477.0, "silence_s": 0.19, "invalid_frames": 20, "last_status_at": 1796088864.662694, "pending_commands": 3}}
+{"t": 1796088865.8030257, "topic": "aegis/comms/events", "data": {"t": 1796088865.8030257, "src": "ground", "event": "FRAME_REJECTED", "reason": "CRC mismatch"}}
+{"t": 1796088865.9444833, "topic": "aegis/comms/events", "data": {"t": 1796088865.9424658, "src": "ground", "event": "CMD_RETRY", "msg_id": "e6ad733ca4ca", "attempt": 4}}
+{"t": 1796088865.962964, "topic": "vehicle/can/cmd", "data": {"t": 1796088865.962964, "msg_id": "a43715ee9bcd", "cmd": "SET_PAYLOAD", "params": {"kg": 93.0, "ref": "REL-093"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088865.962964, "topic": "aegis/comms/events", "data": {"t": 1796088865.962964, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "a43715ee9bcd", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088865.962964, "topic": "aegis/ops/ack", "data": {"t": 1796088865.962964, "ref": "REL-092", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "27b7e6d8d3b0", "rtt_ms": 969.6, "tries": 2, "reason": null}}
+{"t": 1796088865.9977806, "topic": "aegis/ops/ack", "data": {"t": 1796088865.9948819, "ref": "REL-094", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "35999f500690"}}
+{"t": 1796088866.025958, "topic": "aegis/ops/ack", "data": {"t": 1796088866.0248635, "ref": "REL-091", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "e6ad733ca4ca", "rtt_ms": 1534.3, "tries": 4, "reason": null}}
+{"t": 1796088866.0417829, "topic": "aegis/comms/events", "data": {"t": 1796088866.0417829, "src": "ground", "event": "CMD_RETRY", "msg_id": "a43715ee9bcd", "attempt": 2}}
+{"t": 1796088866.3438766, "topic": "aegis/ops/link_state", "data": {"t": 1796088866.3424246, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 480.7, "silence_s": 0.21, "invalid_frames": 21, "last_status_at": 1796088864.662694, "pending_commands": 2}}
+{"t": 1796088866.476113, "topic": "aegis/comms/events", "data": {"t": 1796088866.476113, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "a43715ee9bcd"}}
+{"t": 1796088866.498539, "topic": "aegis/ops/ack", "data": {"t": 1796088866.495367, "ref": "REL-095", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "b61097067458"}}
+{"t": 1796088866.5472598, "topic": "aegis/comms/events", "data": {"t": 1796088866.5433419, "src": "ground", "event": "CMD_RETRY", "msg_id": "a43715ee9bcd", "attempt": 3}}
+{"t": 1796088866.5472598, "topic": "aegis/comms/events", "data": {"t": 1796088866.5433419, "src": "ground", "event": "CMD_RETRY", "msg_id": "35999f500690", "attempt": 2}}
+{"t": 1796088866.5627182, "topic": "aegis/ops/ack", "data": {"t": 1796088866.5627182, "ref": "REL-093", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "a43715ee9bcd", "rtt_ms": 1068.6, "tries": 3, "reason": null}}
+{"t": 1796088866.8545291, "topic": "aegis/ops/link_state", "data": {"t": 1796088866.8514936, "state": "DEGRADED", "loss_pct": 15.0, "latency_ms": 465.2, "silence_s": 0.0, "invalid_frames": 21, "last_status_at": 1796088864.662694, "pending_commands": 2}}
+{"t": 1796088866.9978619, "topic": "aegis/ops/ack", "data": {"t": 1796088866.996097, "ref": "REL-096", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "9395b3bd238a"}}
+{"t": 1796088867.0461543, "topic": "aegis/comms/events", "data": {"t": 1796088867.0415041, "src": "ground", "event": "CMD_RETRY", "msg_id": "35999f500690", "attempt": 3}}
+{"t": 1796088867.0461543, "topic": "aegis/comms/events", "data": {"t": 1796088867.0415041, "src": "ground", "event": "CMD_RETRY", "msg_id": "b61097067458", "attempt": 2}}
+{"t": 1796088867.1136835, "topic": "aegis/comms/events", "data": {"t": 1796088867.1114419, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "a43715ee9bcd"}}
+{"t": 1796088867.1440935, "topic": "vehicle/can/cmd", "data": {"t": 1796088867.142583, "msg_id": "35999f500690", "cmd": "SET_PAYLOAD", "params": {"kg": 94.0, "ref": "REL-094"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088867.1440935, "topic": "aegis/comms/events", "data": {"t": 1796088867.142583, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "35999f500690", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088867.4414108, "topic": "aegis/ops/link_state", "data": {"t": 1796088867.4414108, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 457.8, "silence_s": 0.16, "invalid_frames": 21, "last_status_at": 1796088866.662691, "pending_commands": 3}}
+{"t": 1796088867.4860268, "topic": "vehicle/can/cmd", "data": {"t": 1796088867.4840138, "msg_id": "9395b3bd238a", "cmd": "SET_PAYLOAD", "params": {"kg": 96.0, "ref": "REL-096"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088867.4860268, "topic": "aegis/comms/events", "data": {"t": 1796088867.4840138, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "9395b3bd238a", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088867.4982476, "topic": "aegis/ops/ack", "data": {"t": 1796088867.4982476, "ref": "REL-097", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "d23344099918"}}
+{"t": 1796088867.5467474, "topic": "aegis/comms/events", "data": {"t": 1796088867.542318, "src": "ground", "event": "CMD_RETRY", "msg_id": "35999f500690", "attempt": 4}}
+{"t": 1796088867.5467474, "topic": "aegis/comms/events", "data": {"t": 1796088867.5443945, "src": "ground", "event": "CMD_RETRY", "msg_id": "b61097067458", "attempt": 3}}
+{"t": 1796088867.5494087, "topic": "aegis/comms/events", "data": {"t": 1796088867.5443945, "src": "ground", "event": "CMD_RETRY", "msg_id": "9395b3bd238a", "attempt": 2}}
+{"t": 1796088867.593617, "topic": "vehicle/can/cmd", "data": {"t": 1796088867.593617, "msg_id": "b61097067458", "cmd": "SET_PAYLOAD", "params": {"kg": 95.0, "ref": "REL-095"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088867.593617, "topic": "aegis/comms/events", "data": {"t": 1796088867.593617, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "b61097067458", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088867.9426453, "topic": "aegis/ops/link_state", "data": {"t": 1796088867.9426453, "state": "DEGRADED", "loss_pct": 20.0, "latency_ms": 461.2, "silence_s": 0.17, "invalid_frames": 21, "last_status_at": 1796088866.662691, "pending_commands": 4}}
+{"t": 1796088867.9779348, "topic": "vehicle/can/cmd", "data": {"t": 1796088867.973966, "msg_id": "d23344099918", "cmd": "SET_PAYLOAD", "params": {"kg": 97.0, "ref": "REL-097"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088867.9779348, "topic": "aegis/comms/events", "data": {"t": 1796088867.973966, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "d23344099918", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088867.9972878, "topic": "aegis/ops/ack", "data": {"t": 1796088867.9972878, "ref": "REL-098", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "0f722f49ea98"}}
+{"t": 1796088868.0538557, "topic": "aegis/comms/events", "data": {"t": 1796088868.0484047, "src": "ground", "event": "CMD_RETRY", "msg_id": "35999f500690", "attempt": 5}}
+{"t": 1796088868.054703, "topic": "aegis/comms/events", "data": {"t": 1796088868.0484047, "src": "ground", "event": "CMD_RETRY", "msg_id": "b61097067458", "attempt": 4}}
+{"t": 1796088868.0557888, "topic": "aegis/comms/events", "data": {"t": 1796088868.0504267, "src": "ground", "event": "CMD_RETRY", "msg_id": "9395b3bd238a", "attempt": 3}}
+{"t": 1796088868.0567968, "topic": "aegis/comms/events", "data": {"t": 1796088868.0504267, "src": "ground", "event": "CMD_RETRY", "msg_id": "d23344099918", "attempt": 2}}
+{"t": 1796088868.1640255, "topic": "aegis/comms/events", "data": {"t": 1796088868.1640255, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "b61097067458"}}
+{"t": 1796088868.1926572, "topic": "aegis/comms/events", "data": {"t": 1796088868.1905317, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "9395b3bd238a"}}
+{"t": 1796088868.1926572, "topic": "aegis/ops/ack", "data": {"t": 1796088868.1905317, "ref": "REL-095", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "b61097067458", "rtt_ms": 1695.2, "tries": 4, "reason": null}}
+{"t": 1796088868.5009978, "topic": "aegis/ops/ack", "data": {"t": 1796088868.4989755, "ref": "REL-099", "cmd": "SET_PAYLOAD", "status": "SENT", "msg_id": "bdc095a14c80"}}
+{"t": 1796088868.5249612, "topic": "aegis/comms/events", "data": {"t": 1796088868.5229535, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "b61097067458"}}
+{"t": 1796088868.5360856, "topic": "aegis/comms/events", "data": {"t": 1796088868.5360856, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "35999f500690"}}
+{"t": 1796088868.5473497, "topic": "aegis/comms/events", "data": {"t": 1796088868.542166, "src": "ground", "event": "CMD_RETRY", "msg_id": "35999f500690", "attempt": 6}}
+{"t": 1796088868.5473497, "topic": "aegis/comms/events", "data": {"t": 1796088868.542166, "src": "ground", "event": "CMD_RETRY", "msg_id": "9395b3bd238a", "attempt": 4}}
+{"t": 1796088868.5486186, "topic": "aegis/comms/events", "data": {"t": 1796088868.542166, "src": "ground", "event": "CMD_RETRY", "msg_id": "d23344099918", "attempt": 3}}
+{"t": 1796088868.5486186, "topic": "aegis/comms/events", "data": {"t": 1796088868.542166, "src": "ground", "event": "CMD_RETRY", "msg_id": "0f722f49ea98", "attempt": 2}}
+{"t": 1796088868.551522, "topic": "aegis/ops/link_state", "data": {"t": 1796088868.542166, "state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 466.1, "silence_s": 0.09, "invalid_frames": 21, "last_status_at": 1796088866.662691, "pending_commands": 5}}
+{"t": 1796088868.5668461, "topic": "aegis/ops/ack", "data": {"t": 1796088868.5668461, "ref": "REL-097", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "d23344099918", "rtt_ms": 1068.6, "tries": 3, "reason": null}}
+{"t": 1796088868.6638732, "topic": "aegis/comms/events", "data": {"t": 1796088868.6613648, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "d23344099918"}}
+{"t": 1796088868.6933918, "topic": "aegis/comms/events", "data": {"t": 1796088868.6933918, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "9395b3bd238a"}}
+{"t": 1796088868.9366093, "topic": "vehicle/can/cmd", "data": {"t": 1796088868.9325514, "msg_id": "bdc095a14c80", "cmd": "SET_PAYLOAD", "params": {"kg": 99.0, "ref": "REL-099"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088868.9366093, "topic": "aegis/comms/events", "data": {"t": 1796088868.9345832, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "bdc095a14c80", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088868.9790432, "topic": "aegis/ops/ack", "data": {"t": 1796088868.9790432, "ref": "REL-094", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "35999f500690", "rtt_ms": 2984.2, "tries": 6, "reason": null}}
+{"t": 1796088869.046667, "topic": "aegis/comms/events", "data": {"t": 1796088869.0439386, "src": "ground", "event": "CMD_RETRY", "msg_id": "9395b3bd238a", "attempt": 5}}
+{"t": 1796088869.046667, "topic": "aegis/comms/events", "data": {"t": 1796088869.044658, "src": "ground", "event": "CMD_RETRY", "msg_id": "0f722f49ea98", "attempt": 3}}
+{"t": 1796088869.046667, "topic": "aegis/comms/events", "data": {"t": 1796088869.044658, "src": "ground", "event": "CMD_RETRY", "msg_id": "bdc095a14c80", "attempt": 2}}
+{"t": 1796088869.050066, "topic": "aegis/ops/link_state", "data": {"t": 1796088869.042189, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 472.4, "silence_s": 0.05, "invalid_frames": 21, "last_status_at": 1796088866.662691, "pending_commands": 3}}
+{"t": 1796088869.0835142, "topic": "aegis/comms/events", "data": {"t": 1796088869.0835142, "src": "vehicle", "event": "DUPLICATE_CMD", "msg_id": "d23344099918"}}
+{"t": 1796088869.162899, "topic": "aegis/ops/ack", "data": {"t": 1796088869.162899, "ref": "REL-096", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "9395b3bd238a", "rtt_ms": 2166.8, "tries": 5, "reason": null}}
+{"t": 1796088869.3796911, "topic": "aegis/comms/events", "data": {"t": 1796088869.3773, "src": "vehicle", "event": "FRAME_REJECTED", "reason": "malformed frame"}}
+{"t": 1796088869.4666831, "topic": "aegis/ops/ack", "data": {"t": 1796088869.4646626, "ref": "REL-099", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "bdc095a14c80", "rtt_ms": 965.7, "tries": 2, "reason": null}}
+{"t": 1796088869.493136, "topic": "vehicle/can/cmd", "data": {"t": 1796088869.4891891, "msg_id": "0f722f49ea98", "cmd": "SET_PAYLOAD", "params": {"kg": 98.0, "ref": "REL-098"}, "op_id": "OP-ALPHA"}}
+{"t": 1796088869.493136, "topic": "aegis/comms/events", "data": {"t": 1796088869.4891891, "src": "vehicle", "event": "CMD_EXECUTED", "msg_id": "0f722f49ea98", "cmd": "SET_PAYLOAD"}}
+{"t": 1796088869.5455215, "topic": "aegis/comms/events", "data": {"t": 1796088869.5418844, "src": "ground", "event": "CMD_RETRY", "msg_id": "0f722f49ea98", "attempt": 4}}
+{"t": 1796088869.645262, "topic": "aegis/ops/link_state", "data": {"t": 1796088869.643232, "state": "DEGRADED", "loss_pct": 25.0, "latency_ms": 468.1, "silence_s": 0.03, "invalid_frames": 21, "last_status_at": 1796088866.662691, "pending_commands": 1}}
+{"t": 1796088869.9335883, "topic": "aegis/ops/ack", "data": {"t": 1796088869.9300973, "ref": "REL-098", "cmd": "SET_PAYLOAD", "status": "ACK", "msg_id": "0f722f49ea98", "rtt_ms": 1932.8, "tries": 4, "reason": null}}

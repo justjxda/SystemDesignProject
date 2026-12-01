@@ -71,7 +71,8 @@ Before a command reaches your code, we throw it away if it:
 - is **older than 5 seconds**.
 
 We do **not** judge the content. A payload of 80 kg is delivered as sent; Team 5 decides if it's allowed.
-Every command reaches you **once**, even if the radio had to resend it.
+Every command reaches you **once**, even if the radio had to resend it. (We resend every 0.5 s until
+the vehicle confirms, for up to 3.5 s; the vehicle ignores repeat copies.)
 
 ## 5. What we send you, and what we need from you
 
@@ -99,7 +100,7 @@ Every message is **JSON** (plain text, easy to read in any language). Examples:
 {"ref": "R1", "cmd": "SET_PAYLOAD", "status": "ACK", "rtt_ms": 180.4, "tries": 1, "reason": null}
 ```
 `status` is first `SENT`, then one of: `ACK` delivered · `NACK` vehicle refused (see `reason`) ·
-`TIMEOUT` no answer after 5 tries · `EXPIRED` link lost while waiting · `REJECTED` bad login or unknown command ·
+`TIMEOUT` no answer within 5.5 s · `EXPIRED` link lost while waiting · `REJECTED` bad login or unknown command ·
 `NOT_SENT` link was LOST.
 
 **Validated command** (us → vehicle teams, topic `vehicle/can/cmd`):

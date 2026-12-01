@@ -63,6 +63,22 @@ def test_stale_heartbeats_can_be_dropped_without_touching_commands():
     assert [k for _, _, _, k in q.drain(10)] == ["PAUSE"]
 
 
+# ---------- DR-005 / DR-007: resend timing must fit inside the 5 s command age limit ----------
+def test_last_copy_arrives_before_vehicle_age_limit():
+    # last copy leaves at RESEND_STOP_S (+ up to half a tick) and may take MAX_ONE_WAY_DELAY_S
+    worst_arrival = C.RESEND_STOP_S + 0.5 / C.HEARTBEAT_HZ + C.MAX_ONE_WAY_DELAY_S + 1 / C.HEARTBEAT_HZ
+    assert worst_arrival < C.MAX_COMMAND_AGE_S
+
+
+def test_timeout_not_reported_while_an_ack_could_still_arrive():
+    assert C.TIMEOUT_REPORT_S >= C.RESEND_STOP_S + 2 * C.MAX_ONE_WAY_DELAY_S
+
+
+def test_enough_copies_fit_in_the_window():
+    copies = int(C.RESEND_STOP_S / C.RESEND_INTERVAL_S) + 1
+    assert copies >= 8                         # was 5 tries, of which only 4 could arrive in time
+
+
 def test_priority_table_matches_icd():
     assert C.COMMANDS["EMERGENCY_STOP"] == 0
     assert C.PRIO_ACK == 0

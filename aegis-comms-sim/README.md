@@ -66,6 +66,7 @@ and watch the first terminal show each message moving through the system.
 | `run_system.py` | Starts the whole simulated system and prints a live log |
 | `operator_console.py` | Stand-in operator screen you type commands into |
 | `scenario_iron_hawk.py` | Automated end-to-end test that writes evidence |
+| `reliability_test.py` | Sends 100 commands over a poor link and measures how many are ACKed within 5 s (TC-21, target 99%) |
 | `aegis/ground_radio.py`, `aegis/vehicle_radio.py` | Team 3's two radios |
 | `aegis/protocol.py` | Message format and CRC-16 damage check |
 | `aegis/link_monitor.py` | Decides NORMAL / DEGRADED / LOST / RECOVERING |
@@ -85,6 +86,7 @@ and watch the first terminal show each message moving through the system.
 | `python run_system.py --embedded-broker --no-stub t2` | Run without Team 2's stand-in (Team 2 connects its real code) |
 | `python run_system.py --host 192.168.1.20` | Use a shared MQTT server on another laptop |
 | `python run_system.py --embedded-broker --quiet` | Hide the live log |
+| `python reliability_test.py --embedded-broker` | Command reliability test on a poor link (about 1 minute; close other system windows first) |
 
 **Node-RED monitor (optional):** install Node.js, run `npm install -g --unsafe-perm node-red`, then `node-red`.
 Open http://localhost:1880, use Menu → Import → `nodered/aegis_monitor_flow.json`, and click Deploy.

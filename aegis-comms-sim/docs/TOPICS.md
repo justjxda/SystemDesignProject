@@ -30,7 +30,7 @@ The interface IDs (INT-COM-xx) match ICD v2.0.
 | `SENT` | Sent; waiting for the vehicle's reply |
 | `ACK` | Vehicle received it and passed it on |
 | `NACK` | Vehicle refused it; `reason` says why (unauthorized, unknown, too old) |
-| `TIMEOUT` | No reply after 5 tries (about 6 s) |
+| `TIMEOUT` | No reply within 5.5 s (we resend every 0.5 s for the first 3.5 s) |
 | `EXPIRED` | Link was lost while waiting |
 | `REJECTED` | Ground station refused it: wrong operator login or unknown command |
 | `NOT_SENT` | Link was LOST, so it was not sent |

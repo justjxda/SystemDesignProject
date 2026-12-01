@@ -86,14 +86,17 @@ class GroundRadio(RadioBase):
 
     # ---- 10 Hz tick ------------------------------------------------------
     def tick(self, now):
+        slack = 0.5 / C.HEARTBEAT_HZ          # half a tick, same reason as DR-001
         with self.lock:
             for msg_id, e in list(self.pending.items()):
-                if now - e["sent_at"] < C.ACK_TIMEOUT_S:
-                    continue
-                if e["tries"] > C.MAX_RETRIES:
+                age = now - e["first_sent"]
+                if age >= C.TIMEOUT_REPORT_S:
                     del self.pending[msg_id]
                     self._ack(e["ref"], "TIMEOUT", e["body"]["payload"]["cmd"], msg_id=msg_id, tries=e["tries"])
                     self.event("CMD_TIMEOUT", msg_id=msg_id)
+                    continue
+                # No new copies after RESEND_STOP_S: they would reach the vehicle too old (DR-007).
+                if age > C.RESEND_STOP_S + slack or now - e["sent_at"] < C.RESEND_INTERVAL_S - slack:
                     continue
                 # Retransmit the SAME frame (same msg_id) so the vehicle can de-duplicate.
                 self.tx.push(e["prio"], P.encode(e["body"]), "CMD")

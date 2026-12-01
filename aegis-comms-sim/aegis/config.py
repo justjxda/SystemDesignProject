@@ -23,9 +23,17 @@ TX_FRAMES_PER_TICK_NORMAL = 50  # ASSUMPTION: simulated radio capacity per 100 m
 TX_FRAMES_PER_TICK_DEGRADED = 3 # ASSUMPTION: capacity shrinks when degraded -> priority matters
 
 # --- Command handshake (System Architecture: "Command Handshakes") ---
-ACK_TIMEOUT_S = 1.2             # ASSUMPTION: > max DEGRADED latency (1.0 s)
-MAX_RETRIES = 4
+# Resend rule (DR-005 / DR-007 fix, build 1.2). Same rule in NORMAL and DEGRADED:
+#   resend every 0.5 s until the ACK arrives, send no new copies after 3.5 s, report TIMEOUT at 5.5 s.
+# NORMAL: a round trip is about 0.2-0.4 s, so 0.5 s notices a lost command quickly.
+# DEGRADED: a round trip can take up to 2 s (ICD: up to 1.0 s each way), so waiting for the ACK
+# would leave time for only 2 tries; copies are sent anyway because the vehicle runs each
+# message ID once and simply re-ACKs repeats.
+RESEND_INTERVAL_S = 0.5         # ASSUMPTION (team to confirm): time between copies
+RESEND_STOP_S = 3.5             # last copy + up to 1.0 s delay + margin must arrive before MAX_COMMAND_AGE_S
+TIMEOUT_REPORT_S = 5.5          # last copy (3.5 s) + up to 2 s round trip: after this no ACK can still come
 MAX_COMMAND_AGE_S = 5.0         # ASSUMPTION: vehicle rejects commands older than this (no stale commands, COM-007)
+MAX_ONE_WAY_DELAY_S = 1.0       # ICD v1.0 upper end of DEGRADED latency; used to check the numbers above
 
 # --- Authorization (COM-008). Pending Team 1 answer on who owns authorization. ---
 AUTHORIZED_OPERATORS = {"OP-ALPHA": "alpha-demo-token", "OP-BRAVO": "bravo-demo-token"}
