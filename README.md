@@ -10,6 +10,8 @@ autonomous AEGIS vehicle.
 | Message topics reference | [aegis-comms-sim/docs/TOPICS.md](aegis-comms-sim/docs/TOPICS.md) |
 | Requirements and acceptance criteria (v2) | `Requirements+Acceptance Criteria v2.xlsx` |
 
+Also take a look at the other readme under the aegis folder for a more in depth how to. 
+
 Quick start (Python 3.10+):
 
 ```
