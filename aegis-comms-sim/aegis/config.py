@@ -40,7 +40,18 @@ AUTHORIZED_OPERATORS = {"OP-ALPHA": "alpha-demo-token", "OP-BRAVO": "bravo-demo-
 
 # Command catalogue (name -> priority, 0 = most urgent) lives in its own file so it can be
 # shared and changed without touching anything else: see aegis/commands.py.
-from .commands import COMMANDS  # noqa: E402
+try:
+    from .commands import COMMANDS  # noqa: E402
+except ImportError:
+    # config.py loaded on its own by file path (the integration tests do this because Team 5 also
+    # has a package named "aegis"): load commands.py from this same folder the same way.
+    import importlib.util as _ilu
+    import os as _os
+    _spec = _ilu.spec_from_file_location(
+        "team3_commands", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "commands.py"))
+    _commands = _ilu.module_from_spec(_spec)
+    _spec.loader.exec_module(_commands)
+    COMMANDS = _commands.COMMANDS
 PRIO_HEARTBEAT = 1
 PRIO_ACK = 0
 PRIO_EVENT = 1                  # team events (faults etc.) go before routine telemetry
