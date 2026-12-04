@@ -98,7 +98,14 @@ def test_team5_commands_carried_and_their_names_translate():
 
 
 def test_clearing_a_stop_never_overtakes_the_stop():
-    assert C.COMMANDS["ACK_FAULT"] > C.COMMANDS["EMERGENCY_STOP"]
+    assert C.COMMANDS["CLEAR_ESTOP"] > C.COMMANDS["EMERGENCY_STOP"]   # Team 4's E-Stop clear
+    assert C.COMMANDS["ACK_FAULT"] > C.COMMANDS["EMERGENCY_STOP"]     # Team 5's payload-fault clear
+
+
+def test_clear_estop_belongs_to_team4():
+    from aegis.commands import CATALOGUE
+    assert CATALOGUE["CLEAR_ESTOP"][2] == "Team 4"
+    assert "NOT Team 4" in CATALOGUE["ACK_FAULT"][4]
 
 
 def test_priority_table_matches_icd():

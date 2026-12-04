@@ -50,7 +50,8 @@ same `event_id` if no confirmation arrives within 5 s.
 | `START_MISSION`, `NEW_MISSION` | 2 | `mission_id`, `destination` |
 | `REROUTE` | 2 | `route` |
 | `SET_PAYLOAD` | 2 | `kg` (no limit set by comms) |
-| `ACK_FAULT` (Team 5: `cmd.ack_fault`, also clears E-STOP) | 1 | set by Team 5 |
+| `CLEAR_ESTOP` (Team 4) | 1 | none. The **only** way to clear an E-Stop; the operator sends it after checking the cause |
+| `ACK_FAULT` (Team 5: `cmd.ack_fault`) | 1 | fault id. Clears Team 5 **payload** faults only, not Team 4's E-Stop |
 | `ABORT` (`cmd.abort`), `RETURN_TO_ORIGIN` (`cmd.return_to_origin`) | 1 | set by Team 5 |
 | `ASSIGN_PAYLOAD` (`cmd.assign_mission`), `RELEASE_PAYLOAD` (`cmd.release`) | 2 | set by Team 5 |
 | `UPDATE_PAYLOAD` (`cmd.update_payload`), `CHANGE_DESTINATION` (`cmd.change_destination`) | 2 | set by Team 5 |

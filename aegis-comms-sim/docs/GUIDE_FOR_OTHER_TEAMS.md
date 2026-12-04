@@ -159,7 +159,11 @@ You don't need to watch the link state for this; the confirmation tells you.
 **Commands we accept:** `EMERGENCY_STOP`, `PAUSE`, `RESUME`, `ABORT_MISSION`, `START_MISSION`,
 `NEW_MISSION`, `REROUTE`, `SET_PAYLOAD`, plus Team 5's `ACK_FAULT`, `ABORT`, `RETURN_TO_ORIGIN`,
 `ASSIGN_PAYLOAD`, `RELEASE_PAYLOAD`, `UPDATE_PAYLOAD` and `CHANGE_DESTINATION` (Team 5 may also use its own
-`cmd.*` names). The full list is in `aegis/commands.py`. Need another one? Ask us; it's a one-line change there.
+`cmd.*` names), and Team 4's `CLEAR_ESTOP`. The full list is in `aegis/commands.py`. Need another one? Ask us;
+it's a one-line change there.
+
+**Two different stops:** Team 4's **E-Stop** stops the vehicle and is cleared only by `CLEAR_ESTOP`. Team 5's
+**payload faults** are cleared by `ACK_FAULT`, which does not touch the E-Stop.
 
 **Duplicates:** if our radio has to resend a command, the vehicle radio drops the extra copies, so your code
 receives each command once. Two separate sends from the operator are two different commands, and both are delivered.
