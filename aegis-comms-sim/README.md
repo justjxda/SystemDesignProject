@@ -17,7 +17,7 @@ any laptop, and the other teams can plug their own code into it.
  (stand-in for Team 5) ◀─ACKs, status, link health── ◀────────────── ◀── status ──── (stand-ins until real code is ready)
 ```
 
-- **Ground radio / vehicle radio:** Team 3's real logic. Checks every message, confirms delivery, resends lost commands, and tracks the link state.
+- **Ground radio / vehicle radio:** Team 3's real logic. Checks every message, confirms delivery, resends lost commands, delivers and confirms team events (such as faults), and tracks the link state.
 - **Fake radio link:** can be told to drop, delay, scramble or cut messages, so we can test bad conditions without hardware.
 - **Stand-ins:** tiny programs pretending to be the other teams. Each team replaces its stand-in with real code later.
 - **MQTT:** the free messaging system all the pieces talk through (it plays the role of the wires).
@@ -74,8 +74,9 @@ and watch the first terminal show each message moving through the system.
 | `aegis/channel.py` | The fake radio link |
 | `aegis/stubs.py` | Stand-ins for Teams 1, 2, 4, 5 |
 | `aegis/backend_log.py` | The readable live log shown by `run_system.py` |
+| `aegis/commands.py` | The command list: every command the link carries, with priority, CAN code and owner |
 | `aegis/config.py` | Every threshold and timing value, with where it came from |
-| `tests/` | 45 fast unit tests: `python -m pytest -q tests` |
+| `tests/` | 48 fast unit tests: `python -m pytest -q tests` |
 | `evidence/` | Saved test runs (`report.md` = results, `events.jsonl` = every message) |
 | `nodered/` | Optional visual monitor for [Node-RED](https://nodered.org) |
 

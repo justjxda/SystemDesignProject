@@ -9,7 +9,7 @@ import json
 import time
 import uuid
 
-FRAME_TYPES = {"HB", "CMD", "ACK", "NACK", "TLM", "SYNC"}
+FRAME_TYPES = {"HB", "CMD", "ACK", "NACK", "TLM", "SYNC", "EVT", "EVT_ACK"}
 
 
 class InvalidFrame(Exception):

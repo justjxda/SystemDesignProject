@@ -5,10 +5,16 @@ In:  rf/up/rx                  frames from the ground station
 Out: rf/down/tx                heartbeats, ACK/NACK, telemetry, recovery SYNC
      vehicle/can/cmd           commands that passed validation (only these reach the vehicle)
      vehicle/can/link_state    lost-link flag for Team 2 autonomy (INT-COM-05)
+     vehicle/can/event_ack/<team>  confirmation for each team event (INT-COM-08)
+
+Team events: a message on vehicle/can/status/<team> with "type": "event" is not status. It is
+sent to the ground as its own EVT frame (resent every 0.5 s for up to 3.5 s) and confirmed back to
+the team when the ground station replies. Teams resend unconfirmed events after 5 s themselves.
 """
 import time
 
 from . import config as C
+from . import protocol as P
 from .bus import loads
 from .config import Topics
 from .link_monitor import LinkState
@@ -26,14 +32,47 @@ class VehicleRadio(RadioBase):
         self.last_tlm = 0.0
         self.last_sync = 0.0
         self.last_flag_pub = 0.0
+        self.pending_events = {}         # (team, event_id) -> {"raw", "first_sent", "sent_at"}
 
     def setup_subscriptions(self):
         self.bus.subscribe(Topics.CAN_STATUS_ALL, self._on_status)
 
     def _on_status(self, topic, payload):
         msg = loads(payload)
-        if isinstance(msg, dict):
-            self.status[topic.rsplit("/", 1)[-1]] = msg
+        if not isinstance(msg, dict):
+            return
+        team = topic.rsplit("/", 1)[-1]
+        if msg.get("type") == "event":
+            self._forward_event(team, msg, len(payload))
+        else:
+            self.status[team] = msg          # status: newest replaces the last
+
+    # ---- team events (INT-COM-04 up, INT-COM-08 confirmation) --------------
+    def _forward_event(self, team, msg, size):
+        eid = msg.get("event_id")
+        if not isinstance(eid, int) or isinstance(eid, bool):
+            self.event("EVENT_REJECTED", team=team, reason="event_id must be a whole number")
+            return
+        if size > C.EVENT_MAX_BYTES:
+            self.event("EVENT_OVERSIZE", team=team, event_id=eid, size=size)   # forwarded anyway
+        key = (team, eid)
+        with self.lock:
+            if key in self.pending_events:
+                return                       # already being sent; our own resends cover it
+            body = P.make_body("EVT", self.NAME, "ground", next(self.seq),
+                               {"team": team, "event": msg}, C.PRIO_EVENT)
+            raw = P.encode(body)
+            now = time.time()
+            self.pending_events[key] = {"raw": raw, "first_sent": now, "sent_at": now}
+        self.tx.push(C.PRIO_EVENT, raw, "EVT")
+
+    def _event_confirmed(self, p):
+        team, eid = p.get("team"), p.get("event_id")
+        with self.lock:
+            self.pending_events.pop((team, eid), None)
+        # Confirm even if we had already stopped resending: the team may have resent it itself.
+        self.bus.publish(Topics.CAN_EVENT_ACK.format(team=team),
+                         {"event_id": eid, "status": "DELIVERED", "ts": time.time()})
 
     # ---- command validation (COM-008, COM-006/007) -------------------------
     def validate_command(self, body, now):
@@ -49,6 +88,9 @@ class VehicleRadio(RadioBase):
         return None
 
     def handle_frame(self, body):
+        if body["type"] == "EVT_ACK":
+            self._event_confirmed(body["payload"])
+            return
         if body["type"] != "CMD":
             return
         now = time.time()
@@ -88,6 +130,18 @@ class VehicleRadio(RadioBase):
             self._publish_flag(now)
         for k in [k for k, (t, _) in self.seen.items() if now - t > 60]:
             del self.seen[k]
+        self._resend_events(now, slack)
+
+    def _resend_events(self, now, slack):
+        """Same timing rule as commands: a copy every 0.5 s, none after 3.5 s."""
+        with self.lock:
+            for key, e in list(self.pending_events.items()):
+                if now - e["first_sent"] > C.RESEND_STOP_S + slack:
+                    del self.pending_events[key]          # the team resends it after 5 s
+                    self.event("EVENT_UNCONFIRMED", team=key[0], event_id=key[1])
+                elif now - e["sent_at"] >= C.RESEND_INTERVAL_S - slack:
+                    e["sent_at"] = now
+                    self.tx.push(C.PRIO_EVENT, e["raw"], "EVT")
 
     def _send_status(self, ftype, now):
         self.last_tlm = now

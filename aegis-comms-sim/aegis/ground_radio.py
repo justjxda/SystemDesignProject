@@ -6,12 +6,14 @@ Out: rf/up/tx             framed + CRC'd commands, heartbeats  (INT-COM-02)
      aegis/ops/ack        ACK / NACK / TIMEOUT / EXPIRED / REJECTED per command (COM-002)
      aegis/ops/telemetry  vehicle status for the operator screen (COM-003, COM-007)
      aegis/ops/link_state NORMAL / DEGRADED / LOST / RECOVERING + metrics (COM-004/005/006)
+     aegis/ops/events     each team event, once (repeats are confirmed again but not re-shown)
 """
 import time
 
 from . import config as C
 from . import protocol as P
 from .bus import loads
+from .commands import FROM_SOURCE_NAME
 from .config import Topics
 from .link_monitor import LinkState
 from .radio_base import RadioBase
@@ -27,6 +29,7 @@ class GroundRadio(RadioBase):
         self.last_telemetry = None
         self.last_telemetry_at = None
         self.last_state_pub = 0.0
+        self.seen_events = {}        # (team, event_id) -> time first received
 
     def setup_subscriptions(self):
         self.bus.subscribe(Topics.OPS_CMD, self._on_operator_cmd)
@@ -35,6 +38,9 @@ class GroundRadio(RadioBase):
     def _on_operator_cmd(self, topic, payload):
         req = loads(payload) or {}
         ref = req.get("ref")                     # operator's own id so they can match the ack
+        # Accept a team's own command names too, e.g. "cmd.ack_fault" -> "ACK_FAULT" (aegis/commands.py)
+        if isinstance(req.get("cmd"), str):
+            req["cmd"] = FROM_SOURCE_NAME.get(req["cmd"], req["cmd"])
         reject = self._authorize(req)
         if reject:
             self._ack(ref, "REJECTED", req.get("cmd"), reason=reject)
@@ -83,10 +89,27 @@ class GroundRadio(RadioBase):
             self.bus.publish(Topics.OPS_TELEMETRY, {"t": time.time(), "vehicle_ts": body["ts"],
                                                     "sync": body["type"] == "SYNC",
                                                     "link_state": self.monitor.state.value, "status": p})
+        elif body["type"] == "EVT":
+            team, ev = p.get("team"), p.get("event") or {}
+            key = (team, ev.get("event_id"))
+            with self.lock:
+                first = key not in self.seen_events
+                if first:
+                    self.seen_events[key] = time.time()
+            if first:
+                self.bus.publish(Topics.OPS_EVENTS, {"t": time.time(), "team": team, "event": ev,
+                                                     "link_state": self.monitor.state.value})
+            else:
+                self.event("DUPLICATE_EVENT", team=team, event_id=key[1])
+            # Always confirm, so a repeat whose earlier confirmation was lost still gets one.
+            self.send("EVT_ACK", {"team": team, "event_id": key[1]}, prio=C.PRIO_ACK, dst="vehicle")
 
     # ---- 10 Hz tick ------------------------------------------------------
     def tick(self, now):
         slack = 0.5 / C.HEARTBEAT_HZ          # half a tick, same reason as DR-001
+        with self.lock:
+            for k in [k for k, t in self.seen_events.items() if now - t > 600]:
+                del self.seen_events[k]      # event IDs only count up, so 10 minutes of memory is plenty
         with self.lock:
             for msg_id, e in list(self.pending.items()):
                 age = now - e["first_sent"]

@@ -7,10 +7,14 @@ Contract each team must honour (see docs/TOPICS.md):
   publish  vehicle/can/status/<t1|t2|t4|t5>  JSON status, ~5 Hz
   listen   vehicle/can/cmd                   commands already validated by Team 3
   Team 2 also listens to vehicle/can/link_state for the lost_flag (INT-COM-05)
+  Events: publish {"type": "event", "event_id": n, "ts": ...} on the same status topic, keep it
+  until vehicle/can/event_ack/<team> confirms that event_id, resend it after 5 s if not (INT-COM-08)
 """
+import itertools
 import threading
 import time
 
+from . import config as C
 from .bus import Bus, loads
 from .config import Topics
 
@@ -22,10 +26,14 @@ class Stub:
     def __init__(self, host=None, port=None):
         self.bus = Bus(f"stub-{self.TEAM}", host, port)
         self.running = False
+        self.event_ids = itertools.count(1)
+        self.unconfirmed = {}            # event_id -> [event, time last sent]
+        self.ev_lock = threading.Lock()
 
     def start(self):
         self.bus.subscribe(Topics.CAN_CMD, lambda t, p: self.on_cmd(loads(p) or {}))
         self.bus.subscribe(Topics.SIM_FAULT, lambda t, p: self._fault(loads(p) or {}))
+        self.bus.subscribe(Topics.CAN_EVENT_ACK.format(team=self.TEAM), self._event_ack)
         self.subscriptions()
         self.bus.start()
         self.running = True
@@ -40,7 +48,30 @@ class Stub:
         while self.running:
             self.step(1.0 / self.HZ)
             self.bus.publish(Topics.CAN_STATUS.format(team=self.TEAM), self.status())
+            self._resend_events()
             time.sleep(1.0 / self.HZ)
+
+    # ---- events: what the sending team described to us -----------------------
+    def send_event(self, **fields):
+        ev = {"type": "event", "event_id": next(self.event_ids), "ts": time.time(), **fields}
+        with self.ev_lock:
+            self.unconfirmed[ev["event_id"]] = [ev, time.time()]
+        self.bus.publish(Topics.CAN_STATUS.format(team=self.TEAM), ev)
+
+    def _event_ack(self, topic, payload):
+        ack = loads(payload) or {}
+        if ack.get("status") == "DELIVERED":
+            with self.ev_lock:
+                self.unconfirmed.pop(ack.get("event_id"), None)
+
+    def _resend_events(self):
+        now = time.time()
+        with self.ev_lock:
+            due = [rec for rec in self.unconfirmed.values() if now - rec[1] >= C.TEAM_EVENT_RESEND_S]
+            for rec in due:
+                rec[1] = now
+        for ev, _ in due:
+            self.bus.publish(Topics.CAN_STATUS.format(team=self.TEAM), ev)
 
     def _fault(self, msg):
         if msg.get("team") == self.TEAM:
@@ -143,6 +174,8 @@ class Team4Power(Stub):
 
     def on_fault(self, fault):
         self.fault = fault
+        if fault:
+            self.send_event(kind="FAULT", fault=fault, battery_pct=round(self.battery, 1))
 
     def step(self, dt):
         self.battery = max(0.0, self.battery - (0.3 if self.driving else 0.02) * dt)

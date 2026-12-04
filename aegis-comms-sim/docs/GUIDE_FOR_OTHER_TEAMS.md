@@ -85,6 +85,10 @@ the vehicle confirms, for up to 3.5 s; the vehicle ignores repeat copies.)
 
 Every command goes to `vehicle/can/cmd`. Look at the `cmd` field and ignore the ones that aren't yours.
 
+Any team can also send **events**: one-off things the operator must not miss, such as a fault.
+Status is "newest wins", so an older status can be skipped. Events are different: each one is delivered
+and confirmed back to you (section 6).
+
 ## 6. Message format
 
 Every message is **JSON** (plain text, easy to read in any language). Examples:
@@ -118,9 +122,30 @@ Every message is **JSON** (plain text, easy to read in any language). Examples:
 {"state": "DEGRADED", "loss_pct": 30.0, "latency_ms": 412.5, "silence_s": 0.08, "pending_commands": 0}
 ```
 
-**Your status** (you → us, topic `vehicle/can/status/t1`, `t2`, `t4` or `t5`). Any JSON fields you like, kept small:
+**Your status** (you → us, topic `vehicle/can/status/t1`, `t2`, `t4` or `t5`). Any JSON fields you like, up to 338 bytes:
 ```json
 {"nav_mode": "DRIVING", "route": "PRIMARY", "progress_pct": 34.5}
+```
+We don't read inside your status; we forward it whole. No reply: each new status replaces the last.
+
+**Your events** (you → us, the **same topic** as your status). Add `"type": "event"`, an `event_id` that
+counts up and is never reused, and `ts` (the time you sent it):
+```json
+{"type": "event", "event_id": 42, "ts": 1796085928.09, "kind": "FAULT", "fault": "OVERTEMP"}
+```
+
+**Event confirmation** (us → you, topic `vehicle/can/event_ack/t1`, `t2`, `t4` or `t5`), sent when the
+operator station has your event:
+```json
+{"event_id": 42, "status": "DELIVERED", "ts": 1796085928.21}
+```
+Keep each event until you see its confirmation, then delete it. If none arrives within **5 s**, send it again
+with the **same** `event_id`. The operator sees each event only once, however many times you send it.
+You don't need to watch the link state for this; the confirmation tells you.
+
+**Events on the operator screen** (us → Team 5, topic `aegis/ops/events`):
+```json
+{"team": "t4", "link_state": "NORMAL", "event": {"type": "event", "event_id": 42, "kind": "FAULT", "fault": "OVERTEMP", "ts": 1796085928.09}}
 ```
 
 **Vehicle status for the operator** (us → Team 5, topic `aegis/ops/telemetry`). We bundle all teams' status:
@@ -132,7 +157,12 @@ Every message is **JSON** (plain text, easy to read in any language). Examples:
 `sync: true` means "this is the full status after the link came back".
 
 **Commands we accept:** `EMERGENCY_STOP`, `PAUSE`, `RESUME`, `ABORT_MISSION`, `START_MISSION`,
-`NEW_MISSION`, `REROUTE`, `SET_PAYLOAD`. Need another one? Ask us; it's a one-line change.
+`NEW_MISSION`, `REROUTE`, `SET_PAYLOAD`, plus Team 5's `ACK_FAULT`, `ABORT`, `RETURN_TO_ORIGIN`,
+`ASSIGN_PAYLOAD`, `RELEASE_PAYLOAD`, `UPDATE_PAYLOAD` and `CHANGE_DESTINATION` (Team 5 may also use its own
+`cmd.*` names). The full list is in `aegis/commands.py`. Need another one? Ask us; it's a one-line change there.
+
+**Duplicates:** if our radio has to resend a command, the vehicle radio drops the extra copies, so your code
+receives each command once. Two separate sends from the operator are two different commands, and both are delivered.
 
 ## 7. Run it yourself
 

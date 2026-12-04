@@ -38,20 +38,18 @@ MAX_ONE_WAY_DELAY_S = 1.0       # ICD v1.0 upper end of DEGRADED latency; used t
 # --- Authorization (COM-008). Pending Team 1 answer on who owns authorization. ---
 AUTHORIZED_OPERATORS = {"OP-ALPHA": "alpha-demo-token", "OP-BRAVO": "bravo-demo-token"}
 
-# Command catalogue: name -> priority (0 = most urgent). Lower number is sent first.
-COMMANDS = {
-    "EMERGENCY_STOP": 0,
-    "PAUSE": 1,
-    "RESUME": 1,
-    "REROUTE": 2,
-    "START_MISSION": 2,
-    "NEW_MISSION": 2,
-    "SET_PAYLOAD": 2,
-    "ABORT_MISSION": 1,
-}
+# Command catalogue (name -> priority, 0 = most urgent) lives in its own file so it can be
+# shared and changed without touching anything else: see aegis/commands.py.
+from .commands import COMMANDS  # noqa: E402
 PRIO_HEARTBEAT = 1
 PRIO_ACK = 0
+PRIO_EVENT = 1                  # team events (faults etc.) go before routine telemetry
 PRIO_TELEMETRY = 3
+
+# Team events (build 1.3). Teams publish {"type": "event", "event_id": n, "ts": ..., ...} on their
+# status topic; we confirm each one on vehicle/can/event_ack/<team> once the ground station has it.
+EVENT_MAX_BYTES = 338           # agreed with the sending team (Team 1 SubsystemMessage limit)
+TEAM_EVENT_RESEND_S = 5.0       # what the teams do: resend an unconfirmed event after 5 s
 
 
 class Topics:
@@ -69,6 +67,8 @@ class Topics:
     CAN_STATUS = "vehicle/can/status/{team}"    # INT-COM-04 telemetry from t1/t2/t4/t5
     CAN_STATUS_ALL = "vehicle/can/status/+"
     CAN_LINK_STATE = "vehicle/can/link_state"   # INT-COM-05 lost-link flag for Team 2
+    CAN_EVENT_ACK = "vehicle/can/event_ack/{team}"  # INT-COM-08 event confirmations back to each team
+    OPS_EVENTS = "aegis/ops/events"             # team events delivered to the operator station
     # Test / simulation control (not part of the real system)
     SIM_CHANNEL_SET = "sim/channel/set"
     SIM_CHANNEL_STATE = "sim/channel/state"

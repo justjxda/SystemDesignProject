@@ -18,8 +18,14 @@ The interface IDs (INT-COM-xx) match ICD v2.0.
 | INT-COM-07 | `aegis/ops/telemetry` | Team 3 | Team 5, Team 1 | 5/s normal, 1/s degraded | `vehicle_ts`, `sync`, `link_state`, `status.teams.{t1,t2,t4,t5}` |
 | INT-COM-07 | `aegis/ops/link_state` (kept by server) | Team 3 | Team 5 | 2/s and on change | `state`, `loss_pct`, `latency_ms`, `silence_s`, `last_status_at`, `pending_commands` |
 | INT-COM-06 | `vehicle/can/cmd` | Team 3 | Teams 1, 2, 4, 5 on the vehicle | Once per command | `msg_id`, `cmd`, `params`, `op_id` (already checked) |
-| INT-COM-04 | `vehicle/can/status/t1`, `t2`, `t4`, `t5` | Each vehicle team | Team 3 | About 5/s | Your own fields; keep under 300 bytes |
+| INT-COM-04 | `vehicle/can/status/t1`, `t2`, `t4`, `t5` | Each vehicle team | Team 3 | Status about 1-5/s; events when they happen | Status: your own fields, up to 338 bytes. Events: add `type: "event"`, `event_id` (counts up), `ts` |
 | INT-COM-05 | `vehicle/can/link_state` (kept by server) | Team 3 | Team 2 | 2/s and on change | `state`, `lost_flag` |
+| INT-COM-08 | `vehicle/can/event_ack/t1`, `t2`, `t4`, `t5` | Team 3 | The team that sent the event | Once per event received (again for each repeat) | `event_id`, `status: "DELIVERED"`, `ts` |
+| INT-COM-07 | `aegis/ops/events` | Team 3 | Team 5 | Once per event (repeats are not shown again) | `team`, `link_state`, `event` (the team's event as sent) |
+
+**Status or event?** Status is "newest wins": we keep only the latest and never confirm it. An event is
+delivered once and confirmed on `vehicle/can/event_ack/<team>`. Keep it until confirmed, and resend it with the
+same `event_id` if no confirmation arrives within 5 s.
 
 "Kept by server" (retained) means a program that connects late immediately gets the latest value.
 
@@ -44,6 +50,13 @@ The interface IDs (INT-COM-xx) match ICD v2.0.
 | `START_MISSION`, `NEW_MISSION` | 2 | `mission_id`, `destination` |
 | `REROUTE` | 2 | `route` |
 | `SET_PAYLOAD` | 2 | `kg` (no limit set by comms) |
+| `ACK_FAULT` (Team 5: `cmd.ack_fault`, also clears E-STOP) | 1 | set by Team 5 |
+| `ABORT` (`cmd.abort`), `RETURN_TO_ORIGIN` (`cmd.return_to_origin`) | 1 | set by Team 5 |
+| `ASSIGN_PAYLOAD` (`cmd.assign_mission`), `RELEASE_PAYLOAD` (`cmd.release`) | 2 | set by Team 5 |
+| `UPDATE_PAYLOAD` (`cmd.update_payload`), `CHANGE_DESTINATION` (`cmd.change_destination`) | 2 | set by Team 5 |
+
+The full list, with CAN codes and owners, is in `aegis/commands.py`. Team 5 may send either our name or
+its own (`cmd.ack_fault` works the same as `ACK_FAULT`). Any other name is rejected as an unknown command.
 
 Demo operators: `OP-ALPHA` / `alpha-demo-token` and `OP-BRAVO` / `bravo-demo-token` (set in `aegis/config.py`).
 

@@ -5,7 +5,8 @@ link state and vehicle status scroll by.
   reroute [route]                    payload <kg>
   badauth                            send a command with a wrong token (should be REJECTED)
   net normal|degraded|noisy|lost     change the simulated RF channel
-  fault t2 ROUTE_BLOCKED | fault t4 BUS_UNDERVOLT
+  fault t2 ROUTE_BLOCKED | fault t4 BUS_UNDERVOLT   (Team 4 faults also arrive as events)
+  send <COMMAND> [json params]       any command in aegis/commands.py, e.g. send ACK_FAULT
   wait <seconds>                     pause (handy for scripted demos)
   status                             print the latest status      quit
 """
@@ -43,6 +44,12 @@ def main():
         if latest["tlm"] and latest["tlm"].get("sync"):
             print(f"\n<< SYNC after recovery: {json.dumps(latest['tlm']['status']['teams'])}")
 
+    def on_event(t, p):
+        m = loads(p) or {}
+        ev = {k: v for k, v in (m.get("event") or {}).items() if k not in ("type", "ts")}
+        print(f"\n!! EVENT from {m.get('team')}: {json.dumps(ev)}")
+
+    bus.subscribe(Topics.OPS_EVENTS, on_event)
     bus.subscribe(Topics.OPS_LINK_STATE, on_state)
     bus.subscribe(Topics.OPS_ACK, on_ack)
     bus.subscribe(Topics.OPS_TELEMETRY, on_tlm)
@@ -78,6 +85,14 @@ def main():
             bus.publish(Topics.SIM_CHANNEL_SET, {"preset": args[0]})
         elif c == "fault" and len(args) == 2:
             bus.publish(Topics.SIM_FAULT, {"team": args[0], "fault": args[1]})
+        elif c == "send" and args:
+            # any command in aegis/commands.py, e.g.  send ACK_FAULT {"fault": "E-STOP"}
+            try:
+                params = json.loads(" ".join(args[1:])) if len(args) > 1 else {}
+            except ValueError:
+                print('params must be JSON, e.g.  send CHANGE_DESTINATION {"destination": "OBJ-2"}')
+                continue
+            send(args[0], params)
         elif c == "wait" and args:
             time.sleep(float(args[0]))
         elif c == "status":

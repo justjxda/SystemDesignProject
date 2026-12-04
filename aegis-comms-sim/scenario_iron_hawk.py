@@ -140,6 +140,10 @@ class Scenario:
         self.link("NORMAL", 12, time.time())
         t4 = time.time()
         self.net("lost")
+        # Team 4 raises an event as the link drops; it is checked in step 9 (TC-23). The outage
+        # lasts about 6 s, longer than the radio's own 3.5 s of resends, so the team must resend it.
+        self.t_lost_event = time.time()
+        self.op.publish(Topics.SIM_FAULT, {"team": "t4", "fault": "OVERTEMP"})
         e = self.link("LOST", 8, t4)
         detect = e["t"] - t4 if e else None
         flag = self.rec.wait_for(Topics.CAN_LINK_STATE, lambda d: d.get("lost_flag") is True, 8, t4)
@@ -158,7 +162,7 @@ class Scenario:
         self.check("COM-006", "Command during LOST is refused, not queued",
                    a and a["status"] == "NOT_SENT", f"ack={a}")
         lost_start = t4 + (detect or 0)
-        time.sleep(2)
+        time.sleep(3)
 
         print("\n== 6. Link restored")
         t5 = time.time()
@@ -220,6 +224,33 @@ class Scenario:
         all_cmds = self.rec.since(0, Topics.CAN_CMD)
         self.check("COM-006/008", "Every command on the CAN bus came from an authorized operator",
                    all(x["data"].get("op_id") == OP for x in all_cmds), f"{len(all_cmds)} commands audited")
+
+        print("\n== 9. Team events and their confirmations")
+        self.check_event("TC-22", "Event on a good link reaches the operator and is confirmed to the team",
+                         "BUS_UNDERVOLT", t7, within=3)
+        self.check_event("TC-23", "Event raised as the link drops arrives after recovery, exactly once, and is confirmed",
+                         "OVERTEMP", self.t_lost_event, within=20, min_team_sends=2)
+
+    def check_event(self, tc, desc, fault, t_raised, within, min_team_sends=1):
+        raised = self.rec.wait_for(Topics.CAN_STATUS.format(team="t4"),
+                                   lambda d: d.get("type") == "event" and d.get("fault") == fault, 2, t_raised)
+        if not raised:
+            self.check(f"{tc} (events)", desc, False, f"stand-in never raised the {fault} event")
+            return
+        eid = raised["data"]["event_id"]
+        shown = self.rec.wait_for(Topics.OPS_EVENTS, lambda d: d.get("team") == "t4"
+                                  and d["event"].get("event_id") == eid, within, t_raised)
+        acked = self.rec.wait_for(Topics.CAN_EVENT_ACK.format(team="t4"),
+                                  lambda d: d.get("event_id") == eid and d.get("status") == "DELIVERED", within, t_raised)
+        copies = [e for e in self.rec.since(t_raised, Topics.OPS_EVENTS)
+                  if e["data"].get("team") == "t4" and e["data"]["event"].get("event_id") == eid]
+        team_sends = [e for e in self.rec.since(t_raised, Topics.CAN_STATUS.format(team="t4"))
+                      if e["data"].get("type") == "event" and e["data"].get("event_id") == eid]
+        self.check(f"{tc} (events)", desc,
+                   shown and acked and len(copies) == 1 and len(team_sends) >= min_team_sends,
+                   f"event {eid} shown to operator {len(copies)} time(s) at +{shown['t'] - t_raised:.1f} s; "
+                   f"confirmed to team at +{acked['t'] - t_raised:.1f} s; team sent it {len(team_sends)} time(s)"
+                   if shown and acked else f"shown={bool(shown)}, confirmed={bool(acked)}")
 
     def write_evidence(self, outdir, started):
         os.makedirs(outdir, exist_ok=True)

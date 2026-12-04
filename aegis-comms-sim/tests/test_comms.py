@@ -79,6 +79,28 @@ def test_enough_copies_fit_in_the_window():
     assert copies >= 8                         # was 5 tries, of which only 4 could arrive in time
 
 
+# ---------- command catalogue (aegis/commands.py) ----------
+def test_catalogue_codes_unique_and_only_stop_is_most_urgent():
+    from aegis.commands import CATALOGUE
+    codes = [row[1] for row in CATALOGUE.values()]
+    assert len(codes) == len(set(codes))
+    assert [n for n, row in CATALOGUE.items() if row[0] == 0] == ["EMERGENCY_STOP"]
+
+
+def test_team5_commands_carried_and_their_names_translate():
+    from aegis.commands import FROM_SOURCE_NAME
+    for team5_name, ours in {"cmd.ack_fault": "ACK_FAULT", "cmd.update_payload": "UPDATE_PAYLOAD",
+                             "cmd.abort": "ABORT", "cmd.return_to_origin": "RETURN_TO_ORIGIN",
+                             "cmd.change_destination": "CHANGE_DESTINATION",
+                             "cmd.assign_mission": "ASSIGN_PAYLOAD", "cmd.release": "RELEASE_PAYLOAD"}.items():
+        assert FROM_SOURCE_NAME[team5_name] == ours
+        assert ours in C.COMMANDS
+
+
+def test_clearing_a_stop_never_overtakes_the_stop():
+    assert C.COMMANDS["ACK_FAULT"] > C.COMMANDS["EMERGENCY_STOP"]
+
+
 def test_priority_table_matches_icd():
     assert C.COMMANDS["EMERGENCY_STOP"] == 0
     assert C.PRIO_ACK == 0
