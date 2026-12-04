@@ -260,8 +260,5 @@ To run teams on **different laptops**, one person installs [Mosquitto](https://m
 (a free MQTT server), and everyone uses that laptop's IP address instead of `localhost`
 (`--host 192.168.x.x` for our programs).
 
-## 9. Questions we still need you to answer
 
-We assumed some things to get this working, such as the lost-comms behaviour, your status fields,
-and the power available. The full list, with what we assumed for each, is in our
-**Cross-Team Information Exchange** document. Please check your team's rows and tell us if anything is wrong.
+
